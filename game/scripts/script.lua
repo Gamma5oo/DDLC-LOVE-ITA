@@ -95,6 +95,11 @@ function cw(p1, stext, tag)
 	else
 		c_a1 = {65,140,210}
 	end
+	if g_system == 'PSP' then
+		--Font PSP piu' largo: manda a capo prima, cosi' l'italiano
+		--non sborda dal rettangolo dei dialoghi.
+		if style_edited then c_a1 = {34,90,140} else c_a1 = {54,120,180} end
+	end
 	
 	c_disp[1] = wrap(textx,c_a1[1])
 	
