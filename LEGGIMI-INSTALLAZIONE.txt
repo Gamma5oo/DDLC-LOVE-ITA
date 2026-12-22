@@ -61,3 +61,11 @@ Note: port non ufficiale, non affiliato a Team Salvato. Supporta il
 gioco originale su https://ddlc.moe e DDLC Plus su https://ddlc.plus
 Traduzione italiana: Gamma (Gamma5oo), completata e revisionata con
 l'aiuto di Frizz (Muse) il 22/12/2026.
+
+SALVATAGGI E RACCOLTE
+---------------------
+I salvataggi vanno in ms0:/PSP/SAVEDATA/DDLC-LOVE/ (su PSP Go senza
+scheda: ef0:/PSP/SAVEDATA/DDLC-LOVE/), non piu' dentro la cartella del
+gioco. Cosi' puoi mettere il gioco in una raccolta di Game Categories
+o in una sottocartella senza perdere i salvataggi. I vecchi salvataggi
+in DDLC-LOVE/savedata/ vanno copiati a mano nella nuova cartella.

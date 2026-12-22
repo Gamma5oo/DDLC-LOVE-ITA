@@ -56,3 +56,12 @@ l'aiuto di Frizz (Muse) il 22/12/2026. La localizzazione ufficiale di
 DDLC Plus e la patch amatoriale di Project Magnus Opera & All-Ice Team
 sono state usate solo come riferimento di terminologia e tono: i loro
 testi non sono stati copiati.
+
+## Salvataggi e raccolte (Game Categories)
+
+I salvataggi non stanno più dentro la cartella del gioco: vanno in
+`ms0:/PSP/SAVEDATA/DDLC-LOVE/` (su PSP Go senza scheda, `ef0:/PSP/SAVEDATA/DDLC-LOVE/`).
+Così il gioco può stare in una raccolta di Game Categories o in una
+sottocartella senza perdere i salvataggi. I vecchi salvataggi in
+`DDLC-LOVE/savedata/` non vengono spostati automaticamente: copiali a mano
+nella nuova cartella se vuoi mantenerli.

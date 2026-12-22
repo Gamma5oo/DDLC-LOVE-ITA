@@ -8,7 +8,7 @@ if g_system == 'Switch' then
 elseif g_system == 'Vita' then
 	savedir = 'ux0:/data/DDLC-LOVE/savedata/'
 elseif g_system == 'PSP' then
-	savedir = 'ms0:/PSP/GAME/DDLC-LOVE/savedata/'
+	savedir = 'ms0:/PSP/SAVEDATA/DDLC-LOVE/ (oppure ef0: su PSP Go senza scheda)'
 elseif global_os == 'Linux' then
     savedir = '$HOME/.local/share/love/DDLC-LOVE/'
 elseif global_os == 'Windows' then
