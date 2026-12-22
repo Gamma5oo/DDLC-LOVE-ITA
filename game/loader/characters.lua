@@ -1,3 +1,12 @@
+--Cache dei pezzi personaggio: su PSP le immagini non vengono liberate
+--davvero, ricaricarle a ogni cambio posa riempie la memoria e i
+--personaggi si vedono a pezzi. Riusare le stesse immagini evita il problema.
+local chr_cache = {}
+local function chrImage(path)
+	if not chr_cache[path] then chr_cache[path] = lgnewImage(path) end
+	return chr_cache[path]
+end
+
 function loadCharacter(set)
 	local chr
 	local lr = {'',''}
@@ -45,12 +54,12 @@ function loadCharacter(set)
 		lr = {set.a,''}
 	end
 	
-	asset1 = lgnewImage('assets/images/'..chr..'/'..lr[1]..'.png')
+	asset1 = chrImage('assets/images/'..chr..'/'..lr[1]..'.png')
 	if lr[2] ~= '' then
-		asset2 = lgnewImage('assets/images/'..chr..'/'..lr[2]..'.png')
+		asset2 = chrImage('assets/images/'..chr..'/'..lr[2]..'.png')
 	end
 	if set.b ~= '' then
-		asset3 = lgnewImage('assets/images/'..chr..'/'..set.b..'.png')
+		asset3 = chrImage('assets/images/'..chr..'/'..set.b..'.png')
 	end
 	
 	return asset1, asset2, asset3
