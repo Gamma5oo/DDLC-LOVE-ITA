@@ -8,9 +8,11 @@ originale, cosi' qui non c'e' materiale di altri da ridistribuire.
 
 INSTALLAZIONE SU PSP
 --------------------
-1. Scarica DDLC-LOVE per PSP dalla repo originale di LukeZGD:
+1. Scarica DDLC-LOVE per PSP v1.2.3 dalla repo originale di LukeZGD:
    https://github.com/LukeZGD/DDLC-LOVE/releases
    (versione PSP, file DDLC-LOVE-PSP.zip)
+   Non usare il fork PSP v1.2.4 su PSP Go: nei test si blocca
+   dopo la scelta della lingua e la console si spegne.
 2. Estrai la cartella del gioco (quella con EBOOT.PBP) nella Memory
    Stick, in:  ms0:/PSP/GAME/
    Devi ottenere:  ms0:/PSP/GAME/DDLC-LOVE/EBOOT.PBP
