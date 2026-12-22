@@ -62,8 +62,8 @@ function changeState(cstate,x)
 		tlp = {yx=525,nx=670,sx=470,mx=680,yy=850,ny=850,sy=850,my=850,scale=0.75}
 		z_timer = {0,0}
 	elseif cstate == 'game' and x == 1 then -- new game
-		if g_system == 'PSP' then
-			--Libera le immagini del menu prima di caricare sfondo e personaggi
+		if g_system == 'PSP' and files and files.exists('ef0:/PSP') then
+			--PSP Go: libera le immagini del menu prima di caricare sfondo e personaggi
 			menu_bg = nil; menu_bg_m = nil; splash = nil
 			menu_art_s = nil; menu_art_m = nil; menu_art_n = nil; menu_art_y = nil
 			if gui then gui.sidebar = nil; gui.mainbuttons = nil; gui.newgame = nil; gui.newgame1 = nil end
