@@ -9,120 +9,120 @@ function ch5script()
 	elseif cl == 1 then
 	audioUpdate('0')
 	bgUpdate('residential')
-	bl "È il giorno della festa."
+	bl "È il giorno del festival."
 	elseif cl == 2 then
-	bl "Di tutti i giorni, mi aspettavo che fosse proprio quello in cui sarei andata a scuola con Sayori."
+	bl "Di tutti i giorni, mi aspettavo che fosse proprio quello in cui sarei andato a scuola con Sayori."
 	elseif cl == 3 then
 	bl "Ma Sayori non risponde al telefono."
 	elseif cl == 4 then
 	bl "Ho pensato di andare a casa sua per svegliarla, ma ho deciso che sarebbe stato un po' troppo."
 	elseif cl == 5 then
-	bl "Intanto, i preparativi per l'evento dovrebbero essere quasi completati."
+	bl "Intanto, i preparativi per l'evento dovrebbero essere quasi ultimati."
 	elseif cl == 6 then
 		if savevalue == "n" then
-			bl "Sono riuscita a portare tutti i cupcake da sola, impilando con cura due vassetti."
+			bl "Sono riuscito a portare tutti i cupcake da solo, impilando con cura due vassoi."
 		else
 			bl "Il cartellone che Yuri e io abbiamo dipinto è asciutto, e l'ho arrotolato con delicatezza per portarlo con me."
 		end
 	elseif cl == 7 then
 		if savevalue == "n" then
-			bl "Natsuki sta mandando un sacco di messaggi, ma non posso rispondere, visto che ho le mani piene."
+			bl "Natsuki sta già mandando messaggi a raffica, ma non posso rispondere perché ho le mani occupate."
 		else
-			bl "Mi ha mandato un messaggio gentile ricordandomi di non dimenticare niente, e l'ho rassicurata."
+			bl "Mi ha mandato un messaggio carino per ricordarmi di non dimenticare niente, e io l'ho rassicurata."
 		end
 	elseif cl == 8 then
-	bl "Curiosamente, probabilmente sento la stessa cosa di Natsuki riguardo all'evento."
+	bl "Stranamente, probabilmente la penso come Natsuki riguardo all'evento."
 	elseif cl == 9 then
-	cw('bl',"Sono più entusiasmata che sia finita, così potrò passare del tempo con Sayori e "..savename.." alla festa.")
+	cw('bl',"Non vedo l'ora che finisca, così potrò passare del tempo con Sayori e "..savename.." al festival.")
 	elseif cl == 10 then
-	bl "Ma conoscendo Monika, sono sicura che l'evento sarà fantastico anche."
+	bl "Ma conoscendo Monika, sono sicuro che anche l'evento sarà fantastico."
 	
 	elseif cl == 11 then
 	bgUpdate('club')
 	updateMonika('5a','',80)
 	cw('m',player.."!")
 	elseif cl == 12 then
-	m "Sei la prima ad essere arrivata."
+	m "Sei il primo ad arrivare."
 	elseif cl == 13 then
-	m "Grazie per essere in anticipo!"
+	m "Grazie per essere arrivato in anticipo!"
 	elseif cl == 14 then
-	mc "È strano, pensavo che almeno Yuri sarebbe già qui."
+	mc "Che strano, pensavo che almeno Yuri fosse già qui."
 	elseif cl == 15 then
-	bl "Monika sta posizionando dei libretti su ogni banco della classe."
+	bl "Monika sta disponendo dei libretti su tutti i banchi dell'aula."
 	elseif cl == 16 then
-	bl "Devono essere quelli che ha preparato con tutti i poesie che reciteremo.."
+	bl "Devono essere quelli che ha preparato, con tutte le poesie che reciteremo.."
 	elseif cl == 17 then
-	bl "Alla fine, ho trovato una poesia a caso online che pensavo piacesse a Monika, e l'ho inviata."
+	bl "Alla fine ho trovato online una poesia a caso che pensavo potesse piacere a Monika, e l'ho consegnata."
 	elseif cl == 18 then
 	bl "Quindi, è quella che reciterò."
 	elseif cl == 19 then
 	updateMonika('1','d')
-	m "Sono sorpresa che non hai portato Sayori con te."
+	m "Mi sorprende che tu non abbia portato Sayori con te."
 	elseif cl == 20 then
-	mc "Sì, ha dormito di nuovo..."
+	mc "Sì, ha dormito troppo anche oggi..."
 	elseif cl == 21 then
-	mc "Quella dormitorea."
+	mc "Che sciocca."
 	elseif cl == 22 then
-	mc "Giusto pensare che in giorni così importanti, avrebbe fatto uno sforzo in più..."
+	mc "Uno penserebbe che, in giorni così importanti, si impegnasse un po' di più..."
 	elseif cl == 23 then
-	bl "Lo dico, ma mi ricordo improvvisamente di quello che Sayori mi ha detto ieri..."
+	bl "Lo dico, ma all'improvviso mi torna in mente quello che Sayori mi ha detto ieri..."
 	elseif cl == 24 then
-	bl "E sento improvvisamente un senso di colpa, sapendo che per lei non è affatto così semplice."
+	bl "E all'improvviso mi sento malissimo, sapendo che per lei non è affatto così semplice."
 	elseif cl == 25 then
-	bl "L'ho detto solo perché è il modo in cui sono abituata a pensare."
+	bl "L'ho detto solo perché è il modo in cui sono abituato a pensare."
 	elseif cl == 26 then
 	bl "Ma..."
 	elseif cl == 27 then
-	bl "Forse avrei dovuto andare a svegliarla dopo tutto?"
+	bl "Forse avrei dovuto andare a svegliarla, dopotutto?"
 	elseif cl == 28 then
 	updateMonika('1','k')
 	m "Ahaha."
 	elseif cl == 29 then
 	updateMonika('4','b')
-	cw('m',"Dovresti prenderti un po' di responsabilità per lei, "..player.."!")
+	cw('m',"Dovresti assumerti un po' di responsabilità nei suoi confronti, "..player.."!")
 	elseif cl == 30 then
-	m "Intendo, soprattutto dopo il vostro scambio di ieri..."
+	m "Voglio dire, soprattutto dopo quello che vi siete detti ieri..."
 	elseif cl == 31 then
-	m "Stamattina l'hai lasciata in sospeso, lo sai?"
+	m "Stamattina l'hai lasciata ad aspettare, sai?"
 	elseif cl == 32 then
 	updateMonika('4','a')
-	mc "Scambio...?"
+	mc "Quello che ci siamo detti...?"
 	elseif cl == 33 then
-	mc "Monika-- Lo sai di quella cosa??"
+	mc "Monika-- Tu lo sai??"
 	elseif cl == 34 then
 	updateMonika('2','a')
 	m "Certo che lo so."
 	elseif cl == 35 then
-	m "Dopotutto, sono la presidente del club."
+	m "Dopotutto, sono la Presidente del club."
 	elseif cl == 36 then
 	mc "Ma--!"
 	elseif cl == 37 then
-	bl "Balbettò, imbarazzata."
+	bl "Balbetto, imbarazzato."
 	elseif cl == 38 then
 	bl "Sayori gliel'ha detto davvero così in fretta?"
 	elseif cl == 39 then
 		if choicepick == 's_yes' then
 			bl "Che siamo...una coppia adesso?"
 		else
-			bl "Di come ho praticamente rifiutato la sua confessione?"
+			bl "Del fatto che ho praticamente respinto la sua confessione?"
 		end
 	elseif cl == 40 then
 		if choicepick == 's_yes' then
-			bl "Non avevo davvero pianificato di parlarne con qualcuno ancora..."
+			bl "Non avevo proprio intenzione di parlarne con nessuno, per ora..."
 		else
-			bl "Mi fa sembrare davvero la cattiva qui..."
+			bl "Mi fa sembrare davvero il cattivo qui..."
 		end
 	elseif cl == 41 then
 		if choicepick == 's_yes' then
 			scriptJump(42)
 		else
-			bl "Ma sono io che so cosa è meglio per lei, no?"
+			bl "Ma sono io quello che sa cosa è meglio per lei, no?"
 		end
 	
 	elseif cl == 42 then
-	mc "Che schifo..."
+	mc "Cavolo..."
 	elseif cl == 43 then
-	mc "Non sai affatto la storia completa, quindi..."
+	mc "Non conosci affatto tutta la storia, quindi..."
 	elseif cl == 44 then
 	updateMonika('2','j')
 	m "Non preoccuparti."
@@ -131,37 +131,37 @@ function ch5script()
 	elseif cl == 46 then
 	mc "Eh...?"
 	elseif cl == 47 then
-	bl "Monika è amichevole come sempre, ma per qualche motivo ho sentito un brivido freddo dopo averlo sentito."
+	bl "Monika è gentile come sempre, ma per qualche motivo, sentendola, mi è venuto un brivido lungo la schiena."
 	elseif cl == 48 then
 	updateMonika('5a')
-	m "Ehi, vuoi controllare i volantini?"
+	m "Ehi, vuoi dare un'occhiata agli opuscoli?"
 	elseif cl == 49 then
 	m "Sono venuti davvero bene!"
 	elseif cl == 50 then
 	mc "Sì, certo."
 	elseif cl == 51 then
-	bl "Prendo uno dei volantini disposti sui banchi."
+	bl "Prendo uno degli opuscoli disposti sui banchi."
 	elseif cl == 52 then
 	mc "Oh sì, sono davvero venuti bene."
 	elseif cl == 53 then
-	mc "Qualcosa di questo tipo aiuterà sicuramente le persone a prendere il club più sul serio."
+	mc "Una cosa così aiuterà di sicuro la gente a prendere il club più sul serio."
 	elseif cl == 54 then
 	m "Sì, lo pensavo anche io!"
 	elseif cl == 55 then
 	hideMonika()
-	bl "Sfoglia le pagine."
+	bl "Sfoglio le pagine."
 	elseif cl == 56 then
-	bl "La poesia di ogni membro è stampata in modo ordinato sulla sua pagina, dandole un aspetto quasi professionale."
+	bl "La poesia di ogni membro è stampata con cura su una pagina a parte, con un aspetto quasi professionale."
 	elseif cl == 57 then
-	bl "Riconosco le poesie di Natsuki e Yuri da quelle che hanno recitato durante il nostro allenamento."
+	bl "Riconosco le poesie di Natsuki e Yuri da quelle che hanno recitato durante la nostra prova."
 	elseif cl == 58 then
 	mc "Che cos'è questo...?"
 	elseif cl == 59 then
-	bl "Passo alla poesia di Sayori."
+	bl "Sfoglio fino alla poesia di Sayori."
 	elseif cl == 60 then
-	bl "È diversa da quella che ha praticato."
+	bl "È diversa da quella che ha provato."
 	elseif cl == 61 then
-	bl "È una che non ho mai letto prima..."
+	bl "È una che non avevo mai letto prima..."
 	elseif cl == 62 then
 		if xaload == 0 then
 			sfxplay('pageflip')
@@ -178,7 +178,7 @@ function ch5script()
 	elseif cl == 65 then
 	bl "Che cos'è questo...?"
 	elseif cl == 66 then
-	bl "Leggendo la poesia, sento un nodo allo stomaco."
+	bl "Leggendo la poesia, mi si stringe lo stomaco."
 	elseif cl == 67 then
 	updateMonika('1','d',80)
 	cw('m',player.."?")
@@ -187,29 +187,29 @@ function ch5script()
 	elseif cl == 69 then
 	mc "Ah, niente..."
 	elseif cl == 70 then
-	bl "Questa poesia si sente completamente diversa da tutto il resto che Sayori ha scritto."
+	bl "Questa poesia sembra completamente diversa da tutto ciò che Sayori ha scritto finora."
 	elseif cl == 71 then
-	bl "Ma più di tutto..."
+	bl "Ma soprattutto..."
 	elseif cl == 72 then
-	mc "Ho cambiato idea!"
+	mc "H-ho cambiato idea!"
 	elseif cl == 73 then
 	mc "Vado a prendere Sayori, quindi..."
 	elseif cl == 74 then
 	m "Ah--"
 	elseif cl == 75 then
 	updateMonika('1','b')
-	m "Bene, va bene!"
+	m "Va bene, d'accordo!"
 	elseif cl == 76 then
 	m "Cerca di non metterci troppo tempo, ok?"
 	
 	elseif cl == 77 then
 	event_initstart('wipe','corridor')
 	elseif cl == 78 then
-	bl "Lascio rapidamente la classe."
+	bl "Esco in fretta dall'aula."
 	elseif cl == 79 then
 	m "Non sforzarti~"
 	elseif cl == 80 then
-	bl "Monika lo dice dopo di me."
+	bl "Monika me lo grida dietro."
 	elseif cl == 81 then
 	bl "Accelero il passo."
 
@@ -218,57 +218,57 @@ function ch5script()
 	elseif cl == 83 then
 	bl "Cosa stavo pensando?"
 	elseif cl == 84 then
-	bl "Dovevo fare uno sforzo un po' di più per Sayori."
+	bl "Avrei dovuto impegnarmi un po' di più per Sayori."
 	elseif cl == 85 then
-	bl "Non è un grosso problema almeno aspettare per lei, o aiutarla a svegliarsi."
+	bl "Non sarebbe stato un problema almeno aspettarla, o aiutarla a svegliarsi."
 	elseif cl == 86 then
 	bl "Anche il semplice gesto di accompagnarla a scuola la fa davvero felice."
 	elseif cl == 87 then
-	bl "Inoltre..."
+	bl "E poi..."
 	elseif cl == 88 then
-	bl "Ieri le ho detto che le cose saranno come sempre."
+	bl "Ieri le ho detto che le cose resteranno come sono sempre state."
 	elseif cl == 89 then
-	bl "È tutto ciò che le serve, e ciò che voglio darle."
+	bl "È tutto ciò di cui ha bisogno, ed è quello che voglio darle."
 	
 	elseif cl == 90 then
 	event_initstart('wipe','house')
 	elseif cl == 91 then
 	bl "Arrivo a casa di Sayori e busso alla porta."
 	elseif cl == 92 then
-	bl "Non mi aspetto una risposta, visto che non sta rispondendo al telefono, nemmeno."
+	bl "Non mi aspetto una risposta, visto che non risponde neanche al telefono."
 	elseif cl == 93 then
-	bl "Come ieri, apro la porta e mi faccio entrare."
+	bl "Come ieri, apro la porta ed entro."
 	elseif cl == 94 then
 	bgUpdate('black')
 	mc "Sayori?"
 	elseif cl == 95 then
-	bl "È davvero una dormitorea..."
+	bl "Ha davvero il sonno pesante..."
 	elseif cl == 96 then
 	bl "Deglutisco."
 	elseif cl == 97 then
-	bl "Non posso credere di aver fatto questa cosa dopo tutto."
+	bl "Non posso credere di essere finito a fare una cosa del genere, alla fine."
 	elseif cl == 98 then
-	bl "Svegliarla nella sua casa..."
+	bl "Svegliarla a casa sua..."
 	elseif cl == 99 then
 		if choicepick == 's_yes' then
-			bl "È davvero qualcosa che un fidanzato farebbe, non è così?"
+			bl "È davvero una cosa da fidanzato, no?"
 		else
-			bl "Non è più qualcosa che un fidanzato farebbe?"
+			bl "Non è piuttosto una cosa da fidanzato?"
 		end
 	elseif cl == 100 then
 	bl "In ogni caso..."
 	elseif cl == 101 then
-	bl "Sembra giusto."
+	bl "Mi sembra la cosa giusta."
 	elseif cl == 102 then
-	bl "Fuori dalla stanza di Sayori, busso alla porta."
+	bl "Davanti alla stanza di Sayori, busso alla sua porta."
 	elseif cl == 103 then
 	mc "Sayori?"
 	elseif cl == 104 then
-	mc "Svegliati, dormitorea..."
+	mc "Svegliati, sciocca..."
 	elseif cl == 105 then
 	bl "Non c'è risposta."
 	elseif cl == 106 then
-	bl "Non volevo davvero entrare nella sua stanza in questo modo..."
+	bl "Non volevo proprio dover entrare nella sua stanza così..."
 	elseif cl == 107 then
 	bl "Non è una violazione della privacy?"
 	elseif cl == 108 then
@@ -295,109 +295,109 @@ function ch5script()
 	elseif cl == 114 then
 		cw('bl',"Che diavolo??")
 	elseif cl == 115 then
-		cw('bl',"È un incubio?")
+		cw('bl',"È un incubo?")
 	elseif cl == 116 then
-		cw('bl',"Deve...essere così.")
+		cw('bl',"Deve... esserlo.")
 	elseif cl == 117 then
 		cw('bl',"Questo non è reale.")
 	elseif cl == 118 then
-		cw('bl',"Non può essere reale.")
+		cw('bl',"È impossibile che sia reale.")
 	elseif cl == 119 then
-	bl "Sayori non farebbe questo."
+	bl "Sayori non farebbe una cosa del genere."
 	elseif cl == 120 then
 	bl "Tutto era normale fino a pochi giorni fa."
 	elseif cl == 121 then
-	bl "È per questo che non posso credere a quello che i miei occhi mi sta mostrando...!"
+	bl "È per questo che non posso credere a ciò che i miei occhi mi stanno mostrando...!"
 	elseif cl == 122 then
 	event_end('s_kill')
 	event_start('black')
-	bl "Riprime l'impulso di vomitare."
+	bl "Reprimo l'impulso di vomitare."
 	elseif cl == 123 then
-	bl "Solo ieri..."
+	bl "Proprio ieri..."
 	elseif cl == 124 then
-	bl "Ho detto a Sayori che sarei stata lì per lei."
+	bl "Ho detto a Sayori che sarei stato lì per lei."
 	elseif cl == 125 then
-	bl "Le ho detto che so cosa è meglio, e che tutto andrà bene."
+	bl "Le ho detto che so cosa è meglio per lei e che andrà tutto bene."
 	elseif cl == 126 then
 	bl "Allora perché...?"
 	elseif cl == 127 then
-	bl "Perché l'avrebbe fatto...?"
+	bl "Perché l'ha fatto...?"
 	elseif cl == 128 then
-	bl "Come posso essere così impotente?"
+	bl "Come ho potuto essere così impotente?"
 	elseif cl == 129 then
 	bl "Cosa ho sbagliato?"
 	elseif cl >= 130 and cl < 135 then
 		if choicepick == 's_yes' then
 			if cl == 130 then 
-			bl "Confessarle..."
+			bl "Averle confessato i miei sentimenti..."
 			elseif cl == 131 then
-			bl "Non avrei dovuto confessarle."
+			bl "Non avrei dovuto dichiararmi a lei."
 			elseif cl == 132 then
-			bl "Non è quello che Sayori aveva bisogno."
+			bl "Non era affatto ciò di cui Sayori aveva bisogno."
 			elseif cl == 133 then
-			bl "Mi ha anche detto quanto è doloroso per gli altri preoccuparsi di lei."
+			bl "Mi ha anche detto quanto le faccia male che gli altri tengano a lei."
 			elseif cl == 134 then
-			bl "Allora perché le ho confessato, e l'ho fatta sentire ancora peggio?"
+			bl "Allora perché mi sono dichiarato a lei, facendola sentire ancora peggio?"
 			end
 		else
 			if cl == 130 then
 			bl "Rifiutare la sua confessione..."
 			elseif cl == 131 then
-			bl "Deve essere stato quello che l'ha spinta oltre il limite."
+			bl "Deve essere stato ciò che l'ha spinta oltre il limite."
 			elseif cl == 132 then
-			bl "Il suo grido di dolore risuona ancora nelle mie orecchie."
+			bl "Il suo grido straziante risuona ancora nelle mie orecchie."
 			elseif cl == 133 then
-			bl "Perché le ho fatto questo quando aveva bisogno di me più di tutto?"
+			bl "Perché le ho fatto questo proprio quando aveva più bisogno di me?"
 			elseif cl == 134 then
 			scriptJump(135)
 			end
 		end
 	elseif cl == 135 then
-	bl "Perché ero così egoista?"
+	bl "Perché sono stato così egoista?"
 	elseif cl == 136 then
 	bl "È colpa mia--!"
 	elseif cl == 137 then
-	bl "I miei pensieri caotici continuano a dirmi tutto quello che avrei potuto fare per prevenire questo."
+	bl "I pensieri che mi turbinano in testa continuano a dirmi tutto quello che avrei potuto fare per evitare tutto questo."
 	elseif cl == 138 then
-	bl "Se avessi passato più tempo con lei."
+	bl "Se solo avessi passato più tempo con lei."
 	elseif cl == 139 then
-	bl "Accompagnarla a scuola."
+	bl "Se l'avessi accompagnata a scuola."
 	elseif cl == 140 then
 	if choicepick == 's_yes' then
-		bl "E restare amica di lei, come è sempre stato..."
+		bl "E fossi rimasto suo amico, come è sempre stato..."
 	else
-		bl "E darle quello che so che voleva dalla nostra relazione..."
+		bl "E le avessi dato ciò che so che voleva dalla nostra relazione..."
 	end
 	elseif cl == 141 then
-	bl "...Allora avrei potuto prevenire questo."
+	bl "...Allora avrei potuto evitare tutto questo."
 	elseif cl == 142 then
-	bl "So che avrei potuto prevenire questo!"
+	bl "So che avrei potuto evitare tutto questo!"
 	elseif cl == 143 then
-	bl "Diamine il Club di Letteratura."
+	bl "Al diavolo il Club di Letteratura."
 	elseif cl == 144 then
-	bl "Diamine la festa."
+	bl "Al diavolo il festival."
 	elseif cl == 145 then
-	bl "Ho appena...perso la mia migliore amica."
+	bl "Ho appena... perso la mia migliore amica."
 	elseif cl == 146 then
-	bl "Qualcuno con cui sono cresciuta."
+	bl "Qualcuno con cui sono cresciuto."
 	elseif cl == 147 then
-	bl "È andata via per sempre adesso."
+	bl "Ora se n'è andata per sempre."
 	elseif cl == 148 then
-	bl "Niente che faccio può riportarla indietro."
+	bl "Niente di ciò che faccio può riportarla indietro."
 	elseif cl == 149 then
-	bl "Questo non è un gioco dove posso resettare e provare qualcosa di diverso."
+	bl "Questo non è un gioco in cui posso ricominciare da capo e provare qualcos'altro."
 	elseif cl == 150 then
-	bl "Ho avuto solo una possibilità, e non sono stata abbastanza attenta."
+	bl "Ho avuto solo una possibilità, e non sono stato abbastanza attento."
 	elseif cl == 151 then
 	bl "E adesso porterò questa colpa con me fino a quando non morirò."
 	elseif cl == 152 then
 	bl "Niente nella mia vita vale più della sua..."
 	elseif cl == 153 then
-	bl "Ma non sono ancora riuscita a fare quello che lei aveva bisogno da me."
+	bl "Ma non sono riuscito a fare ciò di cui aveva bisogno da me."
 	elseif cl == 154 then
 	bl "E adesso..."
 	elseif cl == 155 then
-	bl "Non posso mai riprenderlo indietro."
+	bl "Non potrò mai rimediare."
 	elseif cl == 156 then
 	bl "Mai."
 	elseif cl == 157 then

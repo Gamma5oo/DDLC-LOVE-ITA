@@ -31,77 +31,77 @@ function ch21script()
 	updateMonika('5a','',80)
 	cw('m',"Ciao di nuovo, "..player.."!")
 	elseif cl == 300 then
-	m "Sono contenta di vedere che non ci hai lasciato. Ahaha!"
+	m "Sono contenta di vedere che non sei scappato via. Ahaha!"
 	elseif cl == 301 then
 	mc "No, non preoccuparti."
 	elseif cl == 302 then
-	mc "Potrebbe essere un po' strano per me, ma almeno mantengo la mia parola."
+	mc "Potrebbe essere un po' strano per me, ma almeno mantengo la parola data."
 	elseif cl == 303 then
 	hideMonika()
 	bl "Bene, sono di nuovo al Club di Letteratura."
 	elseif cl == 304 then
-	bl "Sono stato l'ultimo ad entrare, quindi tutti gli altri sono già lì a chiacchierare."
+	bl "Sono stato l'ultimo a entrare, quindi le altre sono già lì a chiacchierare."
 	elseif cl == 305 then
 	yuri_glitch2(80)
 	cw('y',"Grazie per aver mantenuto la tua promessa, "..player..".")
 	elseif cl == 306 then
 	y_gtimer = 0
 	updateYuri('1','a')
-	y "Spero che questo non sia troppo impegnativo per te."
+	y "Spero che questo impegno non sia troppo gravoso per te."
 	elseif cl == 307 then
 	updateYuri('1','u')
-	y "Farti tuffare a capotono nella letteratura quando non ci sei abituato..."
+	y "Farti catapultare a capofitto nella letteratura quando non ci sei abituato..."
 	elseif cl == 308 then
 	event_initstart('n_glitch1')
 	elseif cl == 309 then
 	updateNatsuki('4','e',200,4)
-	n "Oh, dai! Come se lui meriti qualsiasi sconto."
+	n "Oh, dai! Come se meritasse qualche riguardo."
 	elseif cl == 310 then
-	n "Già dovevi essere trascinato qui da Monika."
+	n "Monika ha già dovuto trascinarti qui."
 	elseif cl == 311 then
-	n "Non so se pianifichi di venire qui a chiacchierare, o cosa..."
+	n "Non so se hai intenzione di venire qui solo a passare il tempo, o cosa..."
 	elseif cl == 312 then
-	n "Ma se non ci prendi sul serio, allora non vedrai la fine di tutto questo."
+	n "Ma se non ci prendi sul serio, non finirà qui."
 	elseif cl == 313 then
 	event_initstart('m_onlayer_front')
 	updateMonika('2','b',-40)
-	m "Natsuki, hai certamente una grande bocca per qualcuno che tiene la sua collezione di manga nella sala del club."
+	m "Natsuki, hai proprio la bocca lunga, per una che tiene la sua collezione di manga nell'aula del club."
 	elseif cl == 314 then
 	updateNatsuki('4','o')
 	n "M-M-M...!!"
 	elseif cl == 315 then
 	event_end()
 	hideMonika()
-	bl "Natsuki si ritrova bloccata tra \"Monika\" e \"Manga\"."
+	bl "Natsuki si ritrova bloccata tra il dire «Monika» e «Manga»."
 	elseif cl == 316 then
 	updateNatsuki('1','v')
 	n "Il manga è letteratura!!"
 	elseif cl == 317 then
 	hideNatsuki()
-	bl "Vinta rapidamente, Natsuki si ripiomba nella sua sedia."
+	bl "Sconfitta in un attimo, Natsuki si lascia ricadere sulla sedia."
 	elseif cl == 318 then
 	updateYuri('2','s')
 	cw('y',"Mi dispiace, "..player.."...")
 	elseif cl == 319 then
-	y "Ci assicureremo di mettere il tuo comfort al primo posto, ok?"
+	y "Ci assicureremo di mettere al primo posto il tuo agio, va bene?"
 	elseif cl == 320 then
 	updateYuri('2','g')
-	bl "Yuri lancia a Natsuki uno sguardo deluso."
+	bl "Yuri lancia a Natsuki uno sguardo di disapprovazione."
 	elseif cl == 321 then
 	updateYuri('1','a')
 	y "Ehm, comunque..."
 	elseif cl == 322 then
-	y "Ora che sei nel club e tutto..."
+	y "Ora che fai parte del club e tutto il resto..."
 	elseif cl == 323 then
-	y "...Forse potresti avere interesse a prendere un libro da leggere?"
+	y "...Magari ti andrebbe di iniziare a leggere un libro?"
 	elseif cl == 324 then
 	mc "Beh..."
 	elseif cl == 325 then
-	mc "Non posso davvero dire no in nessun modo."
+	mc "Non è che possa davvero dire di no."
 	elseif cl == 326 then
-	mc "Come hai detto, sono in questo club ora."
+	mc "Come hai detto tu, adesso faccio parte di questo club."
 	elseif cl == 327 then
-	mc "Quindi mi sembra giusto fare qualcosa del genere, se lo chiedi."
+	mc "Quindi mi sembra giusto fare una cosa del genere, visto che me lo chiedi tu."
 	elseif cl == 328 then
 	updateYuri('4','b2')
 	y "A-Aspetta..."
@@ -110,62 +110,62 @@ function ch21script()
 	elseif cl == 330 then
 	y "Uu..."
 	elseif cl == 331 then
-	y "Se non lo vuoi davvero, allora dimentica che ho detto qualcosa, immagino..."
+	y "Se non ti va davvero, fai finta che non abbia detto niente, ecco..."
 	elseif cl == 332 then
-	mc "Ah--No, non è quello, Yuri."
+	mc "Ah--No, non è per quello, Yuri."
 	elseif cl == 333 then
-	mc "Voglio provare a essere parte di questo club."
+	mc "Voglio provare a far parte di questo club."
 	elseif cl == 334 then
-	mc "Quindi anche se non leggo spesso, sarei felice di prendere un libro se lo volessi."
+	mc "Quindi anche se non leggo spesso, sarei felice di iniziare un libro se vuoi che lo faccia."
 	elseif cl == 335 then
 	updateYuri('3','t')
-	y "S-Si sono sicura...?"
+	y "S-Sei sicuro...?"
 	elseif cl == 336 then
-	y "Ho solo sentito che..."
+	y "È solo che mi sembrava..."
 	elseif cl == 337 then
 	updateYuri('3','u')
-	y "...Beh, come Vice Presidente e tutto..."
+	y "...Beh, essendo la Vicepresidente e tutto il resto..."
 	elseif cl == 338 then
-	y "...Che dovrei aiutarti a iniziare con qualcosa che potresti apprezzare."
+	y "...Che dovrei aiutarti a cominciare con qualcosa che potrebbe piacerti."
 	elseif cl == 339 then
-	bl "Yuri si infila nella sua borsa e tira fuori un libro."
+	bl "Yuri fruga nella borsa e tira fuori un libro."
 	elseif cl == 340 then
 	updateYuri('1','s')
-	y "Non volevo che ti sentissi esclusa..."
+	y "Non volevo che ti sentissi escluso..."
 	elseif cl == 341 then
-	y "Quindi ho scelto un libro che pensavo potresti apprezzare."
+	y "Quindi ho scelto un libro che ho pensato potesse piacerti."
 	elseif cl == 342 then
-	y "È una lettura breve, quindi dovrebbe mantenere la tua attenzione, anche se di solito non leggi."
+	y "È una lettura breve, quindi dovrebbe mantenere viva la tua attenzione, anche se di solito non leggi."
 	elseif cl == 343 then
 	y "E potremmo, lo sai..."
 	elseif cl == 344 then
 	updateYuri('4','b2')
-	y "Discutere...se lo volessi..."
+	y "Parlarne...se ti va..."
 	elseif cl == 345 then
-	bl "T-Questo è..."
+	bl "Q-Questo è..."
 	elseif cl == 346 then
-	bl "Come è possibile che questa ragazza sia così carina per sbaglio?"
+	bl "Come fa questa ragazza a essere così carina senza nemmeno rendersene conto?"
 	elseif cl == 347 then
-	bl "Ha persino scelto un libro che pensa mi piacerà, nonostante io non legga molto..."
+	bl "Ha persino scelto un libro che pensa mi piacerà, anche se non leggo molto..."
 	elseif cl == 348 then
 	mc "Yuri, grazie! Lo leggerò sicuramente!"
 	elseif cl == 349 then
 	bl "Prendo il libro con entusiasmo."
 	elseif cl == 350 then
 	updateYuri('2','m')
-	y "Phew..."
+	y "Uff..."
 	elseif cl == 351 then
 	updateYuri('2','a')
-	y "Beh, puoi leggerlo al tuo ritmo."
+	y "Beh, puoi leggerlo con i tuoi tempi."
 	elseif cl == 352 then
-	y "Aspetto di sentire cosa ne pensi."
+	y "Non vedo l'ora di sapere cosa ne pensi."
 	elseif cl == 353 then
 	hideYuri()
-	bl "Ora che tutti sono sistemati, mi aspettavo che Monika lanciasse alcune attività pianificate per il club."
+	bl "Ora che tutti si sono sistemati, mi aspettavo che Monika desse il via a qualche attività programmata del club."
 	elseif cl == 354 then
-	bl "Ma non sembra essere il caso."
+	bl "Ma a quanto pare non è così."
 	elseif cl == 355 then
-	bl "Il viso di Yuri è già immerso in un libro."
+	bl "La faccia di Yuri è già sepolta in un libro."
 	elseif cl == 356 then
 	bl "Non posso fare a meno di notare la sua espressione intensa, come se stesse aspettando questa occasione."
 	elseif cl == 357 then
@@ -175,23 +175,23 @@ function ch21script()
 	if cl == 900 then
 	bgUpdate('club_day2')
 	audioUpdate('3g')
-	mc "Phew..."
+	mc "Uff..."
 	elseif cl == 901 then
-	bl "Immagino che siano tutti."
+	bl "Direi che ho finito con tutte."
 	elseif cl == 902 then
-	bl "Guardo intorno nella stanza."
+	bl "Mi guardo intorno nella stanza."
 	elseif cl == 903 then
-	bl "Era un po' più stressante di quanto mi aspettassi."
+	bl "È stato un po' più stressante di quanto mi aspettassi."
 	elseif cl == 904 then
-	bl "È come se tutti mi stessero giudicando per le mie abilità di scrittura mediocri..."
+	bl "È come se tutte mi stessero giudicando per le mie scarse capacità di scrittura..."
 	elseif cl == 905 then
-	bl "Anche se stanno solo facendo gentilezza, non c'è modo che le mie poesie possano reggere contro le loro."
+	bl "Anche se fanno solo le gentili, le mie poesie non reggeranno mai il confronto con le loro."
 	elseif cl == 906 then
-	bl "Dopotutto, questo è un club di letteratura."
+	bl "Dopotutto, questo è il Club di Letteratura."
 	elseif cl == 907 then
 	bl "Sospiro."
 	elseif cl == 908 then
-	bl "Immagino che sia quello in cui mi sono finito."
+	bl "Immagino che sia in questo che mi sono cacciato."
 	elseif cl == 909 then
 	bl "Dall'altra parte della stanza, Monika sta scrivendo qualcosa nel suo quaderno."
 	elseif cl == 910 then
@@ -199,17 +199,17 @@ function ch21script()
 	elseif cl == 911 then
 	updateYuri('2','g',10)
 	updateNatsuki('1','g',150)
-	bl "Scambiano con cautela fogli di carta, condividendo le loro rispettive poesie."
+	bl "Si scambiano con cautela i fogli, condividendo le rispettive poesie."
 	elseif cl == 912 then
 	updateYuri('2','i')
-	bl "Mentre leggono in sincronia, osservo come cambia l'espressione di ciascuna."
+	bl "Mentre leggono contemporaneamente, osservo come cambia l'espressione di ciascuna."
 	elseif cl == 913 then
 	bl "Le sopracciglia di Natsuki si aggrottano per la frustrazione."
 	elseif cl == 914 then
 	bl "Intanto, Yuri sorride tristemente."
 	elseif cl == 915 then
 	updateNatsuki('1','q')
-	n "(Che lingua è questa...?)"
+	n "(Che razza di linguaggio è questo...?)"
 	elseif cl == 916 then
 	updateYuri('2','f')
 	y "Eh?"
@@ -219,9 +219,9 @@ function ch21script()
 	updateNatsuki('2','c')
 	n "Oh, non è niente."
 	elseif cl == 919 then
-	bl "Natsuki rimanda la poesia sul tavolo con una mano, in modo sprezzante."
+	bl "Natsuki rimette sprezzante la poesia sul banco con una mano."
 	elseif cl == 920 then
-	n "Immagino che si possa dire che è elaborata."
+	n "Diciamo che è...ricercata."
 	elseif cl == 921 then
 	updateYuri('2','i')
 	y "Ah-- Grazie..."
@@ -232,28 +232,28 @@ function ch21script()
 	n "Carina?"
 	elseif cl == 924 then
 	updateYuri('1','h')
-	n "Non hai colto del tutto il simbolismo o qualcosa?"
+	n "Ti è sfuggito del tutto il simbolismo o cosa?"
 	elseif cl == 925 then
-	n "È chiaramente sul sentimento di arrendersi."
+	n "Parla chiaramente della sensazione di voler mollare tutto."
 	elseif cl == 926 then
 	n "Come può essere carina?"
 	elseif cl == 927 then
 	updateYuri('3','f')
-	y "S-Sì lo so!"
+	y "L-Lo so!"
 	elseif cl == 928 then
 	y "Volevo solo dire..."
 	elseif cl == 929 then
 	updateYuri('3','h')
-	y "Il linguaggio, immagino..."
+	y "Il linguaggio, suppongo..."
 	elseif cl == 930 then
 	y "Stavo cercando di dire qualcosa di gentile..."
 	elseif cl == 931 then
 	n "Eh?"
 	elseif cl == 932 then
 	updateNatsuki('4','w')
-	n "Vuoi dire che devi fare così tanto sforzo per trovare qualcosa di gentile da dire?"
+	n "Vuoi dire che devi sforzarti così tanto per trovare qualcosa di gentile da dire?"
 	elseif cl == 933 then
-	n "Grazie, ma non è venuto affatto gentile!"
+	n "Grazie, ma non è suonato per niente gentile!"
 	elseif cl == 934 then
 	updateYuri('1','i')
 	y "Ehm..."
@@ -263,28 +263,28 @@ function ch21script()
 	updateNatsuki('5','x')
 	n "Hmph."
 	elseif cl == 937 then
-	n "Se stavo cercando suggerimenti, avrei chiesto a qualcuno che l'ha apprezzata davvero."
+	n "Se avessi voluto dei suggerimenti, li avrei chiesti a qualcuno a cui è piaciuta davvero."
 	elseif cl == 938 then
-	n "E lo hanno fatto, tra l'altro."
+	n "E a qualcuno è piaciuta, tra l'altro."
 	elseif cl == 939 then
 	updateNatsuki('5','e')
 	n "Monika l'ha apprezzata."
 	elseif cl == 940 then
 	cw('n',"E anche "..player.."!")
 	elseif cl == 941 then
-	n "Quindi, basandomi su questo, sarò lieta di darti alcuni suggerimenti miei."
+	n "Quindi, visto questo, sarò felice di darti qualche consiglio anch'io."
 	elseif cl == 942 then
 	n "Prima di tutto--"
 	elseif cl == 943 then
 	updateYuri('2','l')
 	y "Scusa..."
 	elseif cl == 944 then
-	y "Apprezzo l'offerta, ma ho passato molto tempo a stabilire il mio stile di scrittura."
+	y "Apprezzo l'offerta, ma ho impiegato molto tempo a definire il mio stile di scrittura."
 	elseif cl == 945 then
 	updateYuri('2','h')
-	y "Non mi aspetto che cambi in tempi brevi, a meno che non trovi qualcosa di particolarmente ispirante."
+	y "Non credo che cambierà tanto presto, a meno di imbattermi in qualcosa di particolarmente stimolante."
 	elseif cl == 945 then
-	y "E non l'ho ancora fatto."
+	y "E finora non è successo."
 	elseif cl == 946 then
 	updateNatsuki('1','o')
 	n "Nn...!"
@@ -292,7 +292,7 @@ function ch21script()
 	updateYuri('1','k')
 	cw('y',"E anche "..player.." ha apprezzato la mia poesia, lo sai.")
 	elseif cl == 948 then
-	y "Mi ha persino detto che era impressionata."
+	y "Mi ha persino detto che ne era rimasto colpito."
 	elseif cl == 949 then
 	audioUpdate('0')
 	bl "Natsuki si alza improvvisamente."
@@ -300,7 +300,7 @@ function ch21script()
 	updateNatsuki('4','y')
 	n "Oh?"
 	elseif cl == 951 then
-	n "Non mi ero accorta che fossi così impegnata a impressionare il nostro nuovo membro, Yuri."
+	n "Non mi ero accorta che ci tenessi così tanto a fare colpo sul nostro nuovo membro, Yuri."
 	elseif cl == 952 then
 	audioUpdate('7')
 	updateYuri('1','n')
@@ -316,29 +316,29 @@ function ch21script()
 	bl "Yuri si alza anche lei."
 	elseif cl == 957 then
 	updateYuri('2','r')
-	cw('y',"Forse sei solo gelosa di come "..player.." apprezzi i miei consigli più dei tuoi!")
+	cw('y',"Forse sei solo gelosa perché "..player.." apprezza i miei consigli più di quanto abbia apprezzato i tuoi!")
 	elseif cl == 958 then
 	updateNatsuki('1','e')
-	n "Ehi! E come fai a sapere che non ha apprezzato i miei consigli di più?"
+	n "Eh?! E come fai a sapere che non ha apprezzato più i miei consigli?"
 	elseif cl == 959 then
 	n "Sei così piena di te?"
 	elseif cl == 960 then
 	updateYuri('3','h')
-	y "I-..."
+	y "Io...!"
 	elseif cl == 961 then
 	y "No..."
 	elseif cl == 962 then
 	y "Se fossi piena di me..."
 	elseif cl == 963 then
 	updateYuri('1','r')
-	y "...Farei deliberatamente di tutto per rendere tutto ciò che faccio eccessivamente carino!"
+	y "...Farei di tutto, di proposito, per rendere sdolcinato all'eccesso tutto quello che faccio!"
 	elseif cl == 964 then
 	updateNatsuki('1','o')
 	n "Uuuuuu...!"
 	elseif cl == 965 then
 	n "Beh, lo sai cosa?!"
 	elseif cl == 966 then
-	cw('n',"Non ero io che ho magicamente fatto crescere le mie tette di una taglia appena "..player.." ha iniziato a comparire!!")
+	cw('n',"Non sono io quella a cui sono magicamente cresciute le tette di una taglia appena "..player.." ha cominciato a farsi vedere!!")
 	elseif cl == 967 then
 	updateYuri('3','p')
 	y "N-Natsuki!!"
@@ -346,9 +346,9 @@ function ch21script()
 	updateMonika('3','l',-40)
 	updateYuri('3','p',80)
 	updateNatsuki('1','o',200)
-	m "Ehm, Natsuki, è un po'--"
+	m "Ehm, Natsuki, questo è un po'--"
 	elseif cl == 969 then
-	cw('ny',"Non c'entri tu!")
+	cw('ny',"Non ti riguarda!")
 	event_init('ny_argument')
 	elseif cl == 970 then
 	hideMonika()
@@ -356,78 +356,78 @@ function ch21script()
 	updateNatsuki('1','o',150)
 	audioUpdate('7g')
 	event_start('ny_argument')
-	y "Scaricare le tue insicurezze sugli altri in quel modo..."
+	y "Prendersela con gli altri per le tue insicurezze in quel modo..."
 	elseif cl == 971 then
-	y "Agisci davvero giovane come appari, Natsuki."
+	y "Ti comporti davvero come una ragazzina, proprio come sembri, Natsuki."
 	elseif cl == 972 then
 	updateNatsuki('4','o')
-	n "Io? Guarda chi parla, tu che vuoi essere una bitch spigolosa!"
+	n "Io? Guarda chi parla, stronza che vuole fare la dark a tutti i costi!"
 	elseif cl == 973 then
-	y "Spigoloso...?"
+	y "Dark...?"
 	elseif cl == 974 then
 	updateYuri('2','r')
-	y "Mi dispiace che il mio stile di vita sia troppo per qualcuno della tua età mentale da comprendere!"
+	y "Mi dispiace che il mio stile di vita sia troppo complicato da capire per una della tua età mentale!"
 	elseif cl == 975 then
 	updateNatsuki('4','f')
 	n "Vedi??"
 	elseif cl == 976 then
-	n "Dire solo questo dimostra il mio punto!"
+	n "Dire una cosa del genere dimostra che ho ragione!"
 	elseif cl == 977 then
 	updateNatsuki('4','e')
-	n "La maggior parte delle persone impara a superare se stessa dopo la scuola media, lo sai."
+	n "La maggior parte delle persone smette di prendersi così sul serio dopo le medie, sai."
 	elseif cl == 978 then
-	y "Se vuoi dimostrare qualcosa, allora smetti di molestare gli altri con la tua atteggiamento nauseante!"
+	y "Se vuoi dimostrare qualcosa, smetti di tormentare gli altri con il tuo atteggiamento nauseante!"
 	elseif cl == 979 then
-	y "Pensi che puoi compensare la tua personalità tossica solo vestendoti e agendo in modo carino?"
+	y "Pensi di poter compensare la tua personalità tossica solo vestendoti e comportandoti da carina?"
 	elseif cl == 980 then
 	updateYuri('1','k')
-	y "L'unica cosa carina di te è quanto ci provi."
+	y "L'unica cosa carina di te è quanto ti sforzi di esserlo."
 	elseif cl == 981 then
 	updateNatsuki('2','y')
-	n "Wow, fai attenzione o potresti tagliarti con quel bordo, Yuri."
+	n "Wow, attenta a non tagliarti con tutto quel dark, Yuri."
 	elseif cl == 982 then
-	n "Oh, scusa... Lo fai già, non è così?"
+	n "Oh, scusa... Ah già, lo fai già, vero?"
 	elseif cl == 983 then
 	updateYuri('3','n')
-	y "H-Hai appena accusato me di tagliarmi??"
+	y "M-Mi hai appena accusata di tagliarmi??"
 	elseif cl == 984 then
 	updateYuri('3','r')
-	y "Che diavolo c'è che non va nella tua testa?!"
+	y "Che cazzo hai che non va nella testa?!"
 	elseif cl == 985 then
 	updateNatsuki('1','e')
 	n "Sì, continua!"
 	elseif cl == 986 then
-	cw('n',"Lascia che "..player.." senta tutto quello che pensi davvero!")
+	cw('n',"Fai sentire a "..player.." tutto quello che pensi davvero!")
 	elseif cl == 987 then
-	n "Sono sicura che sarà sopra di te dopo questo!"
+	n "Sono sicura che perderà la testa per te dopo questo!"
 	elseif cl == 988 then
 	updateYuri('3','n')
 	y "A-Ah--!"
 	elseif cl == 989 then
-	bl "Improvvisamente, Yuri si volta verso di me, come se avesse appena notato che ero qui."
+	bl "Di colpo, Yuri si volta verso di me, come se si fosse appena accorta che ero lì."
 	elseif cl == 990 then
 	updateYuri('2','n')
 	cw('y',player.."...!")
 	elseif cl == 991 then
-	y "Lei-- Lei sta solo cercando di farmi sembrare cattiva...!"
+	y "Lei-- Sta solo cercando di farmi fare brutta figura...!"
 	elseif cl == 992 then
 	updateNatsuki('4','w')
 	n "Non è vero!"
 	elseif cl == 993 then
-	n "L'ha iniziata lei!"
+	n "È stata lei a cominciare!"
 	elseif cl == 994 then
 	updateNatsuki('1','g')
 	updateYuri('1','t')
 	mc "..."
 	elseif cl == 995 then
 	style_edited = true
-	cw('bl',"Come mi sono finito in questo in primo luogo?!",'nwfast')
+	cw('bl',"Come ci sono finito in mezzo a questa storia?!",'nwfast')
 	elseif cl == 996 then
 	cw('bl',"Non è che io sappia qualcosa sulla scrittura...",'nwfast')
 	elseif cl == 997 then
-	cw('bl',"Ma chiunque io sia d'accordo, probabilmente mi penseranno meglio!",'nwfast')
+	cw('bl',"Ma quella con cui sarò d'accordo avrà sicuramente una migliore opinione di me!",'nwfast')
 	elseif cl == 998 then
-	cw('bl',"Quindi, ovviamente sarà...!",'nwfast')
+	cw('bl',"Quindi è ovvio che sarà...!",'nwfast')
 	elseif cl == 999 then
 	ch21_endmenu()
 	elseif cl >= 1000 and cl <= 1005 then
@@ -453,44 +453,44 @@ function ch21script()
 	cw('m',"Ehi, "..player.."...")
 	elseif cl == 1011 then
 	updateMonika('1','e')
-	m "Perché non\nusciamo fuori\nper un po'?"
+	m "Perché non\nandiamo un po'\nfuori?"
 	elseif cl == 1012 then
-	m "Ok?"
+	m "Va bene?"
 	elseif cl == 1013 then
 	event_end('ny_argument2')
 	bgUpdate('corridor')
 	updateMonika('1','n',80)
-	m "Mi dispiace per quello..."
+	m "Scusa per questa scena..."
 	elseif cl == 1014 then
-	m "Non avrebbero dovuto coinvolgerti."
+	m "Non avrebbero dovuto provare a coinvolgerti."
 	elseif cl == 1015 then
 	updateMonika('1','e')
-	m "Probabilmente è meglio che restiamo fuori da questo..."
+	m "Probabilmente è meglio starcene fuori da questa storia..."
 	elseif cl == 1016 then
-	m "Tornaremo dentro quando avranno finito di urlare."
+	m "Torneremo dentro quando avranno finito di urlare."
 	elseif cl == 1017 then
 	updateMonika('5a')
 	m "Ahaha..."
 	elseif cl == 1018 then
-	m "Che presidente sono, giusto?"
+	m "Bella Presidente che sono, vero?"
 	elseif cl == 1019 then
 	updateMonika('1','m')
-	m "Non riesco nemmeno a confrontarmi adeguatamente con i miei stessi membri del club..."
+	m "Non riesco nemmeno ad affrontare come si deve le ragazze del mio stesso club..."
 	elseif cl == 1020 then
-	m "Voglio solo essere un po' più assertiva a volte."
+	m "Vorrei solo riuscire a essere un po' più decisa, ogni tanto."
 	elseif cl == 1021 then
-	m "Ma non riesco mai a mettere piede contro gli altri..."
+	m "Ma non riesco mai a impormi sugli altri..."
 	elseif cl == 1022 then
 	updateMonika('1','e')
-	m "Capisci, giusto?"
+	m "Mi capisci, vero?"
 	elseif cl == 1023 then
 	m "Comunque..."
 	elseif cl == 1024 then
 	updateMonika('1','a')
-	m "Se questo ti fa voler passare meno tempo con gli altri, va bene."
+	m "Se per questo vuoi passare meno tempo con le altre, va bene così."
 	elseif cl == 1025 then
 	updateMonika('1','j')
-	m "Sarei felice di passare il tempo con te invece..."
+	m "Sarei felice di passare invece del tempo con te..."
 	elseif cl == 1026 then
 	hideMonika()
 	bl "Improvvisamente, Natsuki esce correndo dall'aula."
@@ -502,76 +502,76 @@ function ch21script()
 	pause(0.75)
 	elseif cl == 1029 then
 	hideNatsuki()
-	bl "Scappa via rapidamente."
+	bl "Scappa via in fretta."
 	elseif cl == 1030 then
 	updateMonika('1','l',80)
-	m "Oh caro..."
+	m "Oh, cielo..."
 	elseif cl == 1031 then
 	m "...Beh, sembra che abbiano finito..."
 	elseif cl == 1032 then
 	bgUpdate('club_day2')
 	hideAll()
-	y "Non l'ho detto per davvero..."
+	y "Non dicevo sul serio..."
 	elseif cl == 1033 then
-	y "Non l'ho detto per davvero..."
+	y "Non dicevo sul serio..."
 	elseif cl == 1034 then
-	y "Non l'ho detto per davvero..."
+	y "Non dicevo sul serio..."
 	elseif cl == 1035 then
-	bl "Yuri sta dondolandosi avanti e indietro sulla sua sedia con le palme sulla fronte."
+	bl "Yuri si dondola avanti e indietro al banco, con i palmi sulla fronte."
 	elseif cl == 1036 then
 	mc "Yuri...?"
 	elseif cl == 1037 then
 	updateYuri('4','d2',80)
-	y "Non l'ho detto per davvero!!"
+	y "Non dicevo sul serio!!"
 	elseif cl == 1038 then
-	mc "I-Lo credo..."
+	mc "T-Ti credo..."
 	elseif cl == 1039 then
 	bl "Non ho idea di cosa Yuri possa aver detto a Natsuki."
 	elseif cl == 1040 then
-	bl "O fatto."
+	bl "O di cosa possa averle fatto."
 	elseif cl == 1041 then
 	cw('y',player..".")
 	elseif cl == 1042 then
-	y "Per favore non odiarmi."
+	y "Ti prego, non odiarmi."
 	elseif cl == 1043 then
-	y "Per favore!"
+	y "Ti prego!"
 	elseif cl == 1044 then
 	y "Non sono così!"
 	elseif cl == 1045 then
-	y "C'è qualcosa che non va in me oggi..."
+	y "Oggi c'è qualcosa che non va in me..."
 	elseif cl == 1046 then
 	updateMonika('1','d',-40)
 	m "Va bene, Yuri."
 	elseif cl == 1047 then
-	m "Sappiamo che non l'hai detto per davvero."
+	m "Sappiamo che non dicevi sul serio."
 	elseif cl == 1048 then
 	updateMonika('1','j')
-	m "Comunque, sono sicura che Natsuki lo dimenticherà entro domani."
+	m "Inoltre, sono sicura che Natsuki se ne sarà dimenticata entro domani."
 	elseif cl == 1049 then
 	updateMonika('1','a')
-	m "Completamente."
+	m "Del tutto."
 	elseif cl == 1050 then
 	updateYuri('4','b2')
 	y "..."
 	elseif cl == 1051 then
-	m "Comunque, la riunione è finita, quindi puoi andare a casa ora se vuoi."
+	m "Comunque, l'incontro è finito, quindi puoi andare a casa, se vuoi."
 	elseif cl == 1052 then
 	updateYuri('4','a2')
 	y "..."
 	elseif cl == 1053 then
 	bl "Yuri mi guarda come se volesse dire qualcosa."
 	elseif cl == 1054 then
-	bl "Ma continua a guardare Monika."
+	bl "Ma continua a lanciare occhiate a Monika."
 	elseif cl == 1055 then
 	updateYuri('2','v')
-	y "T-Puoi andare prima tu, Monika..."
+	y "P-Puoi andare prima tu, Monika..."
 	elseif cl == 1056 then
 	y "Vorrei restare un po' di più."
 	elseif cl == 1057 then
 	updateMonika('2','k')
-	m "Sono la Presidente, quindi dovrei essere l'ultima ad uscire."
+	m "Sono la Presidente, quindi dovrei essere l'ultima a uscire."
 	elseif cl == 1058 then
-	m "Aspetterò che tu finisca."
+	m "Aspetto che tu abbia finito."
 	elseif cl == 1059 then
 	updateMonika('2','a')
 	updateYuri('4','b2')
@@ -579,12 +579,12 @@ function ch21script()
 	elseif cl == 1060 then
 	y "..."
 	elseif cl == 1061 then
-	y "Beh-- Sono la Vice Presidente, quindi..."
+	y "Beh-- Sono la Vicepresidente, quindi..."
 	elseif cl == 1062 then
-	y "Per favore lasciami prendere quella responsabilità oggi."
+	y "Ti prego, lascia che oggi me ne occupi io."
 	elseif cl == 1063 then
 	updateMonika('2','i')
-	m "Suona un po' come se non volessi che io sia qui per qualcosa, Yuri."
+	m "Sembra quasi che tu non mi voglia qui per qualche motivo, Yuri."
 	elseif cl == 1064 then
 	updateYuri('3','p')
 	y "N-Non è quello!"
@@ -593,25 +593,25 @@ function ch21script()
 	y "Non è quello..."
 	elseif cl == 1066 then
 	updateYuri('3','n')
-	y "Io solo..."
+	y "È solo che io..."
 	elseif cl == 1067 then
 	updateYuri('3','q')
-	cw('y',"Non ho avuto molto tempo per discutere il mio libro con "..player.."...")
+	cw('y',"Non ho avuto molte occasioni per parlare del mio libro con "..player.."...")
 	elseif cl == 1068 then
-	y "Sarebbe solo...imbarazzante con te che ascolti..."
+	y "Sarebbe solo...imbarazzante con te ad ascoltare..."
 	elseif cl == 1069 then
 	updateMonika('1','r')
 	m "*Sospirio*"
 	elseif cl == 1070 then
 	updateMonika('1','d')
-	m "Immagino di non avere davvero una scelta, vero?"
+	m "Suppongo di non avere molta scelta, vero?"
 	elseif cl == 1071 then
 	updateYuri('1','t')
-	y "I-Mi dispiace di aver causato problemi..."
+	y "M-Mi dispiace di aver creato problemi..."
 	event_init('yuri_glitch')
 	elseif cl == 1072 then
 	updateYuri('1','s')
-	cw('y',"Ma apprezzo davvero che tu capisca",'nw')
+	cw('y',"Ma apprezzo davvero che tu capi",'nw')
 	elseif cl == 1073 then
 	audioUpdate('g1')
 	event_start('yuri_glitch')

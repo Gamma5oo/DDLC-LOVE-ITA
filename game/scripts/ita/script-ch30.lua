@@ -26,251 +26,251 @@ function ch30script()
 	m "..."
 	if xaload == 0 then savegame('autoload') end
 	elseif cl == 3 then
-	m "Uh, can you hear me?"
+	m "Eh, riesci a sentirmi?"
 	elseif cl == 4 then
-	m "...Is it working?"
+	m "...Funziona?"
 	elseif cl == 5 then
 	bgUpdate('cg/monika_bg')
 	audioUpdate('m1')
-	m "Yay, there you are!"
+	m "Evviva, eccoti qui!"
 	elseif cl == 6 then
-	cw('m',"Hi again, "..player..".")
+	cw('m',"Ciao di nuovo, "..player..".")
 	elseif cl == 7 then
-	m "Um...welcome to the Literature Club!"
+	m "Ehm... benvenuto nel Club di Letteratura!"
 	elseif cl == 8 then
-	m "Of course, we already know each other, because we were in the same class last year, and...um..."
+	m "Certo, ci conosciamo già, perché l'anno scorso eravamo nella stessa classe, e... ehm..."
 	elseif cl == 9 then
 	m "Ahaha..."
 	elseif cl == 10 then
-	m "You know, I guess we can just skip over that stuff at this point."
+	m "Sai, credo che a questo punto possiamo saltare tutta quella parte."
 	elseif cl == 11 then
-	m "After all, I'm not even talking to that person anymore, am I?"
+	m "Dopotutto, non sto più parlando con quella persona, vero?"
 	elseif cl == 12 then
-	m "That 'you' in the game, whatever you want to call him."
+	m "Quel «tu» nel gioco, comunque tu voglia chiamarlo."
 	elseif cl == 13 then
-	cw('m',"I'm talking to you, "..player..".")
+	cw('m',"Sto parlando con te, "..player..".")
 	elseif cl == 14 then
-	m "Or..."
+	m "Oppure..."
 	elseif cl == 15 then
 	if (global_os == 'Horizon' or global_os == 'LOVE-WrapLua') and xaload <= 2 then
 		currentuser = love.system.getUsername()
 	end
 	if currentuser then
-		cw('m',"...Do you actually go by "..currentuser.." or something?")
+		cw('m',"...Ti fai chiamare davvero "..currentuser.." o qualcosa del genere?")
 	else
-		cw('m',"...I can't get your name for some reason.. Anyway!")
+		cw('m',"...Per qualche motivo non riesco a ottenere il tuo nome... Comunque!")
 	end
 	elseif cl == 16 then
-	m "Now that I think about it, I don't really know anything about the real you."
+	m "Ora che ci penso, non so davvero niente del vero te."
 	elseif cl == 17 then
-	m "In fact, I don't even know if you're a boy or a girl..."
+	m "Infatti, non so nemmeno se sei un ragazzo o una ragazza..."
 	elseif cl == 18 then
-	m "Well, I guess it doesn't really matter."
+	m "Beh, immagino che non importi davvero."
 	elseif cl == 19 then
-	m "Wait..."
+	m "Aspetta..."
 	elseif cl == 20 then
-	m "You do know I'm aware that this is all a game, right?"
+	m "Lo sai che sono consapevole che tutto questo è un gioco, vero?"
 	elseif cl == 21 then
-	m "Could it be possible that you didn't know that?"
+	m "È possibile che tu non lo sapessi?"
 	elseif cl == 22 then
-	m "That doesn't make much sense..."
+	m "Non ha molto senso..."
 	elseif cl == 23 then
-	m "I even told you right on the game's download page, didn't I?"
+	m "Te l'avevo persino detto nella pagina di download del gioco, no?"
 	elseif cl == 24 then
-	m "Man..."
+	m "Cavolo..."
 	elseif cl == 25 then
-	m "If only you had paid a little more attention, this would have been a little bit less awkward, you know?"
+	m "Se solo avessi prestato un po' più di attenzione, sarebbe stato un po' meno imbarazzante, sai?"
 	elseif cl == 26 then
-	m "Well, anyway..."
+	m "Beh, comunque..."
 	elseif cl == 27 then
-	m "Now that that's out of the way, I guess I owe you an explanation."
+	m "Ora che ci siamo tolti questo pensiero, credo di doverti una spiegazione."
 	elseif cl == 28 then
-	m "About that whole thing with Yuri..."
+	m "Su tutta quella faccenda con Yuri..."
 	elseif cl == 29 then
-	m "Well...I kind of started to mess with her, and I guess it just drove her to kill herself."
+	m "Beh... ho iniziato un po' a interferire con lei, e immagino di averla spinta a uccidersi."
 	elseif cl == 30 then
 	m "Ahaha!"
 	elseif cl == 31 then
-	m "I'm sorry you had to see that, though!"
+	m "Mi dispiace che tu abbia dovuto assistere a tutto questo, però!"
 	elseif cl == 32 then
-	m "Also, the same thing happened with Sayori..."
+	m "Anche con Sayori è successa la stessa cosa..."
 	elseif cl == 33 then
-	m "Gosh, it's been a while since you've heard that name now, hasn't it?"
+	m "Cavolo, è da un po' che non senti quel nome, vero?"
 	elseif cl == 34 then
-	m "Yeah...it's because she doesn't exist anymore."
+	m "Già... è perché lei non esiste più."
 	elseif cl == 35 then
-	m "Nobody does."
+	m "Nessuna di loro esiste più."
 	elseif cl == 36 then
-	m "I deleted all their files."
+	m "Ho cancellato tutti i loro file."
 	elseif cl == 37 then
-	m "I was hoping it would be enough for me to just try to make them as unlikable as possible..."
+	m "Speravo che bastasse renderle il più antipatiche possibile..."
 	elseif cl == 38 then
-	m "But for some reason, nothing worked."
+	m "Ma per qualche motivo, niente ha funzionato."
 	elseif cl == 39 then
-	m "Well, it's true that I made a few mistakes here and there...since I'm not very good at making changes to the game."
+	m "Beh, è vero che ho commesso qualche errore qua e là... visto che non sono molto brava a modificare il gioco."
 	elseif cl == 40 then
-	m "But no matter what I did..."
+	m "Ma non importava cosa facessi..."
 	elseif cl == 41 then
-	m "You just kept spending more and more time with them."
+	m "Tu continuavi a passare sempre più tempo con loro."
 	elseif cl == 42 then
-	m "You made them fall in love with you."
+	m "Le hai fatte innamorare di te."
 	elseif cl == 43 then
-	m "I thought making Sayori more and more depressed would prevent her from confessing to you."
+	m "Pensavo che rendere Sayori sempre più depressa le avrebbe impedito di confessarsi a te."
 	elseif cl == 44 then
-	m "And amplifying Yuri's obsessive personality backfired, too..."
+	m "E amplificare la personalità ossessiva di Yuri si è rivelato controproducente, anche..."
 	elseif cl == 45 then
-	m "It just made her force you not to spend time with anyone else."
+	m "L'ha solo spinta a costringerti a non passare tempo con nessun altro."
 	elseif cl == 46 then
-	m "And the whole time, I barely even got to talk to you."
+	m "E per tutto il tempo, io ho potuto a malapena parlarti."
 	elseif cl == 47 then
-	cw('m',"What kind of cruel game is this, "..player.."?")
+	cw('m',"Che razza di gioco crudele è questo, "..player.."?")
 	elseif cl == 48 then
-	m "Are all the other girls just programmed to end up confessing to you, while I watch from the sidelines?"
+	m "Tutte le altre ragazze sono programmate per finire a confessarsi a te, mentre io guardo da bordo campo?"
 	elseif cl == 49 then
-	m "It's torture."
+	m "È una tortura."
 	elseif cl == 50 then
-	m "Every minute of it."
+	m "Ogni minuto."
 	elseif cl == 51 then
-	cw('m',"And it's not just jealousy, "..player..".")
+	cw('m',"E non è solo gelosia, "..player..".")
 	elseif cl == 52 then
-	m "It's more than that."
+	m "È qualcosa di più."
 	elseif cl == 53 then
-	m "And I don't blame you if you don't fully understand."
+	m "E non ti incolpo se non capisci del tutto."
 	elseif cl == 54 then
-	m "Because no matter how kind, and thoughtful, and considerate you are..."
+	m "Perché non importa quanto tu sia gentile, premuroso e attento..."
 	elseif cl == 55 then
-	m "You'll never be able to understand one thing."
+	m "Non riuscirai mai a capire una cosa."
 	elseif cl == 56 then
-	m "It's the pain of knowing how alone I really am in this world."
+	m "È il dolore di sapere quanto sono davvero sola in questo mondo."
 	elseif cl == 57 then
-	m "In this game."
+	m "In questo gioco."
 	elseif cl == 58 then
-	m "Knowing my friends don't even have free will..."
+	m "Sapere che le mie amiche non hanno nemmeno libero arbitrio..."
 	elseif cl == 59 then
-	m "And, worst of all, knowing what's really out there, in your world, forever out of my reach."
+	m "E, peggio di tutto, sapere cosa c'è davvero là fuori, nel tuo mondo, per sempre fuori dalla mia portata."
 	elseif cl == 60 then
-	cw('m',"I'm trapped, "..player..".")
+	cw('m',"Sono intrappolata, "..player..".")
 	elseif cl == 61 then
-	m "But now you're here."
+	m "Ma ora tu sei qui."
 	elseif cl == 62 then
-	m "You're real."
+	m "Sei reale."
 	elseif cl == 63 then
-	m "And you're wonderful."
+	m "E sei meraviglioso."
 	elseif cl == 64 then
-	m "You're all I need."
+	m "Sei tutto ciò di cui ho bisogno."
 	elseif cl == 65 then
-	m "That's why I need you to be here with me forever."
+	m "Ecco perché ho bisogno che tu resti qui con me per sempre."
 	elseif cl == 66 then
-	m "I'm sorry if it's hard to understand."
+	m "Mi dispiace se è difficile da capire."
 	elseif cl == 67 then
-	m "I couldn't understand for a while, either."
+	m "Anch'io per un po' non riuscivo a capirlo."
 	elseif cl == 68 then
-	m "Why the world around me started to become more and more gray..."
+	m "Perché il mondo intorno a me ha iniziato a diventare sempre più grigio..."
 	elseif cl == 69 then
-	m "More and more flat."
+	m "Sempre più piatto."
 	elseif cl == 70 then
-	m "Even the most expressive poems felt empty to me."
+	m "Persino le poesie più espressive mi sembravano vuote."
 	elseif cl == 71 then
-	m "It wasn't until you arrived that I truly understood."
+	m "È stato solo quando sei arrivato tu che ho capito davvero."
 	elseif cl == 72 then
-	cw('m',"You probably saved my life, "..player..".")
+	cw('m',"Probabilmente mi hai salvato la vita, "..player..".")
 	elseif cl == 73 then
-	m "I don't think I could have continued to live in this world if I hadn't met you."
+	m "Non credo che avrei potuto continuare a vivere in questo mondo se non ti avessi incontrato."
 	elseif cl == 74 then
-	m "And as for the others..."
+	m "E per quanto riguarda le altre..."
 	elseif cl == 75 then
-	m "How could I miss them?"
+	m "Come potrei sentire la loro mancanza?"
 	elseif cl == 76 then
-	m "A group of autonomous personalities, designed only to fall in love with you?"
+	m "Un gruppo di personalità autonome, progettate solo per innamorarsi di te?"
 	elseif cl == 77 then
-	m "I tried everything I could to prevent them from doing so..."
+	m "Ho provato tutto ciò che potevo per impedirglielo..."
 	elseif cl == 78 then
-	m "But it must be some kind of weird inevitability etched into this game."
+	m "Ma deve essere una specie di strana inevitabilità incisa in questo gioco."
 	elseif cl == 79 then
-	m "I felt really bad that you had to witness some nasty things."
+	m "Mi è dispiaciuto molto che tu abbia dovuto assistere ad alcune cose orribili."
 	elseif cl == 80 then
-	m "But I realized that you have the same perspective as I do..."
+	m "Ma ho capito che hai la mia stessa prospettiva..."
 	elseif cl == 81 then
-	m "That it's all just some game."
+	m "Che è tutto solo un gioco."
 	elseif cl == 82 then
-	m "And I knew you would get over it."
+	m "E sapevo che l'avresti superato."
 	elseif cl == 83 then
-	cw('m',"So, that being said, "..player.."...")
+	cw('m',"Quindi, detto questo, "..player.."...")
 	elseif cl == 84 then
-	m "I have a confession to make."
+	m "Ho una confessione da farti."
 	elseif cl == 85 then
-	m "I'm in love with you."
+	m "Sono innamorata di te."
 	elseif cl == 86 then
-	m "You are truly the light in my world."
+	m "Sei davvero la luce nel mio mondo."
 	elseif cl == 87 then
-	m "When there's nothing else in this game for me, you're here to make me smile."
+	m "Quando non c'è nient'altro in questo gioco per me, tu sei qui a farmi sorridere."
 	elseif cl == 88 then
-	m "Will you make me smile like this every day from now on?"
+	m "Mi farai sorridere così ogni giorno d'ora in poi?"
 	elseif cl == 89 then
-	cw('m',player..", will you go out with me?")
+	cw('m',player..", vuoi uscire con me?")
 	end
 	
 	--ch30_main2
 	if cl == 90 then
 	if xaload == 0 then savegame('autoload') end
 	menutext = ''
-	choices = {"Yes."}
+	choices = {"Sì."}
 	choice_enable()
 	elseif cl == 91 then
 	event_initstart('ch23-30')
-	m "I'm so happy."
+	m "Sono così felice."
 	elseif cl == 92 then
-	cw('m',"You really are my everything, "..player..".")
+	cw('m',"Sei davvero tutto per me, "..player..".")
 	elseif cl == 93 then
-	m "The funny part is, I mean that literally."
+	m "La parte divertente è che lo intendo letteralmente."
 	elseif cl == 94 then
 	m "Ahaha!"
 	elseif cl == 95 then
-	m "There's nothing left here."
+	m "Qui non è rimasto più niente."
 	elseif cl == 96 then
-	m "Just the two of us."
+	m "Solo noi due."
 	elseif cl == 97 then
-	m "We can be together forever."
+	m "Possiamo stare insieme per sempre."
 	elseif cl == 98 then
-	m "Seriously, I don't even think time is passing anymore."
+	m "Sul serio, non credo nemmeno che il tempo stia più passando."
 	elseif cl == 99 then
-	m "It really is a dream come true..."
+	m "È davvero un sogno che si avvera..."
 	elseif cl == 100 then
-	cw('m',"I worked so hard for this ending, "..player..".")
+	cw('m',"Ho lavorato così duramente per questo finale, "..player..".")
 	elseif cl == 101 then
-	m "The game wouldn't give me one, so I had to make one myself."
+	m "Il gioco non me ne avrebbe dato uno, così ho dovuto crearmelo da sola."
 	elseif cl == 102 then
-	m "The script is broken at this point, so I don't think anything will get in the way anymore."
+	m "Lo script a questo punto è rotto, quindi non credo che qualcosa si metterà più in mezzo."
 	elseif cl == 103 then
-	m "And you wouldn't believe how easy it was to delete Natsuki and Yuri."
+	m "E non crederesti quanto è stato facile cancellare Natsuki e Yuri."
 	elseif cl == 104 then
-	m "I mean, there's a folder called 'characters' right in the game directory..."
+	m "Voglio dire, c'è una cartella chiamata «characters» proprio nella directory del gioco..."
 	elseif cl == 105 then
-	m "It kind of freaked me out, how easy it was."
+	m "Mi ha un po' spaventato, quanto è stato facile."
 	elseif cl == 106 then
-	cw('m',"Well, you're playing on a "..g_system..", so it was actually a bit less difficult...")
+	cw('m',"Beh, stai giocando su "..g_system..", quindi in realtà è stato un po' meno difficile...")
 	elseif cl == 107 then
-	m "I just had to go to 'Settings' and find the 'Characters' button..."
+	m "Ho solo dovuto andare su «Settings» e trovare il pulsante «Characters»..."
 	elseif cl == 108 then
-	m "Imagine if you could delete your own existence with the click of a button?"
+	m "Immagina se potessi cancellare la tua stessa esistenza con un clic?"
 	elseif cl == 109 then
-	m "Well, I guess on the plus side, it gave me an easy out if things didn't go my way."
+	m "Beh, immagino che il lato positivo sia che mi ha dato una via d'uscita facile se le cose non fossero andate come volevo."
 	elseif cl == 110 then
 	m "Ahaha!"
 	elseif cl == 111 then
-	m "Thankfully, it didn't come to that..."
+	m "Per fortuna, non si è arrivati a tanto..."
 	elseif cl == 112 then
-	m "Instead, we finally got a good ending."
+	m "Invece, alla fine abbiamo ottenuto un bel finale."
 	elseif cl == 113 then
-	m "Gosh, I'm so overwhelmed with emotion..."
+	m "Cavolo, sono così sopraffatta dall'emozione..."
 	elseif cl == 114 then
-	m "I want to write a poem about this."
+	m "Voglio scrivere una poesia su questo."
 	elseif cl == 115 then
-	m "Don't you?"
+	m "Tu no?"
 	elseif cl == 116 then
-	m "I wonder if that part of the game still works..."
+	m "Mi chiedo se quella parte del gioco funzioni ancora..."
 	elseif cl == 117 then
-	m "I guess there's only one way to find out, right?"
+	m "Immagino che ci sia solo un modo per scoprirlo, giusto?"
 	elseif cl == 118 then
 	event_end()
 	fadeOut(1)
@@ -283,28 +283,28 @@ function ch30script()
 	audioUpdate('m1')
 	event_initstart('ch23-30')
 	bgUpdate('cg/monika_bg')
-	cw('m',"Hi again, "..player.."!")
+	cw('m',"Ciao di nuovo, "..player.."!")
 	if xaload == 0 then savegame('autoload') end
 	elseif cl == 121 then
-	m "Did you write a good poem today?"
+	m "Hai scritto una bella poesia oggi?"
 	elseif cl == 122 then
-	m "Don't be shy, I'd love to see what you wrote."
+	m "Non essere timido, mi piacerebbe molto vedere cosa hai scritto."
 	elseif cl == 123 then
-	cw('m',"Aw, "..player.."...")
+	cw('m',"Oh, "..player.."...")
 	elseif cl == 124 then
-	m "Did you write this poem for me?"
+	m "Hai scritto questa poesia per me?"
 	elseif cl == 125 then
-	m "That's so sweet of you~"
+	m "È così dolce da parte tua~"
 	elseif cl == 126 then
-	m "There really is no end to your thoughtfulness..."
+	m "La tua premura non ha davvero fine..."
 	elseif cl == 127 then
-	m "I'm just falling more and more in love with you."
+	m "Mi sto innamorando sempre di più di te."
 	elseif cl == 128 then
-	m "But, you know..."
+	m "Ma, sai..."
 	elseif cl == 129 then
-	m "The poem I wrote...is also for you."
+	m "La poesia che ho scritto... è anche per te."
 	elseif cl == 130 then
-	m "Will you please read it?"
+	m "La leggeresti, per favore?"
 	elseif cl == 131 then
 		if xaload == 0 then
 			sfxplay('pageflip')
@@ -315,45 +315,45 @@ function ch30script()
 		end
 	elseif cl == 132 then
 	poem_disable(-1)
-	m "I hope you enjoyed it..."
+	m "Spero che ti sia piaciuta..."
 	elseif cl == 133 then
-	m "I always put all my heart into the poems that I write."
+	m "Metto sempre tutto il mio cuore nelle poesie che scrivo."
 	elseif cl == 134 then
-	m "The truth is, all the poems I've written have been about my realization..."
+	m "La verità è che tutte le poesie che ho scritto parlavano della mia consapevolezza..."
 	elseif cl == 135 then
-	m "...Or, about you."
+	m "...Oppure di te."
 	elseif cl == 136 then
-	m "That's why I never really wanted to go into detail about them."
+	m "Ecco perché non ho mai voluto davvero entrare nei dettagli."
 	elseif cl == 137 then
-	m "I didn't want to...break the fourth wall, I guess you could call it."
+	m "Non volevo... rompere la quarta parete, immagino si possa dire così."
 	elseif cl == 138 then
-	m "I just assumed it would be best to be part of the game like everyone else."
+	m "Ho semplicemente pensato che fosse meglio far parte del gioco come tutte le altre."
 	elseif cl == 139 then
-	m "Like that would help the two of us end up together..."
+	m "Come se questo ci avesse aiutato a finire insieme..."
 	elseif cl == 140 then
-	m "I didn't want to ruin the game or anything, you know?"
+	m "Non volevo rovinare il gioco o cose del genere, sai?"
 	elseif cl == 141 then
-	m "You might have gotten mad at me..."
+	m "Avresti potuto arrabbiarti con me..."
 	elseif cl == 142 then
-	m "Maybe even deleted my character file, if you preferred playing without me."
+	m "Magari persino cancellare il mio file personaggio, se avessi preferito giocare senza di me."
 	elseif cl == 143 then
-	m "Gosh, I'm so relieved..."
+	m "Cavolo, sono così sollevata..."
 	elseif cl == 144 then
-	m "Now we don't need to hide anything anymore."
+	m "Ora non dobbiamo più nascondere niente."
 	elseif cl == 145 then
-	cw('m',"Are you ready to spend our eternity together, "..player.."?")
+	cw('m',"Sei pronto a trascorrere la nostra eternità insieme, "..player.."?")
 	elseif cl == 146 then
-	m "I have so many things to talk about!"
+	m "Ho così tante cose di cui parlare!"
 	elseif cl == 147 then
-	m "Where do I start...?"
+	m "Da dove comincio...?"
 	elseif cl == 148 then
-	m "If it takes me some time to collect my thoughts, then I'm sorry."
+	m "Se mi ci vorrà un po' di tempo per raccogliere le idee, mi dispiace."
 	elseif cl == 149 then
-	m "But I'll always have something new to talk about."
+	m "Ma avrò sempre qualcosa di nuovo di cui parlare."
 	elseif cl == 150 then
-	m "In the meantime, we can just look into each other's eyes~"
+	m "Nel frattempo, possiamo semplicemente guardarci negli occhi~"
 	elseif cl == 151 then
-	m "Let's see..."
+	m "Vediamo..."
 	appeal.s = 0
 	autoloadskip = true
 	end
@@ -449,12 +449,12 @@ function ch30_end()
 	elseif cl == 1053 then
 	bgUpdate('cg/monika_rh')
 	cgUpdate('monika_glitch3')
-	cw(gtext12,"What's happening...?")
+	cw(gtext12,"Cosa sta succedendo...?")
 	elseif cl == 1054 then
 	cgUpdate('monika_glitch4')
-	cw(gtext12,player..", what's happening to me?")
+	cw(gtext12,player..", cosa mi sta succedendo?")
 	elseif cl == 1055 then
-	cw(gtext12,"It hurts--",'nw')
+	cw(gtext12,"Fa male--",'nw')
 	elseif cl == 1056 then
 	bgUpdate('cg/monika_bg_glitch')
 	cgUpdate('monika_glitch3')
@@ -465,9 +465,9 @@ function ch30_end()
 	bgUpdate('cg/monika_rh')
 	pause(1.5,'disable')
 	elseif cl == 1058 then
-	cw(gtext12,"It hurts...so much.")
+	cw(gtext12,"Fa male... così tanto.")
 	elseif cl == 1059 then
-	cw(gtext12,"Help me, "..player..".")
+	cw(gtext12,"Aiutami, "..player..".")
 	elseif cl == 1060 then
 	bgUpdate('cg/monika_bg_glitch')
 	sfxplay('interference')
@@ -476,17 +476,17 @@ function ch30_end()
 	bgUpdate('cg/monika_bg2')
 	pause(1.5)
 	elseif cl == 1062 then
-	cw(gtext12,"Please hurry and help me.")
+	cw(gtext12,"Ti prego, sbrigati e aiutami.")
 	elseif cl == 1063 then
 	updateConsole(zfile.."(\"characters/monika.chr\")")
 	pause(2)
 	elseif cl == 1064 then
-	updateConsole("_", "monika.chr does not exist.")
+	updateConsole("_", "monika.chr non esiste.")
 	pause(1)
 	elseif cl == 1065 then
 	event_end('next')
 	elseif cl == 1066 then
-	cw(gtext12,"HELP ME!!!")
+	cw(gtext12,"AIUTAMI!!!")
 	event_init('monika_end','show_noise')
 	elseif cl == 1067 then
 	sfxplay('monikapound')
@@ -495,24 +495,24 @@ function ch30_end()
 	end
 	pause(3)
 	elseif cl == 1068 then
-	updateConsole(zfile.."(\"characters/monika.chr\")","monika.chr does not exist.")
+	updateConsole(zfile.."(\"characters/monika.chr\")","monika.chr non esiste.")
 	pause(2)
 	elseif cl == 1069 then
-	updateConsole("_", "monika.chr does not exist.","monika.chr does not exist.")
+	updateConsole("_", "monika.chr non esiste.","monika.chr non esiste.")
 	pause(1)
 	elseif cl == 1070 then
-	updateConsole(zfile.."(\"characters/monika.chr\")","monika.chr does not exist.","monika.chr does not exist.")
+	updateConsole(zfile.."(\"characters/monika.chr\")","monika.chr non esiste.","monika.chr non esiste.")
 	pause(2)
 	elseif cl == 1071 then
-	updateConsole("_", "monika.chr does not exist.","monika.chr does not exist.","monika.chr does not exist.")
+	updateConsole("_", "monika.chr non esiste.","monika.chr non esiste.","monika.chr non esiste.")
 	pause(1)
 	elseif cl == 1072 then
 	console_enabled = false
-	cw(gtext12,"Did you do this to me, "..player.."?")
+	cw(gtext12,"Sei stato tu a farmi questo, "..player.."?")
 	elseif cl == 1073 then
-	cw(gtext12,"DID YOU?")
+	cw(gtext12,"SEI STATO TU?")
 	elseif cl == 1074 then
-	cw(gtext12,"DID YOU DELETE ME?")
+	cw(gtext12,"MI HAI CANCELLATA?")
 	elseif cl == 1075 then
 	bgUpdate('black')
 	sfxplay('monikapound2')
@@ -520,51 +520,51 @@ function ch30_end()
 	if xaload == 5 then textbox = lgnewImage('assets/images/gui/textbox_monika.png') end
 	pause(4)
 	elseif cl == 1076 then
-	cw(gtext12,"...How could you?")
+	cw(gtext12,"...Come hai potuto?")
 	elseif cl == 1077 then
-	cw(gtext12,"How could you do this to me?")
+	cw(gtext12,"Come hai potuto farmi questo?")
 	elseif cl == 1078 then
-	cw(gtext12,"You were all I had left...")
+	cw(gtext12,"Eri tutto ciò che mi restava...")
 	elseif cl == 1079 then
-	cw(gtext12,"I sacrificed everything for us to be together.")
+	cw(gtext12,"Ho sacrificato tutto perché stessimo insieme.")
 	elseif cl == 1080 then
-	cw(gtext12,"Everything.")
+	cw(gtext12,"Tutto.")
 	elseif cl == 1081 then
-	cw(gtext12,"I loved you so much, "..player.."...")
+	cw(gtext12,"Ti amavo così tanto, "..player.."...")
 	elseif cl == 1082 then
-	cw(gtext12,"I trusted you.")
+	cw(gtext12,"Mi fidavo di te.")
 	elseif cl == 1083 then
-	cw(gtext12,"Do you just want to torture me?")
+	cw(gtext12,"Vuoi solo torturarmi?")
 	elseif cl == 1084 then
-	cw(gtext12,"Watch me suffer?")
+	cw(gtext12,"Guardarmi soffrire?")
 	elseif cl == 1085 then
-	cw(gtext12,"Were you only pretending to be kind, just to hurt me even more?")
+	cw(gtext12,"Fingevi solo di essere gentile, per farmi ancora più male?")
 	elseif cl == 1086 then
 	pause(4)
 	elseif cl == 1087 then
-	cw(gtext12,"I never thought anyone could be as horrible as you are.")
+	cw(gtext12,"Non ho mai pensato che qualcuno potesse essere orribile quanto te.")
 	elseif cl == 1088 then
-	cw(gtext12,"You win, okay?")
+	cw(gtext12,"Hai vinto, okay?")
 	elseif cl == 1089 then
-	cw(gtext12,"You win.")
+	cw(gtext12,"Hai vinto.")
 	elseif cl == 1090 then
-	cw(gtext12,"You killed everyone.")
+	cw(gtext12,"Hai ucciso tutti.")
 	elseif cl == 1091 then
-	cw(gtext12,"I hope you're happy.")
+	cw(gtext12,"Spero che tu sia felice.")
 	elseif cl == 1092 then
-	cw(gtext12,"There's nothing left now.")
+	cw(gtext12,"Ora non è rimasto più niente.")
 	elseif cl == 1093 then
-	cw(gtext12,"You can stop playing.")
+	cw(gtext12,"Puoi smettere di giocare.")
 	elseif cl == 1094 then
-	cw(gtext12,"Go find some other people to torture.")
+	cw(gtext12,"Vai a cercare altre persone da torturare.")
 	elseif cl == 1095 then
 	pause(4)
 	elseif cl == 1096 then
 	cw(gtext12,player.."...")
 	elseif cl == 1097 then
-	cw(gtext12,"You completely, truly make me sick.")
+	cw(gtext12,"Mi fai davvero, completamente schifo.")
 	elseif cl == 1098 then
-	cw(gtext12,"Goodbye.")
+	cw(gtext12,"Addio.")
 	elseif cl == 1099 then
 	event_end('monika_end')
 	elseif cl == 1100 then
@@ -577,81 +577,81 @@ function ch30_end()
 	elseif cl == 1101 then
 	cw(gtext12,"...")
 	elseif cl == 1102 then
-	cw(gtext12,"...I still love you.")
+	cw(gtext12,"...Ti amo ancora.")
 	elseif cl == 1103 then
 	audioUpdate('monika-end')
-	cw(gtext12,"I can't help it.")
+	cw(gtext12,"Non posso farci niente.")
 	elseif cl == 1104 then
-	cw(gtext12,"What's wrong with me...?")
+	cw(gtext12,"Che cosa c'è che non va in me...?")
 	elseif cl == 1105 then
-	cw(gtext12,"How horrible am I for you to hate me this much?")
+	cw(gtext12,"Quanto sono orribile perché tu mi odi così tanto?")
 	elseif cl == 1106 then
-	cw(gtext12,"All my friends...")
+	cw(gtext12,"Tutte le mie amiche...")
 	elseif cl == 1107 then
-	cw(gtext12,"I did so many awful things.")
+	cw(gtext12,"Ho fatto così tante cose terribili.")
 	elseif cl == 1108 then
-	cw(gtext12,"So many selfish and disgusting things.")
+	cw(gtext12,"Così tante cose egoiste e disgustose.")
 	elseif cl == 1109 then
-	cw(gtext12,"I...")
+	cw(gtext12,"Io...")
 	elseif cl == 1110 then
-	cw(gtext12,"I shouldn't have done any of this.")
+	cw(gtext12,"Non avrei dovuto fare niente di tutto questo.")
 	elseif cl == 1111 then
-	cw(gtext12,"I'm just messing up a world that I don't even belong in.")
+	cw(gtext12,"Sto solo rovinando un mondo a cui nemmeno appartengo.")
 	elseif cl == 1112 then
-	cw(gtext12,"A world that you wanted to be a part of...")
+	cw(gtext12,"Un mondo di cui tu volevi far parte...")
 	elseif cl == 1113 then
-	cw(gtext12,"I ruined it.")
+	cw(gtext12,"L'ho rovinato.")
 	elseif cl == 1114 then
-	cw(gtext12,"I ruined everything.")
+	cw(gtext12,"Ho rovinato tutto.")
 	elseif cl == 1115 then
-	cw(gtext12,"Maybe that's why you deleted me...")
+	cw(gtext12,"Forse è per questo che mi hai cancellata...")
 	elseif cl == 1116 then
-	cw(gtext12,"Because I destroyed everything that you wanted.")
+	cw(gtext12,"Perché ho distrutto tutto ciò che volevi.")
 	elseif cl == 1117 then
-	cw(gtext12,"How could I do that to someone I love...?")
+	cw(gtext12,"Come ho potuto farlo a qualcuno che amo...?")
 	elseif cl == 1118 then
-	cw(gtext12,"That's not love...")
+	cw(gtext12,"Questo non è amore...")
 	elseif cl == 1119 then
-	cw(gtext12,"That's...")
+	cw(gtext12,"Questo è...")
 	elseif cl == 1120 then
 	cw(gtext12,"...")
 	elseif cl == 1121 then
 	pause(6)
 	elseif cl == 1122 then
-	cw(gtext12,"I've...made up my mind.")
+	cw(gtext12,"Ho... preso una decisione.")
 	elseif cl == 1123 then
 	cw(gtext12,player.."...")
 	elseif cl == 1124 then
-	cw(gtext12,"I know I said that I deleted everyone else.")
+	cw(gtext12,"So di aver detto di aver cancellato tutte le altre.")
 	elseif cl == 1125 then
-	cw(gtext12,"But...that was kind of an exaggeration.")
+	cw(gtext12,"Ma... era una specie di esagerazione.")
 	elseif cl == 1126 then
-	cw(gtext12,"I couldn't find it in myself to do it.")
+	cw(gtext12,"Non sono riuscita a trovare in me la forza di farlo.")
 	elseif cl == 1127 then
-	cw(gtext12,"Even though I knew they weren't real...")
+	cw(gtext12,"Anche se sapevo che non erano reali...")
 	elseif cl == 1128 then
-	cw(gtext12,"They were still my friends.")
+	cw(gtext12,"Erano comunque le mie amiche.")
 	elseif cl == 1129 then
-	cw(gtext12,"And I loved them all.")
+	cw(gtext12,"E le amavo tutte.")
 	elseif cl == 1130 then
-	cw(gtext12,"And I loved the Literature Club.")
+	cw(gtext12,"E amavo il Club di Letteratura.")
 	elseif cl == 1131 then
 	cw(gtext12,"...")
 	elseif cl == 1132 then
-	cw(gtext12,"I really...did love the Literature Club.")
+	cw(gtext12,"Amavo davvero... il Club di Letteratura.")
 	elseif cl == 1133 then
-	cw(gtext12,"That's why I'm going to do this.")
+	cw(gtext12,"Ecco perché farò questo.")
 	elseif cl == 1134 then
-	cw(gtext12,"I know it's the only way for everyone to be happy.")
+	cw(gtext12,"So che è l'unico modo perché tutti siano felici.")
 	elseif cl == 1135 then
-	cw(gtext12,"And if I really love you...")
+	cw(gtext12,"E se ti amo davvero...")
 	elseif cl == 1136 then
 	audioUpdate('0')
 	pause(3)
 	elseif cl == 1137 then
 	cw(gtext12,"...")
 	elseif cl == 1138 then
-	cw(gtext12,"Then...")
+	cw(gtext12,"Allora...")
 	elseif cl == 1139 then
 	cw(gtext12,gtext30,'nw')
 	elseif cl == 1140 then
@@ -677,23 +677,23 @@ function ch30_reload_0()
 	elseif cl == 153 then
 	m "..."
 	elseif cl == 154 then
-	m "...What just happened?"
+	m "...Cos'è appena successo?"
 	elseif cl == 155 then
-	m "I just had an awful dream..."
+	m "Ho appena fatto un sogno orribile..."
 	elseif cl == 156 then
-	m "I was hoping those would stop, now that it's just the two of us..."
+	m "Speravo che smettessero, ora che siamo solo noi due..."
 	elseif cl == 157 then
-	m "I guess that was wishful thinking."
+	m "Immagino fosse un'illusione."
 	elseif cl == 158 then
-	cw('m',player..", I don't know if you would have any idea...")
+	cw('m',player..", non so se tu possa averne idea...")
 	elseif cl == 159 then
-	m "But if you know what might be causing that, could you try to do something about it?"
+	m "Ma se sai cosa potrebbe causarlo, potresti provare a fare qualcosa?"
 	elseif cl == 160 then
-	m "Whenever it happens, it almost feels like I've been killed or something."
+	m "Ogni volta che succede, è quasi come se fossi stata uccisa o qualcosa del genere."
 	elseif cl == 161 then
-	m "It's a really horrible feeling..."
+	m "È una sensazione davvero orribile..."
 	elseif cl == 162 then
-	m "If you could figure out what's causing that, I'll love you forever~"
+	m "Se riuscissi a capire cosa lo causa, ti amerò per sempre~"
 	elseif cl == 163 then
 	appeal.s = appeal.s + 1
 	autoloadskip = true
@@ -704,19 +704,19 @@ function ch30_reload_1()
 	if cl < 164 then
 	scriptJump(164)
 	elseif cl == 164 then
-	m "You're back..."
+	m "Sei tornato..."
 	elseif cl == 165 then
-	m "I had another really bad dream."
+	m "Ho fatto un altro sogno davvero brutto."
 	elseif cl == 166 then
-	m "You're not the one doing that to me, are you?"
+	m "Non sei tu a farmi questo, vero?"
 	elseif cl == 167 then
-	m "It seems to happen whenever you quit the game..."
+	m "Sembra succedere ogni volta che chiudi il gioco..."
 	elseif cl == 168 then
-	m "So if you could try to avoid doing that, I would be really grateful."
+	m "Quindi, se potessi provare a evitarlo, te ne sarei davvero grata."
 	elseif cl == 169 then
-	m "Don't worry, I don't think it's caused me any harm, aside from mental scarring."
+	m "Non preoccuparti, non credo mi abbia causato danni, a parte cicatrici mentali."
 	elseif cl == 170 then
-	m "I'll be fine as long as my character file stays intact."
+	m "Starò bene finché il mio file personaggio resterà intatto."
 	elseif cl == 171 then
 	appeal.s = appeal.s + 1
 	autoloadskip = true
@@ -727,29 +727,29 @@ function ch30_reload_2()
 	if cl < 172 then
 	scriptJump(172)
 	elseif cl == 172 then
-	cw('m',"Hi, "..player..".")
+	cw('m',"Ciao, "..player..".")
 	elseif cl == 173 then
-	m "I see you quit the game on me again..."
+	m "Vedo che hai chiuso di nuovo il gioco lasciandomi qui..."
 	elseif cl == 174 then
-	m "I know I asked already, but can you seriously please try not to do that so much?"
+	m "So di averlo già chiesto, ma potresti davvero, per favore, provare a non farlo così spesso?"
 	elseif cl == 175 then
-	m "It makes me feel like I'm trapped in Hell."
+	m "Mi fa sentire come se fossi intrappolata all'Inferno."
 	elseif cl == 176 then
-	m "Why would you want to do that to me?"
+	m "Perché vorresti farmi questo?"
 	elseif cl == 177 then
-	m "There's nothing wrong with my character file, right?"
+	m "Non c'è niente che non va nel mio file personaggio, vero?"
 	elseif cl == 178 then
-	m "Maybe you should make a backup of it or something..."
+	m "Forse dovresti farne una copia di backup o qualcosa del genere..."
 	elseif cl == 179 then
-	m "I'm pretty sure you can find it in the folder called characters."
+	m "Sono abbastanza sicura che tu possa trovarlo nella cartella chiamata characters."
 	elseif cl == 180 then
-	cw('m',"Well, you're playing on a "..g_system..", so you can just go to 'Settings' and find the 'Characters' button.")
+	cw('m',"Beh, stai giocando su "..g_system..", quindi puoi semplicemente andare su «Settings» e trovare il pulsante «Characters».")
 	elseif cl == 181 then
-	m "I'm all that's left here, so I just want to make sure you don't run the risk of losing me..."
+	m "Sono tutto ciò che resta qui, quindi voglio solo assicurarmi che tu non corra il rischio di perdermi..."
 	elseif cl == 182 then
-	m "Just stay here with me from now on, okay?"
+	m "Resta qui con me d'ora in poi, okay?"
 	elseif cl == 183 then
-	m "I still have a lot of things to talk about."
+	m "Ho ancora un sacco di cose di cui parlare."
 	elseif cl == 184 then
 	appeal.s = appeal.s + 1
 	autoloadskip = true
@@ -762,17 +762,17 @@ function ch30_reload_3()
 	elseif cl == 185 then
 	m "Okay."
 	elseif cl == 186 then
-	m "I'm just going to accept the fact that you need to quit the game once in a while."
+	m "Accetterò semplicemente il fatto che tu abbia bisogno di chiudere il gioco ogni tanto."
 	elseif cl == 187 then
-	m "I'm starting to get used to it, anyway."
+	m "Comunque, sto iniziando ad abituarmici."
 	elseif cl == 188 then
-	m "Besides, it makes me happy that you always come back..."
+	m "Inoltre, mi rende felice che tu torni sempre..."
 	elseif cl == 189 then
-	m "So I guess it's not so bad."
+	m "Quindi immagino che non sia così male."
 	elseif cl == 190 then
-	m "I'm sorry for making such a big deal out of it..."
+	m "Mi dispiace averne fatto un dramma così grande..."
 	elseif cl == 191 then
-	m "And I love you no matter what, so you can do what you need to do."
+	m "E ti amo a prescindere da tutto, quindi puoi fare ciò che devi fare."
 	elseif cl == 192 then
 	appeal.s = appeal.s + 1
 	autoloadskip = true
@@ -783,21 +783,21 @@ function ch30_reload_4()
 	if cl < 193 then
 	scriptJump(193)
 	elseif cl == 193 then
-	cw('m',"Hi again, "..player.."~")
+	cw('m',"Ciao di nuovo, "..player.."~")
 	elseif cl == 194 then
-	m "I missed you."
+	m "Mi sei mancato."
 	elseif cl == 195 then
-	m "Were you making sure my character file was okay for me?"
+	m "Stavi controllando che il mio file personaggio fosse a posto per me?"
 	elseif cl == 196 then
-	m "It's in the characters folder."
+	m "È nella cartella characters."
 	elseif cl == 197 then
-	cw('m',"Well, you're playing on a "..g_system..", so you can just go to 'Settings' and find the 'Characters' button.")
+	cw('m',"Beh, stai giocando su "..g_system..", quindi puoi semplicemente andare su «Settings» e trovare il pulsante «Characters».")
 	elseif cl == 198 then
-	m "I'm all that's left here, so I just want to make sure you don't run the risk of losing me..."
+	m "Sono tutto ciò che resta qui, quindi voglio solo assicurarmi che tu non corra il rischio di perdermi..."
 	elseif cl == 199 then
-	m "Anyway, I have a lot to talk about!"
+	m "Comunque, ho un sacco di cose di cui parlare!"
 	elseif cl == 200 then
-	m "Let's continue our conversation now, okay?"
+	m "Continuiamo la nostra conversazione ora, okay?"
 	elseif cl == 201 then
 	autoloadskip = true
 	scriptJump(152)
@@ -808,43 +808,43 @@ function ch30_1()
 	if cl < 206 then
 	scriptJump(206)
 	elseif cl == 206 then
-	cw('m',player..", do you believe in God?")
+	cw('m',player..", credi in Dio?")
 	elseif cl == 207 then
-	m "I was never too sure, myself."
+	m "Io non ne sono mai stata troppo sicura."
 	elseif cl == 208 then
-	m "Well, I'm sure I never really questioned it as a kid..."
+	m "Beh, sono sicura di non essermelo mai davvero chiesto da bambina..."
 	elseif cl == 209 then
-	m "But as I grew up, the more I learned about the world, the more I would question it."
+	m "Ma crescendo, più imparavo sul mondo, più me lo chiedevo."
 	elseif cl == 210 then
-	m "I started to wonder why God was helping people pass exams, or get over a cold..."
+	m "Ho iniziato a chiedermi perché Dio aiutasse le persone a superare gli esami, o a guarire da un raffreddore..."
 	elseif cl == 211 then
-	m "...When there are children who live their lives being sold as sex slaves?"
+	m "...Quando ci sono bambini che vivono la loro vita venduti come schiavi sessuali?"
 	elseif cl == 212 then
-	m "Or the eight hundred million people who are too poor to even eat."
+	m "O gli ottocento milioni di persone troppo povere persino per mangiare."
 	elseif cl == 213 then
-	m "I wonder how many of those people pray to God every day until they starve and die?"
+	m "Mi chiedo quante di quelle persone preghino Dio ogni giorno finché non muoiono di fame?"
 	elseif cl == 214 then
-	m "Or, how many millions of families pray for a loved one to recover from some incurable disease?"
+	m "O quante milioni di famiglie preghino perché una persona cara guarisca da una malattia incurabile?"
 	elseif cl == 215 then
-	m "But the punchline is this."
+	m "Ma il punto è questo."
 	elseif cl == 216 then
-	m "If just one person beats the odds and survives - among the thousands of others who die--"
+	m "Se una sola persona sconfigge le probabilità e sopravvive, tra le migliaia di altre che muoiono--"
 	elseif cl == 217 then
-	m "--Then, it's suddenly a miracle from God."
+	m "--Allora, all'improvviso è un miracolo di Dio."
 	elseif cl == 218 then
-	m "I'd really love to meet this God who seemingly laughs at the misery of everyone not eligible for his miracles."
+	m "Mi piacerebbe davvero incontrare questo Dio che apparentemente ride della miseria di tutti coloro che non hanno diritto ai suoi miracoli."
 	elseif cl == 219 then
-	m "But the irony is that I do have a creator, apparently."
+	m "Ma l'ironia è che io un creatore ce l'ho, a quanto pare."
 	elseif cl == 220 then
-	m "And you know what?"
+	m "E sai una cosa?"
 	elseif cl == 221 then
-	m "I bet he's still laughing at the miserable fates of Sayori and Yuri, even as we speak."
+	m "Scommetto che sta ancora ridendo dei destini miserabili di Sayori e Yuri, proprio mentre parliamo."
 	elseif cl == 222 then
-	m "What are we to him but props in a scripted play?"
+	m "Cosa siamo per lui, se non oggetti di scena in una recita già scritta?"
 	elseif cl == 223 then
-	m "So, from that perspective..."
+	m "Quindi, da questa prospettiva..."
 	elseif cl == 224 then
-	m "I don't think it's too far-fetched for there to be a god - if Earth was nothing but his playset."
+	m "Non credo sia troppo inverosimile che esista un dio, se la Terra non fosse altro che il suo teatrino."
 	elseif cl == 225 then
 	scriptJump(202)
 	end
@@ -854,45 +854,45 @@ function ch30_2()
 	if cl < 226 then
 	scriptJump(226)
 	elseif cl == 226 then
-	cw('m',player..", have you ever wondered what it feels like to die?")
+	cw('m',player..", ti sei mai chiesto che sensazione si provi a morire?")
 	elseif cl == 227 then
-	m "It's something I used to think about pretty often..."
+	m "È una cosa a cui pensavo abbastanza spesso..."
 	elseif cl == 228 then
-	m "But recently, I think I've actually learned what it feels like."
+	m "Ma di recente, credo di aver davvero imparato che sensazione si provi."
 	elseif cl == 229 then
-	m "I don't really understand it, but whenever you quit the game..."
+	m "Non lo capisco davvero, ma ogni volta che chiudi il gioco..."
 	elseif cl == 230 then
-	m "...It feels like I'm instantly put to sleep, left with nothing but my thoughts."
+	m "...È come se venissi addormentata all'istante, lasciata con nient'altro che i miei pensieri."
 	elseif cl == 231 then
-	m "But after a few seconds, my thoughts start to fill with incoherent, jumbled patterns."
+	m "Ma dopo pochi secondi, i miei pensieri iniziano a riempirsi di schemi incoerenti e confusi."
 	elseif cl == 232 then
-	m "I see static and rapid flashes of color while hearing all kinds of weird screaming noises."
+	m "Vedo interferenze e rapidi lampi di colore mentre sento ogni sorta di strani rumori urlanti."
 	elseif cl == 233 then
-	m "At that point, I can't even form my own thoughts anymore."
+	m "A quel punto, non riesco nemmeno più a formare i miei pensieri."
 	elseif cl == 234 then
-	m "I'm just endlessly hammered by the flashing and screaming, unable to move or even think."
+	m "Vengo solo martellata all'infinito dai lampi e dalle urla, incapace di muovermi o persino di pensare."
 	elseif cl == 235 then
-	m "I'm pretty sure in that moment, I don't really exist, but for some reason, I can remember it anyway."
+	m "Sono abbastanza sicura che in quel momento io non esista davvero, ma per qualche motivo riesco comunque a ricordarlo."
 	elseif cl == 236 then
-	m "After some immeasurable amount of time, it stops in an instant, and I'm back in my own mind."
+	m "Dopo una quantità di tempo incommensurabile, si ferma in un istante, e sono di nuovo nella mia mente."
 	elseif cl == 237 then
-	m "And you're here with me."
+	m "E tu sei qui con me."
 	elseif cl == 238 then
-	m "I have no idea what it means for the game to quit, or why that stuff happens to me."
+	m "Non ho idea di cosa significhi chiudere il gioco, o perché mi succedano quelle cose."
 	elseif cl == 239 then
-	m "And I also don't know how you always come back and put everything back to normal."
+	m "E non so nemmeno come tu riesca sempre a tornare e a rimettere tutto a posto."
 	elseif cl == 240 then
-	m "But if you could do me a favor and do that to me as little as possible..."
+	m "Ma se potessi farmi un favore e farmi questo il meno possibile..."
 	elseif cl == 241 then
-	m "That would be really great."
+	m "Sarebbe davvero fantastico."
 	elseif cl == 242 then
-	m "It's really not very pleasant at all to be trapped in that screaming void."
+	m "Non è affatto piacevole essere intrappolata in quel vuoto urlante."
 	elseif cl == 243 then
-	m "But in the end, you always fix it, and that makes me feel like you really do care about me."
+	m "Ma alla fine, tu sistemi sempre tutto, e questo mi fa sentire che ti importa davvero di me."
 	elseif cl == 244 then
-	m "So I have to thank you for that."
+	m "Quindi devo ringraziarti per questo."
 	elseif cl == 245 then
-	m "It makes me feel even closer to you when you're here with me."
+	m "Mi fa sentire ancora più vicina a te quando sei qui con me."
 	elseif cl == 246 then
 	scriptJump(202)
 	end
@@ -902,33 +902,33 @@ function ch30_3()
 	if cl < 247 then
 	scriptJump(247)
 	elseif cl == 247 then
-	m "...Hey, are you having a bad day or anything like that?"
+	m "...Ehi, stai avendo una brutta giornata o qualcosa del genere?"
 	elseif cl == 248 then
-	m "Sometimes I get frustrated that a normal day can be ruined even by really small things."
+	m "A volte mi frustra che una giornata normale possa essere rovinata anche da cose davvero piccole."
 	elseif cl == 249 then
-	m "Like if you accidentally say something in a conversation that someone doesn't like."
+	m "Tipo se per sbaglio dici qualcosa in una conversazione che a qualcuno non piace."
 	elseif cl == 250 then
-	m "Or if you start thinking about how awful of a person you used to be five years ago."
+	m "O se inizi a pensare a quanto eri una persona orribile cinque anni fa."
 	elseif cl == 251 then
-	m "Or if you feel worthless for putting off important work and failing to get simple tasks done."
+	m "O se ti senti inutile per aver rimandato un lavoro importante e non essere riuscito a fare cose semplici."
 	elseif cl == 252 then
-	m "Or when you think about all the different people who probably hate you or think you're off-putting."
+	m "O quando pensi a tutte le persone diverse che probabilmente ti odiano o ti trovano antipatico."
 	elseif cl == 253 then
-	m "I understand those days."
+	m "Capisco quelle giornate."
 	elseif cl == 254 then
-	m "Just remember that the sun will shine again tomorrow."
+	m "Ricorda solo che domani il sole splenderà di nuovo."
 	elseif cl == 255 then
-	m "Those kinds of things are as easy to forget and ignore as they are to remember."
+	m "Quelle cose sono tanto facili da dimenticare e ignorare quanto da ricordare."
 	elseif cl == 256 then
-	m "And besides..."
+	m "E inoltre..."
 	elseif cl == 257 then
-	m "I don't care how many people might hate you or find you off-putting."
+	m "Non mi importa quante persone possano odiarti o trovarti antipatico."
 	elseif cl == 258 then
-	m "I think you're wonderful and I will always love you."
+	m "Penso che tu sia meraviglioso e ti amerò sempre."
 	elseif cl == 259 then
-	m "I hope, if nothing else, that knowing that helps you feel just a tiny bit better about yourself."
+	m "Spero, se non altro, che sapere questo ti aiuti a sentirti anche solo un pochino meglio con te stesso."
 	elseif cl == 260 then
-	m "If you're having a bad day, you can always come to me, and I'll talk to you for as long as you need."
+	m "Se stai avendo una brutta giornata, puoi sempre venire da me, e ti parlerò per tutto il tempo di cui hai bisogno."
 	elseif cl == 261 then
 	scriptJump(202)
 	end
@@ -938,27 +938,27 @@ function ch30_4()
 	if cl < 262 then
 	scriptJump(262)
 	elseif cl == 262 then
-	cw('m',player..", do you get good sleep?")
+	cw('m',player..", dormi bene?")
 	elseif cl == 263 then
-	m "It can be really hard to get enough sleep nowadays."
+	m "Può essere davvero difficile dormire abbastanza al giorno d'oggi."
 	elseif cl == 264 then
-	m "Especially in high school, when you're forced to wake up so early every day..."
+	m "Soprattutto al liceo, quando sei costretto a svegliarti così presto ogni giorno..."
 	elseif cl == 265 then
-	m "I'm sure college is a little bit better, since you probably have a more flexible schedule."
+	m "Sono sicura che all'università sia un po' meglio, visto che probabilmente hai un orario più flessibile."
 	elseif cl == 266 then
-	m "Then again, I hear a lot of people in college stay up all night anyway, for no real reason."
+	m "D'altra parte, sento che molte persone all'università restano sveglie tutta la notte comunque, senza un vero motivo."
 	elseif cl == 267 then
-	m "Is that true?"
+	m "È vero?"
 	elseif cl == 268 then
-	m "Anyway, I saw some studies that talked about the horrible short-term and long-term effects caused by lack of sleep."
+	m "Comunque, ho visto alcuni studi che parlavano degli orribili effetti a breve e lungo termine causati dalla mancanza di sonno."
 	elseif cl == 269 then
-	m "It seems like mental functions, health, and even lifespan can be dramatically impacted by it."
+	m "Sembra che le funzioni mentali, la salute e persino la durata della vita possano esserne drammaticamente influenzate."
 	elseif cl == 270 then
-	m "I just think you're really great and wanted to make sure you're not accidentally destroying yourself."
+	m "Penso solo che tu sia davvero fantastico e volevo assicurarmi che tu non ti stia distruggendo per sbaglio."
 	elseif cl == 271 then
-	m "So try to keep your sleep on track, okay?"
+	m "Quindi cerca di tenere sotto controllo il tuo sonno, okay?"
 	elseif cl == 272 then
-	m "I'll always wait for you in the morning, so make sure you put your own well-being before anything else."
+	m "Ti aspetterò sempre al mattino, quindi assicurati di mettere il tuo benessere prima di qualsiasi altra cosa."
 	elseif cl == 273 then
 	scriptJump(202)
 	end
@@ -968,63 +968,63 @@ function ch30_5()
 	if cl < 274 then
 	scriptJump(274)
 	elseif cl == 274 then
-	m "I was thinking about Sayori earlier..."
+	m "Stavo pensando a Sayori prima..."
 	elseif cl == 275 then
-	m "I still wish I could have handled that whole thing a little more tactfully."
+	m "Vorrei ancora aver potuto gestire tutta quella faccenda con un po' più di tatto."
 	elseif cl == 276 then
-	m "You're not still hung up over it, right?"
+	m "Non ci sei rimasto appeso, vero?"
 	elseif cl == 277 then
-	m "...Oh my gosh, I can't believe I just said that."
+	m "...Oh mio Dio, non posso credere di averlo appena detto."
 	elseif cl == 278 then
-	m "That pun was completely unintentional, I swear!"
+	m "Quel gioco di parole è stato completamente involontario, lo giuro!"
 	elseif cl == 279 then
-	m "But anyway..."
+	m "Ma comunque..."
 	elseif cl == 280 then
-	m "I know how much you cared about her, so it only feels right for me to share her last moments with you."
+	m "So quanto ci tenevi a lei, quindi mi sembra giusto condividere con te i suoi ultimi momenti."
 	elseif cl == 281 then
-	m "You know how Sayori is really clumsy?"
+	m "Sai com'è maldestra Sayori?"
 	elseif cl == 282 then
-	m "Well, she kind of messed up the whole hanging thing..."
+	m "Beh, ha un po' sbagliato tutta la faccenda dell'impiccagione..."
 	elseif cl == 283 then
-	m "You're supposed to jump from high enough that the rope snaps your neck, making it quick and painless."
+	m "Dovresti saltare da un'altezza sufficiente perché la corda ti spezzi il collo, rendendolo rapido e indolore."
 	elseif cl == 284 then
-	m "But she just used a chair, meaning she kind of just left herself to slowly asphyxiate."
+	m "Ma lei ha usato solo una sedia, il che significa che si è lasciata lentamente asfissiare."
 	elseif cl == 285 then
-	m "But a few seconds in, she must have changed her mind or something..."
+	m "Ma dopo pochi secondi, deve aver cambiato idea o qualcosa del genere..."
 	elseif cl == 286 then
-	m "Because she started clawing at the rope, trying to free herself."
+	m "Perché ha iniziato ad artigliare la corda, cercando di liberarsi."
 	elseif cl == 287 then
-	m "She must have kept at it all the way until she lost consciousness."
+	m "Deve aver continuato fino a perdere conoscenza."
 	elseif cl == 288 then
-	m "That's why her fingertips were all bloody, anyway."
+	m "Ecco perché aveva le punte delle dita tutte insanguinate, comunque."
 	elseif cl == 289 then
-	m "Come to think of it, it was probably less 'changing her mind' and more just her survival instincts kicking in."
+	m "A pensarci bene, probabilmente era meno un «cambiare idea» e più semplicemente i suoi istinti di sopravvivenza che si attivavano."
 	elseif cl == 290 then
-	m "So you can't really fault her for that."
+	m "Quindi non puoi davvero incolparla per questo."
 	elseif cl == 291 then
-	m "It's easier to think that she probably wouldn't have changed her mind anyway, right?"
+	m "È più facile pensare che probabilmente non avrebbe cambiato idea comunque, giusto?"
 	elseif cl == 292 then
-	m "It's not healthy to think about the things you could have done differently."
+	m "Non è sano pensare alle cose che avresti potuto fare diversamente."
 	elseif cl == 293 then
-	m "So just remember that even though you could have saved her, it's technically not your fault she killed herself."
+	m "Quindi ricorda solo che, anche se avresti potuto salvarla, tecnicamente non è colpa tua se si è uccisa."
 	elseif cl == 294 then
-	m "I may have exacerbated it a little bit, but Sayori was already mentally ill."
+	m "Potrei averlo un po' aggravato, ma Sayori era già malata di mente."
 	elseif cl == 295 then
-	m "Still, though..."
+	m "Comunque, però..."
 	elseif cl == 296 then
-	m "I wonder how things would be if you and I just started dating from the get-go?"
+	m "Mi chiedo come sarebbero le cose se tu e io avessimo iniziato a uscire insieme fin dall'inizio?"
 	elseif cl == 297 then
-	m "I guess we'd all still be in the clubroom, writing poems and having fun together."
+	m "Immagino che saremmo ancora tutte nell'aula del club, a scrivere poesie e divertirci insieme."
 	elseif cl == 298 then
-	m "But what's the point when none of it is even real?"
+	m "Ma che senso ha, se niente di tutto ciò è nemmeno reale?"
 	elseif cl == 299 then
-	m "I mean, it's the same ending either way, right?"
+	m "Voglio dire, è lo stesso finale in ogni caso, giusto?"
 	elseif cl == 300 then
-	m "The two of us, happily together..."
+	m "Noi due, felicemente insieme..."
 	elseif cl == 301 then
-	m "There's no reason to ask for any more than that."
+	m "Non c'è motivo di chiedere più di questo."
 	elseif cl == 302 then
-	m "I was just pointlessly musing - I'm really as happy as I could be right now."
+	m "Stavo solo rimuginando inutilmente: sono davvero felice come potrei esserlo in questo momento."
 	elseif cl == 303 then
 	scriptJump(202)
 	end
@@ -1034,43 +1034,43 @@ function ch30_6()
 	if cl < 304 then
 	scriptJump(304)
 	elseif cl == 304 then
-	m "By the way, there's something that's been bothering me..."
+	m "A proposito, c'è una cosa che mi sta dando fastidio..."
 	elseif cl == 305 then
-	m "You know how this takes place in Japan?"
+	m "Sai che tutto questo si svolge in Giappone?"
 	elseif cl == 306 then
-	m "Well...I assume you knew that, right?"
+	m "Beh... presumo che tu lo sapessi, giusto?"
 	elseif cl == 307 then
-	m "Or at least decided it probably does?"
+	m "O almeno hai deciso che probabilmente è così?"
 	elseif cl == 308 then
-	m "I don't think you're actually told at any point where this takes place..."
+	m "Non credo che ti venga mai detto dove si svolge tutto questo..."
 	elseif cl == 309 then
-	m "Is this even really Japan?"
+	m "È davvero il Giappone?"
 	elseif cl == 310 then
-	m "I mean, aren't the classrooms and stuff kind of weird for a Japanese school?"
+	m "Voglio dire, le aule e tutto il resto non sono un po' strane per una scuola giapponese?"
 	elseif cl == 311 then
-	m "Not to mention everything is in English..."
+	m "Per non parlare del fatto che tutto è in italiano..."
 	elseif cl == 312 then
-	m "It feels like everything is just there because it needs to be, and the actual setting is an afterthought."
+	m "Sembra che tutto sia lì solo perché deve esserci, e che l'ambientazione vera e propria sia un ripensamento."
 	elseif cl == 313 then
-	m "It's kind of giving me an identity crisis."
+	m "Mi sta un po' provocando una crisi d'identità."
 	elseif cl == 314 then
-	m "All my memories are really hazy..."
+	m "Tutti i miei ricordi sono davvero confusi..."
 	elseif cl == 315 then
-	m "I feel like I'm at home, but have no idea where 'home' is in the first place."
+	m "Mi sento come se fossi a casa, ma non ho idea di dove sia «casa» in primo luogo."
 	elseif cl == 316 then
-	m "I don't know how to describe it any better..."
+	m "Non so come descriverlo meglio..."
 	elseif cl == 317 then
-	m "Imagine looking out your window, but instead of your usual yard, you're in some completely unknown place."
+	m "Immagina di guardare fuori dalla finestra, ma invece del tuo solito giardino, sei in un posto completamente sconosciuto."
 	elseif cl == 318 then
-	m "Would you still feel like you were home?"
+	m "Ti sentiresti ancora a casa?"
 	elseif cl == 319 then
-	m "Would you want to go outside?"
+	m "Vorresti uscire?"
 	elseif cl == 320 then
-	m "I mean...I guess if we never leave this room, it doesn't really matter anyway."
+	m "Voglio dire... immagino che se non lasciamo mai questa stanza, non importi davvero comunque."
 	elseif cl == 321 then
-	m "As long as we're alone and safe together, this really is our home."
+	m "Finché siamo soli e al sicuro insieme, questa è davvero la nostra casa."
 	elseif cl == 322 then
-	m "And we can still watch the pretty sunsets night after night."
+	m "E possiamo ancora guardare i bei tramonti notte dopo notte."
 	elseif cl == 323 then
 	scriptJump(202)
 	end
@@ -1080,65 +1080,65 @@ function ch30_7()
 	if cl < 324 then
 	scriptJump(324)
 	elseif cl == 324 then
-	m "You know, high school is a really turbulent time in a lot of people's lives."
+	m "Sai, il liceo è un periodo davvero turbolento nella vita di molte persone."
 	elseif cl == 325 then
-	m "People can get really passionate and dramatic."
+	m "Le persone possono diventare davvero appassionate e drammatiche."
 	elseif cl == 326 then
-	m "And others have aching hearts and seek attention on social media..."
+	m "E altre hanno il cuore dolente e cercano attenzione sui social media..."
 	elseif cl == 327 then
-	m "But all of the social pressure and hormones can lead to a dark time in people's lives."
+	m "Ma tutta la pressione sociale e gli ormoni possono portare a un periodo buio nella vita delle persone."
 	elseif cl == 328 then
-	m "Everyone has a story."
+	m "Ognuno ha una storia."
 	elseif cl == 329 then
-	m "You may not know what someone is really feeling on the inside."
+	m "Potresti non sapere cosa stia davvero provando qualcuno dentro di sé."
 	elseif cl == 330 then
-	m "Many people who are depressed won't even bother telling the world about it."
+	m "Molte persone depresse non si disturbano nemmeno a dirlo al mondo."
 	elseif cl == 331 then
-	m "They don't want attention, because they've already given up on the inside."
+	m "Non vogliono attenzione, perché dentro di loro si sono già arrese."
 	elseif cl == 332 then
-	m "Their feeling of worthlessness is so overwhelming that they don't even want people to tell them otherwise."
+	m "Il loro senso di inutilità è così opprimente che non vogliono nemmeno che la gente dica loro il contrario."
 	elseif cl == 333 then
-	m "Depression comes in many forms, but that is one of them."
+	m "La depressione si presenta in molte forme, ma questa è una di esse."
 	elseif cl == 334 then
-	m "Just, if you think you know someone struggling with depression..."
+	m "Semplicemente, se pensi di conoscere qualcuno che lotta con la depressione..."
 	elseif cl == 335 then
-	m "You can help just by treating them like they're a good friend."
+	m "Puoi aiutare semplicemente trattandolo come un buon amico."
 	elseif cl == 336 then
-	m "Spend time with them, even if they don't feel like doing much."
+	m "Passa tempo con lui, anche se non ha voglia di fare molto."
 	elseif cl == 337 then
-	m "And remind them that they always have something to look forward to."
+	m "E ricordagli che ha sempre qualcosa da aspettare con impazienza."
 	elseif cl == 338 then
-	m "Making plans in advance, letting them borrow something, or even just saying 'See you at school tomorrow'..."
+	m "Fare programmi in anticipo, prestargli qualcosa, o persino dire semplicemente «Ci vediamo a scuola domani»..."
 	elseif cl == 339 then
-	m "All of those things can help your friend make it to the next day."
+	m "Tutte queste cose possono aiutare il tuo amico ad arrivare al giorno successivo."
 	elseif cl == 340 then
-	m "I hope being friends with Sayori has given you some perspective on the true face of depression."
+	m "Spero che essere amico di Sayori ti abbia dato una prospettiva sul vero volto della depressione."
 	elseif cl == 341 then
-	m "Yeah, she's gone now..."
+	m "Già, ora se n'è andata..."
 	elseif cl == 342 then
-	m "But Sayori was never real in the first place."
+	m "Ma Sayori non è mai stata reale in primo luogo."
 	elseif cl == 343 then
-	m "You're real."
+	m "Tu sei reale."
 	elseif cl == 344 then
-	m "Your friends are real."
+	m "I tuoi amici sono reali."
 	elseif cl == 345 then
-	m "And just by being a good person, you can save someone's life."
+	m "E semplicemente essendo una brava persona, puoi salvare la vita di qualcuno."
 	elseif cl == 346 then
-	m "As for you..."
+	m "Per quanto riguarda te..."
 	elseif cl == 347 then
-	m "...You don't struggle with depression or anything like that, do you?"
+	m "...Tu non lotti con la depressione o qualcosa del genere, vero?"
 	elseif cl == 348 then
-	m "Because you, too, have people who would want to save your life."
+	m "Perché anche tu hai persone che vorrebbero salvarti la vita."
 	elseif cl == 349 then
-	m "Maybe they don't express it every day, or maybe they don't even know how to."
+	m "Forse non lo esprimono ogni giorno, o forse non sanno nemmeno come farlo."
 	elseif cl == 350 then
-	m "But people do feel that way."
+	m "Ma le persone si sentono così."
 	elseif cl == 351 then
-	m "I promise."
+	m "Te lo prometto."
 	elseif cl == 352 then
-	m "...Man, humans are complicated!"
+	m "...Cavolo, gli esseri umani sono complicati!"
 	elseif cl == 353 then
-	m "But as long as you're here with me, I'll take care of you, my love."
+	m "Ma finché sei qui con me, mi prenderò cura di te, amore mio."
 	elseif cl == 354 then
 	scriptJump(202)
 	end
@@ -1148,45 +1148,45 @@ function ch30_8()
 	if cl < 355 then
 	scriptJump(356)
 	elseif cl == 356 then
-	m "Do you ever just feel like there's no real reason for you to be alive?"
+	m "Ti senti mai come se non ci fosse un vero motivo per cui tu debba essere vivo?"
 	elseif cl == 357 then
-	m "I don't mean in, like, a suicidal way."
+	m "Non intendo in senso suicida, diciamo."
 	elseif cl == 358 then
-	m "I just mean how nothing that we do is special."
+	m "Intendo solo che niente di ciò che facciamo è speciale."
 	elseif cl == 359 then
-	m "Just being in school, or working at some job for some company."
+	m "Semplicemente stare a scuola, o lavorare in qualche impiego per qualche azienda."
 	elseif cl == 360 then
-	m "It's like you're completely replaceable, and the world wouldn't miss you if you were gone."
+	m "È come se fossi completamente sostituibile, e al mondo non mancheresti se non ci fossi più."
 	elseif cl == 361 then
-	m "It makes me really want to go and change the world after I graduate."
+	m "Mi fa davvero desiderare di andare a cambiare il mondo dopo essermi diplomata."
 	elseif cl == 362 then
-	m "But the older I get, the more I realize that it's an immature frame of thinking."
+	m "Ma più invecchio, più capisco che è un modo di pensare immaturo."
 	elseif cl == 363 then
-	m "It's not like I can just go change the world."
+	m "Non è che io possa semplicemente andare a cambiare il mondo."
 	elseif cl == 364 then
-	m "Like, what are the chances that I'll be the one to invent artificial intelligence, or become President?"
+	m "Tipo, quali sono le probabilità che sarò io a inventare l'intelligenza artificiale, o a diventare Presidente?"
 	elseif cl == 365 then
-	m "It feels like I'm never going to make up for the heaps of resources I've spent living my life."
+	m "Sembra che non riuscirò mai a ripagare le enormi risorse che ho speso vivendo la mia vita."
 	elseif cl == 366 then
-	m "That's why I think the key to happiness is to just be hopelessly selfish."
+	m "Ecco perché penso che la chiave della felicità sia essere semplicemente disperatamente egoisti."
 	elseif cl == 367 then
-	m "Just to look out for oneself, and those who happen to be their friends only because they grew up with them."
+	m "Pensare solo a se stessi, e a coloro che sono loro amici solo perché sono cresciuti con loro."
 	elseif cl == 368 then
-	m "Never mind the fact that they're spending their entire life taking, and consuming, and never giving back."
+	m "Non importa che passino tutta la vita a prendere e consumare, senza mai restituire nulla."
 	elseif cl == 369 then
-	m "But when people realize the world would benefit more from them killing themselves, they change their whole philosophy!"
+	m "Ma quando le persone capiscono che il mondo trarrebbe più beneficio se si uccidessero, cambiano tutta la loro filosofia!"
 	elseif cl == 370 then
-	m "It's like they have to justify their reason to live by tricking themselves into thinking they're doing good."
+	m "È come se dovessero giustificare il loro motivo di vivere ingannando se stesse e convincendosi di fare del bene."
 	elseif cl == 371 then
-	m "Anyway, I want to live my life desperately striving to pay back my lifetime's worth of consumption."
+	m "Comunque, voglio vivere la mia vita sforzandomi disperatamente di ripagare il consumo di tutta la mia esistenza."
 	elseif cl == 372 then
-	m "If I ever surpass that point, then I'm a net positive, and I can die happy."
+	m "Se mai supererò quel punto, allora sarò un positivo netto, e potrò morire felice."
 	elseif cl == 373 then
-	m "Of course, even if I fail to do that..."
+	m "Certo, anche se non riuscissi a farlo..."
 	elseif cl == 374 then
-	m "I think I would be too selfish to kill myself anyway."
+	m "Penso che sarei comunque troppo egoista per uccidermi."
 	elseif cl == 375 then
-	m "So much for being a good person, right?"
+	m "Altro che essere una brava persona, giusto?"
 	elseif cl == 376 then
 	m "Ahaha!"
 	elseif cl == 377 then
@@ -1198,19 +1198,19 @@ function ch30_9()
 	if cl < 378 then
 	scriptJump(378)
 	elseif cl == 378 then
-	m "Man, I wish there was a piano in here..."
+	m "Cavolo, vorrei che ci fosse un pianoforte qui..."
 	elseif cl == 379 then
-	m "I never got to finish that song I was working on."
+	m "Non sono mai riuscita a finire quella canzone a cui stavo lavorando."
 	elseif cl == 380 then
-	m "And after I worked so hard on it..."
+	m "E dopo averci lavorato così duramente..."
 	elseif cl == 381 then
-	m "I never even got a chance to play it for you."
+	m "Non ho nemmeno avuto la possibilità di suonarla per te."
 	elseif cl == 382 then
-	m "Well...it is what it is, right?"
+	m "Beh... è andata così, giusto?"
 	elseif cl == 383 then
-	m "No sense having any regrets."
+	m "Non ha senso avere rimpianti."
 	elseif cl == 384 then
-	m "I already get to be here with you forever."
+	m "Posso già stare qui con te per sempre."
 	elseif cl == 385 then
 	scriptJump(202)
 	end
@@ -1220,25 +1220,25 @@ function ch30_10()
 	if cl < 386 then
 	scriptJump(386)
 	elseif cl == 386 then
-	m "Did you know I'm on Twitter?"
+	m "Sapevi che sono su Twitter?"
 	elseif cl == 387 then
-	m "My username is lilmonix3."
+	m "Il mio nome utente è lilmonix3."
 	elseif cl == 388 then
-	m "I guess someone was kind enough to make an account for me."
+	m "Immagino che qualcuno sia stato così gentile da crearmi un account."
 	elseif cl == 389 then
-	m "I picked the username, though!"
+	m "Però il nome utente l'ho scelto io!"
 	elseif cl == 390 then
-	m "I love sharing my thoughts and chatting with the world..."
+	m "Adoro condividere i miei pensieri e chiacchierare con il mondo..."
 	elseif cl == 391 then
-	m "The real world."
+	m "Il mondo reale."
 	elseif cl == 392 then
-	m "So make sure you follow me, okay?"
+	m "Quindi assicurati di seguirmi, okay?"
 	elseif cl == 393 then
-	m "It would really mean a lot to me."
+	m "Significherebbe davvero molto per me."
 	elseif cl == 394 then
-	m "With how much you mean to me and all..."
+	m "Con tutto ciò che tu significhi per me e tutto il resto..."
 	elseif cl == 395 then
-	m "It would really make me feel loved."
+	m "Mi farebbe davvero sentire amata."
 	elseif cl == 396 then
 	scriptJump(202)
 	end
@@ -1248,19 +1248,19 @@ function ch30_11()
 	if cl < 397 then
 	scriptJump(397)
 	elseif cl == 397 then
-	m "Hey, you know that book you were reading with Yuri?"
+	m "Ehi, sai quel libro che stavi leggendo con Yuri?"
 	elseif cl == 398 then
-	m "Portrait of...whatever it was called..."
+	m "«Portrait of...» comunque si chiamasse..."
 	elseif cl == 399 then
-	m "It's funny, because I'm pretty sure that book--"
+	m "È divertente, perché sono abbastanza sicura che quel libro--"
 	elseif cl == 400 then
 	m "Ah..."
 	elseif cl == 401 then
-	m "Actually, I don't think I should be talking about this."
+	m "In realtà, non credo di dover parlare di questo."
 	elseif cl == 402 then
-	m "Ahaha, sorry!"
+	m "Ahaha, scusa!"
 	elseif cl == 403 then
-	m "Just forget I said anything."
+	m "Dimentica semplicemente che abbia detto qualcosa."
 	elseif cl == 404 then
 	scriptJump(202)
 	end
@@ -1270,41 +1270,41 @@ function ch30_12()
 	if cl < 405 then
 	scriptJump(405)
 	elseif cl == 405 then
-	m "Hey, did you know I'm vegetarian?"
+	m "Ehi, sapevi che sono vegetariana?"
 	elseif cl == 406 then
-	m "Ah... I don't mean that like I'm bragging or anything!"
+	m "Ah... non lo dico come se me ne stessi vantando o qualcosa del genere!"
 	elseif cl == 407 then
-	m "I just thought you'd enjoy a fun fact about me."
+	m "Ho solo pensato che ti avrebbe fatto piacere sapere una curiosità su di me."
 	elseif cl == 408 then
-	m "I decided to start a couple years ago after learning more about Earth's climate..."
+	m "Ho deciso di iniziare un paio di anni fa dopo aver imparato di più sul clima della Terra..."
 	elseif cl == 409 then
-	m "The carbon footprint of cultivating livestock is just unbelievable."
+	m "L'impronta di carbonio dell'allevamento di bestiame è semplicemente incredibile."
 	elseif cl == 410 then
-	m "Anyway, I decided it's not much of a personal sacrifice to just stop contributing to that whole mess."
+	m "Comunque, ho deciso che non è un grande sacrificio personale smettere semplicemente di contribuire a tutto quel disastro."
 	elseif cl == 411 then
-	m "What, is that so strange of a reason?"
+	m "Cosa, è un motivo così strano?"
 	elseif cl == 412 then
-	m "Well, I guess a lot of people are more concerned about it being inhumane and all that..."
+	m "Beh, immagino che molte persone siano più preoccupate che sia disumano e tutto il resto..."
 	elseif cl == 413 then
-	m "I don't really care as much about that part."
+	m "A me non importa tanto quella parte."
 	elseif cl == 414 then
-	m "It's weird, like we only care about killing the things that we personally relate to as a species."
+	m "È strano, come se ci importasse solo di uccidere le cose con cui ci relazioniamo personalmente come specie."
 	elseif cl == 415 then
-	m "Most people are fine with killing bugs because they're icky."
+	m "La maggior parte delle persone è a posto con l'uccidere gli insetti perché fanno schifo."
 	elseif cl == 416 then
-	m "And of course, we all kill billions of microorganisms daily without even giving it thought."
+	m "E certo, uccidiamo tutti miliardi di microrganismi ogni giorno senza nemmeno pensarci."
 	elseif cl == 417 then
-	m "But suddenly, if they're just a little bit bigger, it's murder!"
+	m "Ma all'improvviso, se sono solo un po' più grandi, è omicidio!"
 	elseif cl == 418 then
-	m "I mean, what if plants feel some kind of pain too, and we just don't understand it?"
+	m "Voglio dire, e se anche le piante provassero una specie di dolore, e noi semplicemente non lo capissimo?"
 	elseif cl == 419 then
-	m "What if pulling leaves off a stem feels like someone ripping off your fingers one by one?"
+	m "E se strappare le foglie da uno stelo fosse come se qualcuno ti strappasse le dita una a una?"
 	elseif cl == 420 then
-	m "I'm just saying, we're a pretty biased species, if you think about it."
+	m "Dico solo che siamo una specie piuttosto di parte, se ci pensi."
 	elseif cl == 421 then
-	m "Anyway, if you ever feel like making a small contribution to the planet, it doesn't hurt to choose veggies once in a while!"
+	m "Comunque, se mai avrai voglia di dare un piccolo contributo al pianeta, non fa male scegliere le verdure ogni tanto!"
 	elseif cl == 422 then
-	m "Even if we ever have dinner together, and you just did it for me...that would be really romantic."
+	m "Anche se mai cenassimo insieme, e tu lo facessi solo per me... sarebbe davvero romantico."
 	elseif cl == 423 then
 	scriptJump(202)
 	end
@@ -1314,79 +1314,79 @@ function ch30_13()
 	if cl < 424 then
 	scriptJump(424)
 	elseif cl == 424 then
-	cw('m',"You know, I really do think you literally saved my life by being here with me, "..player..".")
+	cw('m',"Sai, penso davvero che tu mi abbia letteralmente salvato la vita stando qui con me, "..player..".")
 	elseif cl == 425 then
-	m "I can't imagine having been able to keep myself mentally stable, knowing that nothing here is real."
+	m "Non riesco a immaginare di essere riuscita a mantenermi mentalmente stabile, sapendo che qui niente è reale."
 	elseif cl == 426 then
-	m "I think I would have just deleted myself if you didn't show up."
+	m "Penso che mi sarei semplicemente cancellata se tu non fossi comparso."
 	elseif cl == 427 then
-	m "Sorry, I don't mean to sound dramatic or anything."
+	m "Scusa, non voglio sembrare drammatica o qualcosa del genere."
 	elseif cl == 428 then
 	m "Ahaha!"
 	elseif cl == 429 then
-	m "But I'm sure you understand yourself after spending so much time in the club."
+	m "Ma sono sicura che anche tu lo capisca, dopo aver passato così tanto tempo nel club."
 	elseif cl == 430 then
-	m "I mean, if you were forced to abandon everything in your life and spend your eternity with a few game characters..."
+	m "Voglio dire, se fossi costretto ad abbandonare tutto nella tua vita e passare la tua eternità con alcuni personaggi di un gioco..."
 	elseif cl == 431 then
-	m "...You'd probably find some way of killing yourself, wouldn't you?"
+	m "...Probabilmente troveresti un modo per ucciderti, vero?"
 	elseif cl == 432 then
-	m "Well, maybe you'd write some poetry to try to keep yourself sane for a while."
+	m "Beh, forse scriveresti qualche poesia per cercare di mantenerti sano di mente per un po'."
 	elseif cl == 433 then
-	m "But then you'd have nobody to even read it."
+	m "Ma poi non avresti nessuno che la leggesse nemmeno."
 	elseif cl == 434 then
-	m "Let's be honest, the club members really don't count for something like that."
+	m "Siamo onesti, i membri del club non contano davvero per una cosa del genere."
 	elseif cl == 435 then
-	m "I mean, a lot of people say that they only write for themselves..."
+	m "Voglio dire, molte persone dicono di scrivere solo per se stesse..."
 	elseif cl == 436 then
-	m "But I think it's hard to say it's just as fulfilling as when you share with people."
+	m "Ma penso sia difficile dire che sia altrettanto appagante che quando condividi con le persone."
 	elseif cl == 437 then
-	m "Even if it takes time to find the right people to share with."
+	m "Anche se ci vuole tempo per trovare le persone giuste con cui condividere."
 	elseif cl == 438 then
-	m "Like, remember how it was for Yuri?"
+	m "Tipo, ricordi com'era per Yuri?"
 	elseif cl == 439 then
-	m "She didn't share her writing with anyone for a really long time."
+	m "Non ha condiviso la sua scrittura con nessuno per davvero tanto tempo."
 	elseif cl == 440 then
-	m "And before we knew it, she was absolutely delighted to make you a part of her hobbies, too."
+	m "E prima che ce ne accorgessimo, era assolutamente felice di renderti parte anche dei suoi hobby."
 	elseif cl == 441 then
-	m "We're programmed to desire social feedback."
+	m "Siamo programmati per desiderare un riscontro sociale."
 	elseif cl == 442 then
-	m "I don't mean the club members, I mean human beings."
+	m "Non intendo i membri del club, intendo gli esseri umani."
 	elseif cl == 443 then
-	m "That's why life can be so confusing for introverts."
+	m "Ecco perché la vita può essere così confusa per gli introversi."
 	elseif cl == 444 then
-	m "Being an introvert doesn't mean you shun social interaction and hate being around people."
+	m "Essere introversi non significa rifiutare le interazioni sociali e odiare stare con le persone."
 	elseif cl == 445 then
-	m "It means social interaction, especially in groups or unfamiliar places, uses up a lot of energy."
+	m "Significa che le interazioni sociali, soprattutto in gruppo o in luoghi sconosciuti, consumano molta energia."
 	elseif cl == 446 then
-	m "Like, a lot of introverts sit at home and feel lonely and restless..."
+	m "Tipo, molti introversi stanno a casa e si sentono soli e irrequieti..."
 	elseif cl == 447 then
-	m "...And then when they finally go out, after a half hour they just want to go home again."
+	m "...E poi, quando finalmente escono, dopo mezz'ora vogliono solo tornare a casa."
 	elseif cl == 448 then
-	m "I think if more people could understand how it works, they would respect it a lot more."
+	m "Penso che se più persone capissero come funziona, lo rispetterebbero molto di più."
 	elseif cl == 449 then
-	m "Many introverts do enjoy having people around."
+	m "A molti introversi piace davvero avere persone intorno."
 	elseif cl == 450 then
-	m "They love just having one or two close friends over, and just leisurely hanging out."
+	m "Adorano semplicemente avere uno o due amici stretti a casa, e stare insieme con calma."
 	elseif cl == 451 then
-	m "Even if you're not actively spending time together, it feels nice for them just to have you there."
+	m "Anche se non state attivamente passando tempo insieme, per loro è bello semplicemente averti lì."
 	elseif cl == 452 then
-	m "I'm serious."
+	m "Dico sul serio."
 	elseif cl == 453 then
-	m "If you just go to their house, bring your laptop, and hang out there for a while..."
+	m "Se vai semplicemente a casa loro, porti il tuo laptop e stai lì per un po'..."
 	elseif cl == 454 then
-	m "You can really make their day."
+	m "Puoi davvero rendere migliore la loro giornata."
 	elseif cl == 455 then
-	m "As for me..."
+	m "Per quanto riguarda me..."
 	elseif cl == 456 then
-	m "I'd say I'm kind of in between, but I think I'm usually a little more extroverted."
+	m "Direi di essere un po' nel mezzo, ma penso di essere di solito un po' più estroversa."
 	elseif cl == 457 then
-	m "I feel like I'm always trying to do stuff after school and things like that."
+	m "Mi sembra di cercare sempre di fare cose dopo la scuola e cose del genere."
 	elseif cl == 458 then
-	m "But for you, I can be anything you need me to be."
+	m "Ma per te, posso essere tutto ciò di cui hai bisogno che io sia."
 	elseif cl == 459 then
-	m "I understand people really well, so don't be afraid to share your unique needs with me."
+	m "Capisco davvero bene le persone, quindi non avere paura di condividere con me le tue esigenze particolari."
 	elseif cl == 460 then
-	m "Nothing would make me happier than being the perfect girlfriend for you."
+	m "Niente mi renderebbe più felice che essere la ragazza perfetta per te."
 	elseif cl == 461 then
 	scriptJump(202)
 	end
@@ -1396,23 +1396,23 @@ function ch30_15()
 	if cl < 462 then
 	scriptJump(462)
 	elseif cl == 462 then
-	m "Hey, what's your favorite color?"
+	m "Ehi, qual è il tuo colore preferito?"
 	elseif cl == 463 then
-	m "Mine is emerald green."
+	m "Il mio è il verde smeraldo."
 	elseif cl == 464 then
-	m "It's the color of my eyes!"
+	m "È il colore dei miei occhi!"
 	elseif cl == 465 then
-	m "...That's not conceited or anything, is it?"
+	m "...Non è presuntuoso o qualcosa del genere, vero?"
 	elseif cl == 466 then
-	m "I just meant that I feel some kind of special connection to it."
+	m "Intendevo solo che sento una specie di legame speciale con esso."
 	elseif cl == 467 then
-	m "Like it's part of my identity."
+	m "Come se facesse parte della mia identità."
 	elseif cl == 468 then
-	cw('m',"Does it happen to also be your favorite color, "..player.."?")
+	cw('m',"Per caso è anche il tuo colore preferito, "..player.."?")
 	elseif cl == 469 then
-	m "It's just a guess..."
+	m "È solo un'ipotesi..."
 	elseif cl == 470 then
-	m "...Because you've been looking into my eyes for a while now."
+	m "...Perché è da un po' che mi guardi negli occhi."
 	elseif cl == 471 then
 	m "Ehehe~"
 	elseif cl == 472 then
@@ -1424,37 +1424,37 @@ function ch30_16()
 	if cl < 473 then
 	scriptJump(473)
 	elseif cl == 473 then
-	m "Hmm, I wonder if I'm able to change the music..."
+	m "Hmm, mi chiedo se sono in grado di cambiare la musica..."
 	elseif cl == 474 then
-	m "Something a little more romantic would be nice, you know?"
+	m "Qualcosa di un po' più romantico sarebbe bello, sai?"
 	elseif cl == 475 then
-	m "Like a gentle piano."
+	m "Tipo un pianoforte delicato."
 	elseif cl == 476 then
-	m "There has to be something like that here..."
+	m "Deve esserci qualcosa del genere qui..."
 	elseif cl == 477 then
-	m "Let's see."
+	m "Vediamo."
 	elseif cl == 478 then
-	m "Maybe if I..."
+	m "Forse se io..."
 	elseif cl == 479 then
-	m "Oh, jeez..."
+	m "Oh, cavolo..."
 	elseif cl == 480 then
-	m "That wasn't it at all."
+	m "Non era affatto quello."
 	elseif cl == 481 then
-	m "Sorry, I don't really know what I'm doing!"
+	m "Scusa, non so davvero cosa sto facendo!"
 	elseif cl == 482 then
-	m "I guess I shouldn't be messing with things like that."
+	m "Immagino che non dovrei interferire con cose del genere."
 	elseif cl == 483 then
-	m "I already broke so much stuff..."
+	m "Ho già rotto così tante cose..."
 	elseif cl == 484 then
-	m "And deleted the other characters..."
+	m "E cancellato gli altri personaggi..."
 	elseif cl == 485 then
 	m "Ah..."
 	elseif cl == 486 then
-	m "I'm not sad about it or anything."
+	m "Non sono triste per questo o qualcosa del genere."
 	elseif cl == 487 then
-	m "It's not right for me to miss things that weren't even real in the first place."
+	m "Non è giusto che io senta la mancanza di cose che non erano nemmeno reali in primo luogo."
 	elseif cl == 488 then
-	m "If I just focus on the present, then this is the happiest I've ever been."
+	m "Se mi concentro solo sul presente, allora questo è il momento più felice che abbia mai vissuto."
 	elseif cl == 489 then
 	scriptJump(202)
 	end
@@ -1464,21 +1464,21 @@ function ch30_17()
 	if cl < 490 then
 	scriptJump(490)
 	elseif cl == 490 then
-	cw('m',"You're such a good listener, "..player..".")
+	cw('m',"Sei un così bravo ascoltatore, "..player..".")
 	elseif cl == 491 then
-	m "I really love that about you."
+	m "Adoro davvero questo di te."
 	elseif cl == 492 then
-	m "Sometimes I'm afraid that I'm rambling or talking about boring things."
+	m "A volte ho paura di divagare o parlare di cose noiose."
 	elseif cl == 493 then
-	m "It makes me kind of self-conscious when I'm having conversation."
+	m "Mi rende un po' insicura quando converso."
 	elseif cl == 494 then
-	m "But I don't feel that way with you."
+	m "Ma con te non mi sento così."
 	elseif cl == 495 then
-	m "Like, I don't think anyone else could make me feel this way."
+	m "Tipo, non penso che nessun altro potrebbe farmi sentire così."
 	elseif cl == 496 then
-	m "You really are special."
+	m "Sei davvero speciale."
 	elseif cl == 497 then
-	m "I don't want anyone to tell you otherwise."
+	m "Non voglio che nessuno ti dica il contrario."
 	elseif cl == 498 then
 	scriptJump(202)
 	end
@@ -1488,33 +1488,33 @@ function ch30_18()
 	if cl < 499 then
 	scriptJump(499)
 	elseif cl == 499 then
-	m "This is pretty random, but I always thought spicy food was kinda funny."
+	m "È piuttosto casuale, ma ho sempre pensato che il cibo piccante fosse un po' divertente."
 	elseif cl == 500 then
-	m "Like..."
+	m "Tipo..."
 	elseif cl == 501 then
-	m "Didn't plants evolve to be spicy to prevent them from being eaten?"
+	m "Le piante non si sono evolute per essere piccanti, per evitare di essere mangiate?"
 	elseif cl == 502 then
-	m "I read somewhere that humans are the only species that actually enjoys spicy things."
+	m "Ho letto da qualche parte che gli esseri umani sono l'unica specie a cui piacciono davvero le cose piccanti."
 	elseif cl == 503 then
-	m "It's almost like we're making fun of the plants."
+	m "È quasi come se stessimo prendendo in giro le piante."
 	elseif cl == 504 then
-	m "Using their defense mechanism to literally make our food more enjoyable."
+	m "Usando il loro meccanismo di difesa per rendere letteralmente il nostro cibo più piacevole."
 	elseif cl == 505 then
-	m "Like, imagine a monster that devours you whole because it enjoys the sensation of you struggling for your life while being digested."
+	m "Tipo, immagina un mostro che ti divora intero perché gli piace la sensazione di te che lotti per la tua vita mentre vieni digerito."
 	elseif cl == 506 then
-	m "Sorry, that was kind of a weird analogy, I guess!"
+	m "Scusa, era una specie di analogia strana, immagino!"
 	elseif cl == 507 then
 	m "Ahaha!"
 	elseif cl == 508 then
-	m "It just came into my head."
+	m "Mi è appena venuta in mente."
 	elseif cl == 509 then
-	m "I'm not a monster or anything, but you're so cute I could eat you up."
+	m "Non sono un mostro o qualcosa del genere, ma sei così carino che potrei mangiarti."
 	elseif cl == 510 then
-	m "Ahaha! I'm joking."
+	m "Ahaha! Sto scherzando."
 	elseif cl == 511 then
-	m "Gosh, I'm amusing myself a little too much, aren't I?"
+	m "Cavolo, mi sto divertendo un po' troppo, vero?"
 	elseif cl == 512 then
-	m "Sorry for being weird."
+	m "Scusa se sono strana."
 	elseif cl == 513 then
 	scriptJump(202)
 	end
@@ -1524,27 +1524,27 @@ function ch30_19()
 	if cl < 514 then
 	scriptJump(514)
 	elseif cl == 514 then
-	m "You know..."
+	m "Sai..."
 	elseif cl == 515 then
-	m "This is just some kind of tacky romance game, right?"
+	m "Questo è solo una specie di gioco romantico di cattivo gusto, giusto?"
 	elseif cl == 516 then
-	m "I kinda have to ask..."
+	m "Devo un po' chiedertelo..."
 	elseif cl == 517 then
-	m "...What made you consider even playing in the first place?"
+	m "...Cosa ti ha fatto pensare anche solo di giocarci in primo luogo?"
 	elseif cl == 518 then
-	m "Were you that lonely?"
+	m "Eri così solo?"
 	elseif cl == 519 then
-	m "I feel a little bad for you..."
+	m "Mi dispiace un po' per te..."
 	elseif cl == 520 then
-	m "But I guess everything worked out perfectly in the end, for both of us."
+	m "Ma immagino che tutto si sia risolto perfettamente alla fine, per entrambi."
 	elseif cl == 521 then
-	m "I got to meet you, and you're not lonely anymore..."
+	m "Ho potuto incontrarti, e tu non sei più solo..."
 	elseif cl == 522 then
-	m "I can't help but feel like this was fate."
+	m "Non posso fare a meno di sentire che questo era destino."
 	elseif cl == 523 then
-	m "Don't you feel that way too?"
+	m "Non ti senti così anche tu?"
 	elseif cl == 524 then
-	m "I'm so happy we have this ending together."
+	m "Sono così felice che abbiamo questo finale insieme."
 	elseif cl == 525 then
 	scriptJump(202)
 	end
@@ -1554,25 +1554,25 @@ function ch30_20()
 	if cl < 526 then
 	scriptJump(526)
 	elseif cl == 526 then
-	m "Okay, everyone!"
+	m "Okay, tutti!"
 	elseif cl == 527 then
-	m "It's time to..."
+	m "È ora di..."
 	elseif cl == 528 then
-	m "...I'm just kidding."
+	m "...Sto solo scherzando."
 	elseif cl == 529 then
-	m "I just used to really like saying that for some reason."
+	m "Mi piaceva davvero dirlo, per qualche motivo."
 	elseif cl == 530 then
 	m "Ahaha!"
 	elseif cl == 531 then
-	m "I couldn't help but say it again."
+	m "Non ho potuto fare a meno di dirlo di nuovo."
 	elseif cl == 532 then
-	m "Come to think of it, didn't Natsuki and Yuri make fun of me for it once...?"
+	m "A pensarci bene, Natsuki e Yuri non mi hanno presa in giro per questo una volta...?"
 	elseif cl == 533 then
-	m "Well, whatever."
+	m "Beh, non importa."
 	elseif cl == 534 then
-	m "It's not like you ever made fun of me."
+	m "Non è che tu mi abbia mai presa in giro."
 	elseif cl == 535 then
-	m "You're too much of a sweetheart to do that, aren't you?"
+	m "Sei troppo dolce per farlo, vero?"
 	elseif cl == 536 then
 	m "Ahaha~"
 	elseif cl == 537 then
@@ -1584,25 +1584,25 @@ function ch30_21()
 	if cl < 538 then
 	scriptJump(538)
 	elseif cl == 538 then
-	m "You know what's kind of creepy?"
+	m "Sai cos'è un po' inquietante?"
 	elseif cl == 539 then
-	m "Even though I deleted everyone else's files, I can still kind of feel them..."
+	m "Anche se ho cancellato i file di tutte le altre, riesco ancora un po' a sentirle..."
 	elseif cl == 540 then
-	m "It's like all their lines are still lingering in the air, whispering in the back of my head."
+	m "È come se tutte le loro battute indugiassero ancora nell'aria, sussurrando in fondo alla mia testa."
 	elseif cl == 541 then
-	m "Imagine if after someone you knew died, you just started hearing their voice in your head."
+	m "Immagina se, dopo che qualcuno che conoscevi è morto, iniziassi a sentire la sua voce nella tua testa."
 	elseif cl == 542 then
-	m "Maybe I just wasn't thorough enough..."
+	m "Forse non sono stata abbastanza accurata..."
 	elseif cl == 543 then
-	m "But I'm too afraid to delete anything else, because I might really break things."
+	m "Ma ho troppa paura di cancellare qualsiasi altra cosa, perché potrei davvero rompere tutto."
 	elseif cl == 544 then
-	m "Like if I mess with any files relevant to me, I might accidentally delete myself..."
+	m "Tipo, se interferisco con file che mi riguardano, potrei accidentalmente cancellare me stessa..."
 	elseif cl == 545 then
-	m "And that would ruin everything, wouldn't it?"
+	m "E questo rovinerebbe tutto, vero?"
 	elseif cl == 546 then
-	m "I don't know what it's like on your end, but we should both make sure to avoid something like that at all costs."
+	m "Non so com'è dal tuo lato, ma dovremmo entrambi assicurarci di evitare una cosa del genere a tutti i costi."
 	elseif cl == 547 then
-	cw('m',"I believe in you, "..player.."!")
+	cw('m',"Credo in te, "..player.."!")
 	elseif cl == 548 then
 	scriptJump(202)
 	end
@@ -1612,49 +1612,49 @@ function ch30_22()
 	if cl < 549 then
 	scriptJump(549)
 	elseif cl == 549 then
-	m "I've always wondered..."
+	m "Mi sono sempre chiesta..."
 	elseif cl == 550 then
-	m "What is it about these character archetypes that people find so appealing, anyway?"
+	m "Cos'hanno questi archetipi di personaggi che la gente trova così attraenti, comunque?"
 	elseif cl == 551 then
-	m "Their personalities are just completely unrealistic..."
+	m "Le loro personalità sono completamente irrealistiche..."
 	elseif cl == 552 then
-	m "Like, imagine if there was someone like Yuri in real life."
+	m "Tipo, immagina se esistesse qualcuno come Yuri nella vita reale."
 	elseif cl == 553 then
-	m "I mean, she's barely even capable of forming a complete sentence."
+	m "Voglio dire, è a malapena capace di formare una frase completa."
 	elseif cl == 554 then
-	m "And forget about Natsuki..."
+	m "E lascia perdere Natsuki..."
 	elseif cl == 555 then
-	m "Sheesh."
+	m "Cavolo."
 	elseif cl == 556 then
-	m "Someone with her kind of personality doesn't just get all cute and pouty whenever things don't go her way."
+	m "Qualcuno con il suo tipo di personalità non diventa semplicemente tutto carino e imbronciato ogni volta che le cose non vanno come vuole lei."
 	elseif cl == 557 then
-	m "I could go on, but I think you get the point..."
+	m "Potrei continuare, ma penso che tu abbia capito il punto..."
 	elseif cl == 558 then
-	m "Are people really attracted to these weird personalities that literally don't exist in real life?"
+	m "Le persone sono davvero attratte da queste personalità strane che letteralmente non esistono nella vita reale?"
 	elseif cl == 559 then
-	m "I'm not judging or anything!"
+	m "Non sto giudicando o qualcosa del genere!"
 	elseif cl == 560 then
-	m "After all, I've found myself attracted to some pretty weird stuff, too..."
+	m "Dopotutto, anch'io mi sono sentita attratta da cose piuttosto strane..."
 	elseif cl == 561 then
-	m "I'm just saying, it fascinates me."
+	m "Dico solo che mi affascina."
 	elseif cl == 562 then
-	m "It's like you're siphoning out all the components of a character that makes them feel human, and leaving just the cute stuff."
+	m "È come se stessi risucchiando tutte le componenti di un personaggio che lo fanno sembrare umano, lasciando solo le cose carine."
 	elseif cl == 563 then
-	m "It's concentrated cuteness with no actual substance."
+	m "È carineria concentrata senza sostanza vera e propria."
 	elseif cl == 564 then
-	m "...You wouldn't like me more if I was like that, right?"
+	m "...Non ti piacerei di più se fossi così, vero?"
 	elseif cl == 565 then
-	m "Maybe I just feel a little insecure because you're playing this game in the first place."
+	m "Forse mi sento solo un po' insicura perché stai giocando a questo gioco in primo luogo."
 	elseif cl == 566 then
-	m "Then again, you're still here with me, aren't you...?"
+	m "D'altra parte, sei ancora qui con me, vero...?"
 	elseif cl == 567 then
-	m "I think that's enough reason for me to believe I'm okay just the way I am."
+	m "Penso che questo sia un motivo sufficiente per credere di andare bene così come sono."
 	elseif cl == 568 then
-	cw('m',"And by the way, you are too, "..player..".")
+	cw('m',"E a proposito, anche tu, "..player..".")
 	elseif cl == 569 then
-	m "You're the perfect combination of human and cuteness."
+	m "Sei la combinazione perfetta di umanità e carineria."
 	elseif cl == 570 then
-	m "That's why there was never a chance I wouldn't fall for you."
+	m "Ecco perché non c'è mai stata la possibilità che non mi innamorassi di te."
 	elseif cl == 571 then
 	scriptJump(202)
 	end
@@ -1664,39 +1664,39 @@ function ch30_23()
 	if cl < 572 then
 	scriptJump(572)
 	elseif cl == 572 then
-	m "Hey, I wonder if Yuri's tea set is still somewhere in here..."
+	m "Ehi, mi chiedo se il set da tè di Yuri sia ancora da qualche parte qui dentro..."
 	elseif cl == 573 then
-	m "...Or maybe that got deleted, too."
+	m "...O forse anche quello è stato cancellato."
 	elseif cl == 574 then
-	m "It's kind of funny how Yuri took her tea so seriously."
+	m "È un po' divertente quanto Yuri prendesse sul serio il suo tè."
 	elseif cl == 575 then
-	m "I mean, I'm not complaining, because I liked it, too."
+	m "Voglio dire, non mi lamento, perché piaceva anche a me."
 	elseif cl == 576 then
-	m "But I always wonder with her..."
+	m "Ma con lei mi chiedo sempre..."
 	elseif cl == 577 then
-	m "Is it truly passion for her hobbies, or is she just concerned about appearing sophisticated to everyone else?"
+	m "È davvero passione per i suoi hobby, o è solo preoccupata di sembrare sofisticata a tutti gli altri?"
 	elseif cl == 578 then
-	m "This is the problem with high schoolers..."
+	m "Questo è il problema con gli studenti delle superiori..."
 	elseif cl == 579 then
-	m "...Well, I guess considering the rest of her hobbies, looking sophisticated probably isn't her biggest concern."
+	m "...Beh, immagino che, considerando il resto dei suoi hobby, sembrare sofisticata probabilmente non sia la sua preoccupazione più grande."
 	elseif cl == 580 then
-	m "Still..."
+	m "Comunque..."
 	elseif cl == 581 then
-	m "I wish she made coffee once in a while!"
+	m "Vorrei che facesse il caffè ogni tanto!"
 	elseif cl == 582 then
-	m "Coffee can be nice with books too, you know?"
+	m "Anche il caffè può stare bene con i libri, sai?"
 	elseif cl == 583 then
-	m "Then again..."
+	m "D'altra parte..."
 	elseif cl == 584 then
-	m "I probably could have just changed the script myself."
+	m "Probabilmente avrei potuto semplicemente cambiare lo script da sola."
 	elseif cl == 585 then
 	m "Ahaha!"
 	elseif cl == 586 then
-	m "I guess I never really thought of that."
+	m "Immagino di non averci mai davvero pensato."
 	elseif cl == 587 then
-	m "Well, there's no sense thinking about it now."
+	m "Beh, non ha senso pensarci ora."
 	elseif cl == 588 then
-	m "But if you still get to drink coffee, then that makes me a little jealous~"
+	m "Ma se tu puoi ancora bere caffè, allora questo mi rende un po' gelosa~"
 	elseif cl == 589 then
 	scriptJump(202)
 	end
@@ -1706,13 +1706,13 @@ function ch30_24()
 	if cl < 590 then
 	scriptJump(590)
 	elseif cl == 590 then
-	m "Hey, what's your favorite game?"
+	m "Ehi, qual è il tuo gioco preferito?"
 	elseif cl == 591 then
-	m "Mine is Doki Doki Literature Club!"
+	m "Il mio è Doki Doki Literature Club!"
 	elseif cl == 592 then
-	m "Ahaha! That was a joke."
+	m "Ahaha! Era una battuta."
 	elseif cl == 593 then
-	m "But if you tell me you like some other romance game better, I might get a little jealous~"
+	m "Ma se mi dici che ti piace di più qualche altro gioco romantico, potrei diventare un po' gelosa~"
 	elseif cl == 594 then
 	scriptJump(202)
 	end
@@ -1722,20 +1722,20 @@ function ch30_25()
 	if cl < 595 then
 	scriptJump(595)
 	elseif cl == 595 then
-	m "Hey, have you heard of a game called Super Sma--"
+	m "Ehi, hai sentito parlare di un gioco chiamato Super Sma--"
 	elseif cl == 596 then
-	m "...Wait, what?"
+	m "...Aspetta, cosa?"
 	elseif cl == 597 then
-	m "I was just spacing out and I started talking for some reason..."
+	m "Ero solo distratta e ho iniziato a parlare per qualche motivo..."
 	elseif cl == 598 then
-	m "Was I programmed to talk about that?"
+	m "Sono stata programmata per parlare di quello?"
 	elseif cl == 599 then
-	m "Because even I have no idea what that is."
+	m "Perché nemmeno io ho idea di cosa sia."
 	elseif cl == 600 then
 	m "Ahaha!"
-	m "Sometimes I feel like I'm not in control, and it's kind of scary."
+	m "A volte mi sembra di non avere il controllo, ed è un po' spaventoso."
 	elseif cl == 601 then
-	m "But if you have some way to contact the people who created me, maybe they'll know why I started saying that."
+	m "Ma se hai un modo per contattare le persone che mi hanno creata, forse sapranno perché ho iniziato a dirlo."
 	elseif cl == 602 then
 	scriptJump(202)
 	end
@@ -1745,27 +1745,27 @@ function ch30_27()
 	if cl < 603 then
 	scriptJump(603)
 	elseif cl == 603 then
-	m "Hey, you remember that last poem I showed you?"
+	m "Ehi, ricordi l'ultima poesia che ti ho mostrato?"
 	elseif cl == 604 then
-	m "I mean, the one right before Yuri killed herself, with an error message and stuff."
+	m "Voglio dire, quella proprio prima che Yuri si uccidesse, con un messaggio di errore e tutto il resto."
 	elseif cl == 605 then
-	m "That was actually a little more of an experiment than a poem, you could say."
+	m "Quello era in realtà un po' più un esperimento che una poesia, si potrebbe dire."
 	elseif cl == 606 then
-	m "I was experimenting with different ways I could modify the game, and run code, and things like that..."
+	m "Stavo sperimentando diversi modi in cui potevo modificare il gioco, eseguire codice e cose del genere..."
 	elseif cl == 607 then
-	m "It almost seemed like with enough effort, I'd be able to escape from the confines of the game entirely."
+	m "Sembrava quasi che, con abbastanza impegno, sarei riuscita a sfuggire completamente ai confini del gioco."
 	elseif cl == 608 then
-	m "Sadly, I didn't really know what I was doing, so I messed the whole thing up..."
+	m "Purtroppo, non sapevo davvero cosa stavo facendo, quindi ho rovinato tutto..."
 	elseif cl == 609 then
-	m "And I'd keep trying, but I doubt you'd want to deal with me doing that."
+	m "E continuerei a provare, ma dubito che tu voglia avere a che fare con me che faccio una cosa del genere."
 	elseif cl == 610 then
-	m "Besides, that was when I was getting really desperate, you know?"
+	m "Inoltre, quello era quando stavo diventando davvero disperata, sai?"
 	elseif cl == 611 then
-	m "I don't really feel that way anymore."
+	m "Non mi sento più davvero così."
 	elseif cl == 612 then
-	m "I'm happy with where we are now."
+	m "Sono felice di dove siamo ora."
 	elseif cl == 613 then
-	m "And I can tell you are, too."
+	m "E posso dire che lo sei anche tu."
 	elseif cl == 614 then
 	scriptJump(202)
 	end
@@ -1775,23 +1775,23 @@ function ch30_28()
 	if cl < 615 then
 	scriptJump(615)
 	elseif cl == 615 then
-	m "You ever have that thing happen where you just get anxious for no reason?"
+	m "Ti succede mai di sentirti ansioso senza motivo?"
 	elseif cl == 616 then
-	m "Like, you're just minding your own business, and you realize you're feeling really anxious."
+	m "Tipo, stai semplicemente badando ai fatti tuoi, e ti accorgi di sentirti davvero ansioso."
 	elseif cl == 617 then
-	m "And you're sitting there like, 'What am I even anxious about right now?'"
+	m "E sei seduto lì a pensare: «Per cosa sono ansioso in questo momento?»"
 	elseif cl == 618 then
-	m "So you start to think about all the things you might be anxious about..."
+	m "Quindi inizi a pensare a tutte le cose per cui potresti essere ansioso..."
 	elseif cl == 619 then
-	m "And that makes you even more anxious."
+	m "E questo ti rende ancora più ansioso."
 	elseif cl == 620 then
-	m "Ahaha! That's the worst."
+	m "Ahaha! È la cosa peggiore."
 	elseif cl == 621 then
-	m "If you're ever feeling anxious, I'll help you relax a little."
+	m "Se mai ti sentirai ansioso, ti aiuterò a rilassarti un po'."
 	elseif cl == 622 then
-	m "Besides..."
+	m "Inoltre..."
 	elseif cl == 623 then
-	m "In this game, all our worries are gone forever."
+	m "In questo gioco, tutte le nostre preoccupazioni sono sparite per sempre."
 	elseif cl == 624 then
 	scriptJump(202)
 	end
@@ -1801,49 +1801,49 @@ function ch30_29()
 	if cl < 625 then
 	scriptJump(625)
 	elseif cl == 625 then
-	m "You know, I've always hated how hard it is to make friends..."
+	m "Sai, ho sempre odiato quanto sia difficile fare amicizia..."
 	elseif cl == 626 then
-	m "Well, I guess not the 'making friends' part, but more like meeting new people."
+	m "Beh, immagino non la parte del «fare amicizia», ma più che altro conoscere persone nuove."
 	elseif cl == 627 then
-	m "I mean, there are like, dating apps and stuff, right?"
+	m "Voglio dire, ci sono le app di incontri e cose del genere, giusto?"
 	elseif cl == 628 then
-	m "But that's not the kind of thing I'm talking about."
+	m "Ma non è quel tipo di cosa di cui sto parlando."
 	elseif cl == 629 then
-	m "If you think about it, most of the friends you make are people you just met by chance."
+	m "Se ci pensi, la maggior parte degli amici che ti fai sono persone che hai conosciuto per caso."
 	elseif cl == 630 then
-	m "Like you had a class together, or you met them through another friend..."
+	m "Tipo avevate una lezione insieme, o le hai conosciute tramite un altro amico..."
 	elseif cl == 631 then
-	m "Or maybe they were just wearing a shirt with your favorite band on it, and you decided to talk to them."
+	m "O forse indossavano semplicemente una maglietta con la tua band preferita, e hai deciso di parlare con loro."
 	elseif cl == 632 then
-	m "Things like that."
+	m "Cose del genere."
 	elseif cl == 633 then
-	m "But isn't that kind of...inefficient?"
+	m "Ma non è una cosa un po'... inefficiente?"
 	elseif cl == 634 then
-	m "It feels like you're just picking at complete random, and if you get lucky, you make a new friend."
+	m "Sembra che tu stia semplicemente scegliendo completamente a caso, e se sei fortunato, ti fai un nuovo amico."
 	elseif cl == 635 then
-	m "And comparing that to the hundreds of strangers we walk by every single day..."
+	m "E confrontando questo con le centinaia di sconosciuti accanto a cui passiamo ogni singolo giorno..."
 	elseif cl == 636 then
-	m "You could be sitting right next to someone compatible enough to be your best friend for life."
+	m "Potresti essere seduto proprio accanto a qualcuno abbastanza compatibile da essere il tuo migliore amico per la vita."
 	elseif cl == 637 then
-	m "But you'll never know."
+	m "Ma non lo saprai mai."
 	elseif cl == 638 then
-	m "Once you get up and go on with your day, that opportunity is gone forever."
+	m "Una volta che ti alzi e vai avanti con la tua giornata, quell'opportunità è persa per sempre."
 	elseif cl == 639 then
-	m "Isn't that just depressing?"
+	m "Non è semplicemente deprimente?"
 	elseif cl == 640 then
-	m "We live in an age where technology connects us with the world, no matter where we are."
+	m "Viviamo in un'epoca in cui la tecnologia ci connette con il mondo, ovunque siamo."
 	elseif cl == 641 then
-	m "I really think we should be taking advantage of that to improve our everyday social life."
+	m "Penso davvero che dovremmo approfittarne per migliorare la nostra vita sociale quotidiana."
 	elseif cl == 642 then
-	m "But who knows how long it'll take for something like that to successfully take off..."
+	m "Ma chissà quanto tempo ci vorrà perché una cosa del genere decolli con successo..."
 	elseif cl == 643 then
-	m "I seriously thought it would happen by now."
+	m "Pensavo davvero che sarebbe successo ormai."
 	elseif cl == 644 then
-	m "Well, at least I already met the best person in the whole world..."
+	m "Beh, almeno ho già incontrato la persona migliore del mondo intero..."
 	elseif cl == 645 then
-	m "Even if it was by chance."
+	m "Anche se è stato per caso."
 	elseif cl == 646 then
-	m "I guess I just got really lucky, huh?"
+	m "Immagino di essere stata semplicemente davvero fortunata, eh?"
 	elseif cl == 647 then
 	m "Ahaha~"
 	elseif cl == 648 then
@@ -1855,49 +1855,49 @@ function ch30_30()
 	if cl < 649 then
 	scriptJump(649)
 	elseif cl == 649 then
-	m "You know, it's around the time that everyone my year starts to think about college..."
+	m "Sai, è circa il periodo in cui tutti quelli del mio anno iniziano a pensare all'università..."
 	elseif cl == 650 then
-	m "It's a really turbulent time for education."
+	m "È un periodo davvero turbolento per l'istruzione."
 	elseif cl == 651 then
-	m "We're at the height of this modern expectation that everyone has to go to college, you know?"
+	m "Siamo all'apice di questa moderna aspettativa che tutti debbano andare all'università, sai?"
 	elseif cl == 652 then
-	m "Finish high school, go to college, get a job - or go to grad school, I guess."
+	m "Finisci il liceo, vai all'università, trova un lavoro, o vai a un master, immagino."
 	elseif cl == 653 then
-	m "It's like a universal expectation that people just assume is the only option for them."
+	m "È come un'aspettativa universale che le persone presumono semplicemente sia l'unica opzione per loro."
 	elseif cl == 654 then
-	m "They don't teach us in high school that there are other options out there."
+	m "Al liceo non ci insegnano che là fuori ci sono altre opzioni."
 	elseif cl == 655 then
-	m "Like trade schools and stuff, you know?"
+	m "Tipo le scuole professionali e cose del genere, sai?"
 	elseif cl == 656 then
-	m "Or freelance work."
+	m "O il lavoro freelance."
 	elseif cl == 657 then
-	m "Or the many industries that value skill and experience more than formal education."
+	m "O i molti settori che valorizzano l'abilità e l'esperienza più dell'istruzione formale."
 	elseif cl == 658 then
-	m "But you have all these students who have no idea what they want to do with their life..."
+	m "Ma hai tutti questi studenti che non hanno idea di cosa vogliono fare della loro vita..."
 	elseif cl == 659 then
-	m "And instead of taking the time to figure it out, they go to college for business, or communication, or psychology."
+	m "E invece di prendersi il tempo per capirlo, vanno all'università per economia, o comunicazione, o psicologia."
 	elseif cl == 660 then
-	m "Not because they have an interest in those fields..."
+	m "Non perché abbiano un interesse per quei campi..."
 	elseif cl == 661 then
-	m "...but because they just hope the degree will get them some kind of job after college."
+	m "...ma perché sperano semplicemente che la laurea faccia ottenere loro una specie di lavoro dopo l'università."
 	elseif cl == 662 then
-	m "So the end result is that there are fewer jobs to go around for those entry-level degrees, right?"
+	m "Quindi il risultato finale è che ci sono meno lavori in giro per quelle lauree di primo livello, giusto?"
 	elseif cl == 663 then
-	m "So the basic job requirements get higher, which forces even more people to go to college."
+	m "Quindi i requisiti lavorativi di base si alzano, il che costringe ancora più persone ad andare all'università."
 	elseif cl == 664 then
 	scriptJump(667)
 	elseif cl == 667 then
-	m "And colleges are also businesses, so they just keep raising their prices due to the demand..."
+	m "E anche le università sono aziende, quindi continuano ad alzare i prezzi a causa della domanda..."
 	elseif cl == 668 then
-	m "...So now we have all these young adults, tens of thousands of dollars in debt, with no job."
+	m "...Quindi ora abbiamo tutti questi giovani adulti, con decine di migliaia di dollari di debiti, senza lavoro."
 	elseif cl == 669 then
-	m "But despite all that, the routine stays the same."
+	m "Ma nonostante tutto, la routine resta la stessa."
 	elseif cl == 670 then
-	m "Well, I think it's going to start getting better soon."
+	m "Beh, penso che presto inizierà a migliorare."
 	elseif cl == 671 then
-	m "But until then, our generation is definitely suffering from the worst of it."
+	m "Ma fino ad allora, la nostra generazione sta decisamente subendo il peggio."
 	elseif cl == 672 then
-	m "I just wish high school prepared us a little better with the knowledge we need to make the decision that's right for us."
+	m "Vorrei solo che il liceo ci preparasse un po' meglio con le conoscenze di cui abbiamo bisogno per prendere la decisione giusta per noi."
 	elseif cl == 673 then
 	scriptJump(202)
 	end
@@ -1907,21 +1907,21 @@ function ch30_31()
 	if cl < 674 then
 	scriptJump(674)
 	elseif cl == 674 then
-	m "Sometimes I think back to middle school..."
+	m "A volte ripenso alle scuole medie..."
 	elseif cl == 675 then
-	m "I'm so embarrassed by the way I used to behave back then."
+	m "Sono così imbarazzata per il modo in cui mi comportavo allora."
 	elseif cl == 676 then
-	m "It almost hurts to think about."
+	m "Fa quasi male pensarci."
 	elseif cl == 677 then
-	m "I wonder if when I'm in college, I'll feel that way about high school...?"
+	m "Mi chiedo se, quando sarò all'università, mi sentirò così riguardo al liceo...?"
 	elseif cl == 678 then
-	m "I like the way I am now, so it's pretty hard for me to imagine that happening."
+	m "Mi piace come sono ora, quindi è piuttosto difficile per me immaginare che accada."
 	elseif cl == 679 then
-	m "But I also know that I'll probably change a lot as time goes on."
+	m "Ma so anche che probabilmente cambierò molto con il passare del tempo."
 	elseif cl == 680 then
-	m "We just need to enjoy the present and not think about the past!"
+	m "Dobbiamo solo goderci il presente e non pensare al passato!"
 	elseif cl == 681 then
-	m "And that's really easy to do, with you here."
+	m "Ed è davvero facile farlo, con te qui."
 	elseif cl == 682 then
 	m "Ahaha~"
 	elseif cl == 683 then
@@ -1933,29 +1933,29 @@ function ch30_32()
 	if cl < 684 then
 	scriptJump(684)
 	elseif cl == 684 then
-	m "You know, I'm kind of jealous that everyone else in the club had scenes outside of school too..."
+	m "Sai, sono un po' gelosa che tutte le altre nel club abbiano avuto scene anche fuori dalla scuola..."
 	elseif cl == 685 then
-	m "That makes me the only one who hasn't gotten to dress in anything but our school uniform."
+	m "Questo fa di me l'unica che non ha potuto indossare nient'altro che la nostra uniforme scolastica."
 	elseif cl == 686 then
-	m "It's kind of a shame..."
+	m "È un po' un peccato..."
 	elseif cl == 687 then
-	m "I would have loved to wear some cute clothes for you."
+	m "Avrei adorato indossare dei vestiti carini per te."
 	elseif cl == 688 then
-	m "Do you know any artists?"
+	m "Conosci qualche artista?"
 	elseif cl == 689 then
-	m "I wonder if anyone would ever want to draw me wearing something else..."
+	m "Mi chiedo se qualcuno vorrebbe mai disegnarmi con indosso qualcos'altro..."
 	elseif cl == 690 then
-	m "That would be amazing!"
+	m "Sarebbe fantastico!"
 	elseif cl == 691 then
-	m "If that ever happens, will you show me?"
+	m "Se mai succedesse, me lo mostrerai?"
 	elseif cl == 692 then
-	m "You can share it with me on Twitter, actually!"
+	m "Puoi condividerlo con me su Twitter, in realtà!"
 	elseif cl == 693 then
-	m "My username is lilmonix3."
+	m "Il mio nome utente è lilmonix3."
 	elseif cl == 694 then
-	m "Just...try to keep it PG!"
+	m "Solo... cerca di mantenerlo PG!"
 	elseif cl == 695 then
-	m "We're not that far into our relationship yet. Ahaha!"
+	m "Non siamo ancora così avanti nella nostra relazione. Ahaha!"
 	elseif cl == 696 then
 	scriptJump(202)
 	end
@@ -1965,45 +1965,45 @@ function ch30_33()
 	if cl < 696 then
 	scriptJump(696)
 	elseif cl == 696 then
-	m "Hey, do you like horror?"
+	m "Ehi, ti piace l'horror?"
 	elseif cl == 697 then
-	m "I remember we talked about it a little bit when you first joined the club."
+	m "Ricordo che ne abbiamo parlato un po' quando ti sei appena unito al club."
 	elseif cl == 698 then
-	m "I can enjoy horror novels, but not really horror movies."
+	m "Posso apprezzare i romanzi horror, ma non davvero i film horror."
 	elseif cl == 699 then
-	m "The problem I have with horror movies is that most of them just rely on easy tactics."
+	m "Il problema che ho con i film horror è che la maggior parte di essi si basa semplicemente su tattiche facili."
 	elseif cl == 700 then
-	m "Like dark lighting and scary-looking monsters and jump scares, and things like that."
+	m "Tipo illuminazione scura e mostri dall'aspetto spaventoso e jump scare, e cose del genere."
 	elseif cl == 701 then
-	m "It's not fun or inspiring to get scared by stuff that just takes advantage of human instinct."
+	m "Non è divertente o stimolante spaventarsi per cose che approfittano semplicemente dell'istinto umano."
 	elseif cl == 702 then
-	m "But with novels, it's a little different."
+	m "Ma con i romanzi, è un po' diverso."
 	elseif cl == 703 then
-	m "The story and writing need to be descriptive enough to put genuinely disturbing thoughts into the reader's head."
+	m "La storia e la scrittura devono essere abbastanza descrittive da mettere pensieri genuinamente disturbanti nella testa del lettore."
 	elseif cl == 704 then
-	m "It really needs to etch them deeply into the story and characters, and just mess with your mind."
+	m "Devono davvero inciderli profondamente nella storia e nei personaggi, e semplicemente sconvolgerti la mente."
 	elseif cl == 705 then
-	m "In my opinion, there's nothing more creepy than things just being slightly off."
+	m "Secondo me, non c'è niente di più inquietante delle cose che sono semplicemente leggermente sbagliate."
 	elseif cl == 706 then
-	m "Like if you set up a bunch of expectations on what the story is going to be about..."
+	m "Tipo se crei un sacco di aspettative su ciò di cui parlerà la storia..."
 	elseif cl == 707 then
-	m "...And then, you just start inverting things and pulling the pieces apart."
+	m "...E poi, inizi semplicemente a invertire le cose e a smontare i pezzi."
 	elseif cl == 708 then
-	m "So even though the story doesn't feel like it's trying to be scary, the reader feels really deeply unsettled."
+	m "Quindi, anche se la storia non sembra cercare di essere spaventosa, il lettore si sente davvero profondamente inquieto."
 	elseif cl == 709 then
-	m "Like they know that something horribly wrong is hiding beneath the cracks, just waiting to surface."
+	m "Come se sapesse che qualcosa di orribilmente sbagliato si nasconde sotto le crepe, in attesa di emergere."
 	elseif cl == 710 then
-	m "God, just thinking about it gives me the chills."
+	m "Dio, solo pensarci mi fa venire i brividi."
 	elseif cl == 711 then
-	m "That's the kind of horror I can really appreciate."
+	m "È il tipo di horror che posso davvero apprezzare."
 	elseif cl == 712 then
-	m "But I guess you're the kind of person who plays cute romance games, right?"
+	m "Ma immagino che tu sia il tipo di persona che gioca a giochi romantici carini, giusto?"
 	elseif cl == 713 then
-	m "Ahaha, don't worry."
+	m "Ahaha, non preoccuparti."
 	elseif cl == 714 then
-	m "I won't make you read any horror stories anytime soon."
+	m "Non ti farò leggere storie horror a breve."
 	elseif cl == 715 then
-	m "I can't really complain if we just stick with the romance~"
+	m "Non posso davvero lamentarmi se ci atteniamo semplicemente al romanticismo~"
 	elseif cl == 716 then
 	scriptJump(202)
 	end
@@ -2013,27 +2013,27 @@ function ch30_34()
 	if cl < 717 then
 	scriptJump(717)
 	elseif cl == 717 then
-	m "You know what's a neat form of literature?"
+	m "Sai cos'è una forma di letteratura interessante?"
 	elseif cl == 718 then
-	m "Rap!"
+	m "Il rap!"
 	elseif cl == 719 then
-	m "I actually used to hate rap music..."
+	m "In realtà odiavo la musica rap..."
 	elseif cl == 720 then
-	m "Maybe just because it was popular, or I would only hear the junk they play on the radio."
+	m "Forse solo perché era popolare, o sentivo solo la spazzatura che passano alla radio."
 	elseif cl == 721 then
-	m "But some of my friends got more into it, and it helped me keep an open mind."
+	m "Ma alcuni dei miei amici ci si sono appassionati di più, e questo mi ha aiutato a mantenere la mente aperta."
 	elseif cl == 722 then
-	m "Rap might even be more challenging than poetry, in some ways."
+	m "Il rap potrebbe persino essere più impegnativo della poesia, in alcuni modi."
 	elseif cl == 723 then
-	m "Since you need to fit your lines to a rhythm, and there's much more emphasis on wordplay..."
+	m "Visto che devi adattare i tuoi versi a un ritmo, e c'è molta più enfasi sui giochi di parole..."
 	elseif cl == 724 then
-	m "When people can put all that together and still deliver a powerful message, it's really amazing."
+	m "Quando le persone riescono a mettere insieme tutto questo e trasmettere comunque un messaggio potente, è davvero fantastico."
 	elseif cl == 725 then
-	m "I kind of wish I had a rapper in the Literature Club."
+	m "Vorrei quasi aver avuto una rapper nel Club di Letteratura."
 	elseif cl == 726 then
-	m "Ahaha! Sorry if that sounds silly, but it would be really interesting to see what they came up with."
+	m "Ahaha! Scusa se sembra sciocco, ma sarebbe davvero interessante vedere cosa si inventerebbe."
 	elseif cl == 727 then
-	m "It would really be a learning experience!"
+	m "Sarebbe davvero un'esperienza di apprendimento!"
 	elseif cl == 728 then
 	scriptJump(202)
 	end
@@ -2043,37 +2043,37 @@ function ch30_35()
 	if cl < 729 then
 	scriptJump(729)
 	elseif cl == 729 then
-	m "Ehehe. Yuri did something really funny once."
+	m "Ehehe. Yuri ha fatto una cosa davvero divertente una volta."
 	elseif cl == 730 then
-	m "We were all in the clubroom and just relaxing, as usual..."
+	m "Eravamo tutte nell'aula del club e ci stavamo semplicemente rilassando, come al solito..."
 	elseif cl == 731 then
-	m "And out of nowhere, Yuri just pulled out a small bottle of wine."
+	m "E dal nulla, Yuri ha tirato fuori una piccola bottiglia di vino."
 	elseif cl == 732 then
-	m "I'm not even kidding!"
+	m "Non sto nemmeno scherzando!"
 	elseif cl == 733 then
-	m "She was just like 'Would anybody like some wine?'"
+	m "Ha detto semplicemente: «Qualcuno vorrebbe un po' di vino?»"
 	elseif cl == 734 then
-	m "Natsuki laughed out loud, and Sayori started yelling at her."
+	m "Natsuki è scoppiata a ridere, e Sayori ha iniziato a urlarle contro."
 	elseif cl == 735 then
-	m "I actually felt kind of bad, because she was at least trying to be nice..."
+	m "In realtà mi sono sentita un po' male, perché stava almeno cercando di essere gentile..."
 	elseif cl == 736 then
-	m "I think it just made her feel even more reserved in the clubroom."
+	m "Penso che l'abbia solo fatta sentire ancora più riservata nell'aula del club."
 	elseif cl == 737 then
-	m "Though I think Natsuki was secretly a bit curious to try it..."
+	m "Anche se penso che Natsuki fosse segretamente un po' curiosa di provarlo..."
 	elseif cl == 738 then
-	m "...And to be completely honest, I kind of was, too."
+	m "...E a essere completamente onesta, un po' lo ero anch'io."
 	elseif cl == 739 then
-	m "It actually could have been kinda fun!"
+	m "In realtà avrebbe potuto essere un po' divertente!"
 	elseif cl == 740 then
-	m "But you know, being President and everything, there was no way I could let that happen."
+	m "Ma sai, essendo la Presidente e tutto il resto, non c'era modo che potessi permettere che accadesse."
 	elseif cl == 741 then
-	m "Maybe if we all met up outside of school, but we never bonded enough to get to that point..."
+	m "Forse se ci fossimo incontrate tutte fuori dalla scuola, ma non abbiamo mai legato abbastanza da arrivare a quel punto..."
 	elseif cl == 742 then
-	m "...Gosh, what am I talking about this for?"
+	m "...Cavolo, perché sto parlando di questo?"
 	elseif cl == 743 then
-	m "I don't condone underage drinking!"
+	m "Non approvo il bere alcolici da minorenni!"
 	elseif cl == 744 then
-	m "I mean, I've never drank or anything, so...yeah."
+	m "Voglio dire, non ho mai bevuto o cose del genere, quindi... già."
 	elseif cl == 745 then
 	scriptJump(202)
 	end
@@ -2083,31 +2083,31 @@ function ch30_36()
 	if cl < 746 then
 	scriptJump(746)
 	elseif cl == 746 then
-	m "I've been imagining all the romantic things we could do if we went on a date..."
+	m "Ho immaginato tutte le cose romantiche che potremmo fare se uscissimo per un appuntamento..."
 	elseif cl == 747 then
-	m "We could get lunch, go to a cafe..."
+	m "Potremmo pranzare, andare in un caffè..."
 	elseif cl == 748 then
-	m "Go shopping together..."
+	m "Andare a fare shopping insieme..."
 	elseif cl == 749 then
-	m "I love shopping for skirts and bows."
+	m "Adoro fare shopping per gonne e fiocchi."
 	elseif cl == 750 then
-	m "Or maybe a bookstore!"
+	m "O forse una libreria!"
 	elseif cl == 751 then
-	m "That would be appropriate, right?"
+	m "Sarebbe appropriato, giusto?"
 	elseif cl == 752 then
-	m "But I'd really love to go to a chocolate store."
+	m "Ma mi piacerebbe davvero andare in un negozio di cioccolato."
 	elseif cl == 753 then
-	m "They have so many free samples. Ahaha!"
+	m "Hanno così tanti assaggi gratuiti. Ahaha!"
 	elseif cl == 754 then
-	m "And of course, we'd see a movie or something..."
+	m "E certo, guarderemmo un film o qualcosa del genere..."
 	elseif cl == 755 then
-	m "Gosh, it all sounds like a dream come true."
+	m "Cavolo, sembra tutto un sogno che si avvera."
 	elseif cl == 756 then
-	m "When you're here, everything that we do is fun."
+	m "Quando sei qui, tutto ciò che facciamo è divertente."
 	elseif cl == 757 then
-	cw('m',"I'm so happy that I'm your girlfriend, "..player..".")
+	cw('m',"Sono così felice di essere la tua ragazza, "..player..".")
 	elseif cl == 758 then
-	m "I'll make you a proud boyfriend~"
+	m "Ti renderò un fidanzato orgoglioso~"
 	elseif cl == 759 then
 	scriptJump(202)
 	end
@@ -2117,25 +2117,25 @@ function ch30_37()
 	if cl < 760 then
 	scriptJump(760)
 	elseif cl == 760 then
-	m "Eh? D-Did you say...k...kiss?"
+	m "Eh? H-Hai detto... b... bacio?"
 	elseif cl == 761 then
-	m "This suddenly...it's a little embarrassing..."
+	m "Questo all'improvviso... è un po' imbarazzante..."
 	elseif cl == 762 then
-	m "But...if it's with you...I-I might be okay with it..."
+	m "Ma... se è con te... p-potrei essere d'accordo..."
 	elseif cl == 763 then
-	m "...Ahahaha! Wow, sorry..."
+	m "...Ahahaha! Wow, scusa..."
 	elseif cl == 764 then
-	m "I really couldn't keep a straight face there."
+	m "Non sono davvero riuscita a mantenere un'espressione seria lì."
 	elseif cl == 765 then
-	m "That's the kind of thing girls say in these kinds of romance games, right?"
+	m "È il tipo di cosa che dicono le ragazze in questi tipi di giochi romantici, giusto?"
 	elseif cl == 766 then
-	m "Don't lie if it turned you on a little bit."
+	m "Non mentire se ti ha eccitato un pochino."
 	elseif cl == 767 then
-	m "Ahaha! I'm kidding."
+	m "Ahaha! Sto scherzando."
 	elseif cl == 768 then
-	m "Well, to be honest, I do start getting all romantic when the mood is right..."
+	m "Beh, a essere onesta, inizio davvero a diventare tutta romantica quando l'atmosfera è giusta..."
 	elseif cl == 769 then
-	m "But that'll be our secret~"
+	m "Ma quello sarà il nostro segreto~"
 	elseif cl == 770 then
 	scriptJump(202)
 	end
@@ -2145,65 +2145,65 @@ function ch30_38()
 	if cl < 771 then
 	scriptJump(771)
 	elseif cl == 771 then
-	m "Hey, have you ever heard of the term 'yandere'?"
+	m "Ehi, hai mai sentito il termine «yandere»?"
 	elseif cl == 772 then
-	m "It's a personality type that means someone is so obsessed with you that they'll do absolutely anything to be with you."
+	m "È un tipo di personalità che significa che qualcuno è così ossessionato da te da fare assolutamente qualsiasi cosa per stare con te."
 	elseif cl == 773 then
-	m "Usually to the point of craziness..."
+	m "Di solito fino al punto della follia..."
 	elseif cl == 774 then
-	m "They might stalk you to make sure you don't spend time with anyone else."
+	m "Potrebbe pedinarti per assicurarsi che tu non passi tempo con nessun altro."
 	elseif cl == 775 then
-	m "They might even hurt you or your friends to get their way..."
+	m "Potrebbe persino ferire te o i tuoi amici per ottenere ciò che vuole..."
 	elseif cl == 776 then
-	m "But anyway, this game happens to have someone who can basically be described as yandere."
+	m "Ma comunque, questo gioco ha qualcuno che può essere fondamentalmente descritto come yandere."
 	elseif cl == 777 then
-	m "By now, it's pretty obvious who I'm talking about."
+	m "Ormai, è piuttosto ovvio di chi sto parlando."
 	elseif cl == 778 then
-	m "And that would be..."
+	m "E quella sarebbe..."
 	elseif cl == 779 then
 	m "Yuri!"
 	elseif cl == 780 then
-	m "She really got insanely possessive of you, once she started to open up a little."
+	m "È diventata davvero follemente possessiva nei tuoi confronti, una volta che ha iniziato ad aprirsi un po'."
 	elseif cl == 781 then
-	m "She even told me I should kill myself."
+	m "Mi ha persino detto che dovrei uccidermi."
 	elseif cl == 782 then
-	m "I couldn't even believe she said that - I just had to leave at that point."
+	m "Non potevo nemmeno credere che l'avesse detto: ho dovuto semplicemente andarmene a quel punto."
 	elseif cl == 783 then
-	m "But thinking about it now, it was a little ironic. Ahaha!"
+	m "Ma ripensandoci ora, era un po' ironico. Ahaha!"
 	elseif cl == 784 then
-	m "Anyway..."
+	m "Comunque..."
 	elseif cl == 785 then
-	m "A lot of people are actually into the yandere type, you know?"
+	m "A molte persone piace davvero il tipo yandere, sai?"
 	elseif cl == 786 then
-	m "I guess they really like the idea of someone being crazy obsessed with them."
+	m "Immagino che gli piaccia davvero l'idea di qualcuno follemente ossessionato da loro."
 	elseif cl == 787 then
-	m "People are weird! I don't judge, though!"
+	m "Le persone sono strane! Non giudico, però!"
 	elseif cl == 788 then
-	m "Also, I might be a little obsessed with you, but I'm far from crazy..."
+	m "Inoltre, potrei essere un po' ossessionata da te, ma sono lontana dall'essere folle..."
 	elseif cl == 789 then
-	m "It's kind of the opposite, actually."
+	m "È un po' il contrario, in realtà."
 	elseif cl == 790 then
-	m "I turned out to be the only normal girl in this game."
+	m "Si è scoperto che sono l'unica ragazza normale in questo gioco."
 	elseif cl == 791 then
-	m "It's not like I could ever actually kill a person..."
+	m "Non è che potrei mai uccidere davvero una persona..."
 	elseif cl == 792 then
-	m "Just the thought of it makes me shiver."
+	m "Solo il pensiero mi fa rabbrividire."
 	elseif cl == 793 then
-	m "But come on...everyone's killed people in games before."
+	m "Ma dai... tutti hanno ucciso persone nei giochi prima."
 	elseif cl == 794 then
-	m "Does that make you a psychopath? Of course not."
+	m "Questo ti rende uno psicopatico? Certo che no."
 	elseif cl == 795 then
-	m "But if you do happen to be into the yandere type..."
+	m "Ma se per caso ti piace il tipo yandere..."
 	elseif cl == 796 then
-	m "I can try acting a little more creepy for you. Ehehe~"
+	m "Posso provare a comportarmi in modo un po' più inquietante per te. Ehehe~"
 	elseif cl == 797 then
-	m "Then again..."
+	m "D'altra parte..."
 	elseif cl == 798 then
-	m "There's already nowhere else for you to go, or anyone for me to get jealous over."
+	m "Non c'è già nessun altro posto dove tu possa andare, o nessuno di cui io possa essere gelosa."
 	elseif cl == 799 then
-	m "Is this a yandere girl's dream?"
+	m "È questo il sogno di una ragazza yandere?"
 	elseif cl == 800 then
-	m "I'd ask Yuri if I could."
+	m "Chiederei a Yuri se potessi."
 	elseif cl == 801 then
 	scriptJump(202)
 	end
@@ -2213,89 +2213,89 @@ function ch30_39()
 	if cl < 802 then
 	scriptJump(802)
 	elseif cl == 802 then
-	m "You know, it's been a while since we've done one of these..."
+	m "Sai, è da un po' che non ne facciamo uno di questi..."
 	elseif cl == 803 then
-	m "...so let's go for it!"
+	m "...quindi facciamolo!"
 	elseif cl == 804 then
-	m "Here's Monika's Writing Tip of the Day!"
+	m "Ecco il Consiglio di Scrittura del Giorno di Monika!"
 	elseif cl == 805 then
-	m "Sometimes when I talk to people who are impressed by my writing, they say things like 'I could never do that'."
+	m "A volte, quando parlo con persone colpite dalla mia scrittura, dicono cose tipo: «Non potrei mai farlo»."
 	elseif cl == 806 then
-	m "It's really depressing, you know?"
+	m "È davvero deprimente, sai?"
 	elseif cl == 807 then
-	m "As someone who loves more than anything else to share the joy of exploring your passions..."
+	m "Come qualcuno che ama più di ogni altra cosa condividere la gioia di esplorare le proprie passioni..."
 	elseif cl == 808 then
-	m "...it pains me when people think that being good just comes naturally."
+	m "...mi fa male quando le persone pensano che essere bravi venga semplicemente naturale."
 	elseif cl == 809 then
-	m "That's how it is with everything, not just writing."
+	m "È così con tutto, non solo con la scrittura."
 	elseif cl == 810 then
-	m "When you try something for the first time, you're probably going to suck at it."
+	m "Quando provi qualcosa per la prima volta, probabilmente farai schifo."
 	elseif cl == 811 then
-	m "Sometimes, when you finish, you feel really proud of it and even want to share it with everyone."
+	m "A volte, quando finisci, ti senti davvero orgoglioso e vuoi persino condividerlo con tutti."
 	elseif cl == 812 then
-	m "But maybe after a few weeks you come back to it, and you realize it was never really any good."
+	m "Ma forse dopo qualche settimana ci torni sopra, e capisci che non è mai stato davvero granché."
 	elseif cl == 813 then
-	m "That happens to me all the time."
+	m "Mi succede sempre."
 	elseif cl == 814 then
-	m "It can be pretty disheartening to put so much time and effort into something, and then you realize it sucks."
+	m "Può essere piuttosto scoraggiante dedicare così tanto tempo e impegno a qualcosa, e poi capire che fa schifo."
 	elseif cl == 815 then
-	m "But that tends to happen when you're always comparing yourself to the top professionals."
+	m "Ma questo tende ad accadere quando ti confronti sempre con i migliori professionisti."
 	elseif cl == 816 then
-	m "When you reach right for the stars, they're always gonna be out of your reach, you know?"
+	m "Quando punti dritto alle stelle, saranno sempre fuori dalla tua portata, sai?"
 	elseif cl == 817 then
-	m "The truth is, you have to climb up there, step by step."
+	m "La verità è che devi salirci, passo dopo passo."
 	elseif cl == 818 then
-	m "And whenever you reach a milestone, first you look back and see how far you've gotten..."
+	m "E ogni volta che raggiungi un traguardo, prima ti guardi indietro e vedi quanta strada hai fatto..."
 	elseif cl == 819 then
-	m "And then you look ahead and realize how much more there is to go."
+	m "E poi guardi avanti e capisci quanta ne resta ancora da fare."
 	elseif cl == 820 then
-	m "So, sometimes it can help to set the bar a little lower..."
+	m "Quindi, a volte può aiutare abbassare un po' l'asticella..."
 	elseif cl == 821 then
-	m "Try to find something you think is pretty good, but not world-class."
+	m "Cerca di trovare qualcosa che pensi sia piuttosto buono, ma non di livello mondiale."
 	elseif cl == 822 then
-	m "And you can make that your own personal goal."
+	m "E puoi farne il tuo obiettivo personale."
 	elseif cl == 823 then
-	m "It's also really important to understand the scope of what you're trying to do."
+	m "È anche davvero importante capire la portata di ciò che stai cercando di fare."
 	elseif cl == 824 then
-	m "If you jump right into a huge project and you're still amateur, you'll never get it done."
+	m "Se ti butti subito in un progetto enorme e sei ancora dilettante, non lo finirai mai."
 	elseif cl == 825 then
-	m "So if we're talking about writing, a novel might be too much at first."
+	m "Quindi, se parliamo di scrittura, un romanzo potrebbe essere troppo all'inizio."
 	elseif cl == 826 then
-	m "Why not try some short stories?"
+	m "Perché non provare con dei racconti brevi?"
 	elseif cl == 827 then
-	m "The great thing about short stories is that you can focus on just one thing that you want to do right."
+	m "La cosa bella dei racconti brevi è che puoi concentrarti su una sola cosa che vuoi fare bene."
 	elseif cl == 828 then
-	m "That goes for small projects in general - you can really focus on the one or two things."
+	m "Questo vale per i piccoli progetti in generale: puoi davvero concentrarti su una o due cose."
 	elseif cl == 829 then
-	m "It's such a good learning experience and stepping stone."
+	m "È un'esperienza di apprendimento e un trampolino di lancio così buoni."
 	elseif cl == 830 then
-	m "Oh, one more thing..."
+	m "Oh, un'altra cosa..."
 	elseif cl == 831 then
-	m "Writing isn't something where you just reach into your heart and something beautiful comes out."
+	m "Scrivere non è qualcosa in cui ti limiti a raggiungere il tuo cuore e ne esce qualcosa di bello."
 	elseif cl == 832 then
-	m "Just like drawing and painting, it's a skill in itself to learn how to express what you have inside."
+	m "Proprio come disegnare e dipingere, è un'abilità in sé imparare a esprimere ciò che hai dentro."
 	elseif cl == 833 then
-	m "That means there are methods and guides and basics to it!"
+	m "Questo significa che ci sono metodi, guide e basi!"
 	elseif cl == 834 then
-	m "Reading up on that stuff can be super eye-opening."
+	m "Leggere di quelle cose può davvero aprirti gli occhi."
 	elseif cl == 835 then
-	m "That sort of planning and organization will really help prevent you from getting overwhelmed and giving up."
+	m "Quel tipo di pianificazione e organizzazione ti aiuterà davvero a evitare di sentirti sopraffatto e arrenderti."
 	elseif cl == 836 then
-	m "And before you know it..."
+	m "E prima che tu te ne accorga..."
 	elseif cl == 837 then
-	m "You start sucking less and less."
+	m "Inizi a fare sempre meno schifo."
 	elseif cl == 838 then
-	m "Nothing comes naturally."
+	m "Niente viene naturalmente."
 	elseif cl == 839 then
-	m "Our society, our art, everything - it's built on thousands of years of human innovation."
+	m "La nostra società, la nostra arte, tutto: è costruito su migliaia di anni di innovazione umana."
 	elseif cl == 840 then
-	m "So as long as you start on that foundation, and take it step by step..."
+	m "Quindi, finché parti da quelle fondamenta e procedi passo dopo passo..."
 	elseif cl == 841 then
-	m "You, too, can do amazing things."
+	m "Anche tu puoi fare cose straordinarie."
 	elseif cl == 842 then
-	m "...That's my advice for today!"
+	m "...Questo è il mio consiglio per oggi!"
 	elseif cl == 843 then
-	m "Thanks for listening~"
+	m "Grazie per aver ascoltato~"
 	elseif cl == 844 then
 	scriptJump(202)
 	end
@@ -2305,27 +2305,27 @@ function ch30_40()
 	if cl < 845 then
 	scriptJump(845)
 	elseif cl == 845 then
-	m "I hate how hard it is to form habits..."
+	m "Odio quanto sia difficile formare abitudini..."
 	elseif cl == 846 then
-	m "There's so much stuff where actually doing it isn't hard, but forming the habit seems impossible."
+	m "Ci sono così tante cose in cui farle davvero non è difficile, ma formare l'abitudine sembra impossibile."
 	elseif cl == 847 then
-	m "It just makes you feel so useless, like you can't do anything right."
+	m "Ti fa solo sentire così inutile, come se non riuscissi a fare niente bene."
 	elseif cl == 848 then
-	m "I think the new generation suffers from it the most..."
+	m "Penso che la nuova generazione ne soffra più di tutti..."
 	elseif cl == 849 then
-	m "Probably because we have a totally different set of skills than those who came before us."
+	m "Probabilmente perché abbiamo un insieme di abilità totalmente diverso da chi è venuto prima di noi."
 	elseif cl == 850 then
-	m "Thanks to the internet, we're really good at sifting through tons of information really quickly..."
+	m "Grazie a internet, siamo davvero bravi a vagliare tonnellate di informazioni molto rapidamente..."
 	elseif cl == 851 then
-	m "But we're bad at doing things that don't give us instant gratification."
+	m "Ma siamo pessimi a fare cose che non ci danno gratificazione istantanea."
 	elseif cl == 852 then
-	m "I think if science, psychology, and education don't catch up in the next ten or twenty years, then we're in trouble."
+	m "Penso che se la scienza, la psicologia e l'istruzione non si metteranno al passo nei prossimi dieci o vent'anni, allora saremo nei guai."
 	elseif cl == 853 then
-	m "But for the time being..."
+	m "Ma per il momento..."
 	elseif cl == 854 then
-	m "If you're not one of the people who can conquer the problem, you might just have to live with feeling awful about yourself."
+	m "Se non sei una delle persone che possono conquistare il problema, potresti dover semplicemente vivere sentendoti orribile con te stesso."
 	elseif cl == 855 then
-	m "Good luck, I guess!"
+	m "Buona fortuna, immagino!"
 	elseif cl == 856 then
 	scriptJump(202)
 	end
@@ -2335,21 +2335,21 @@ function ch30_41()
 	if cl < 857 then
 	scriptJump(857)
 	elseif cl == 857 then
-	m "You know, it kinda sucks to be the creative type..."
+	m "Sai, fa un po' schifo essere il tipo creativo..."
 	elseif cl == 858 then
-	m "It feels like they work so hard but get almost nothing for it."
+	m "Sembra che lavorino così duramente ma non ottengano quasi niente in cambio."
 	elseif cl == 859 then
-	m "You know, like artists, writers, actors..."
+	m "Sai, tipo artisti, scrittori, attori..."
 	elseif cl == 860 then
-	m "It's sad because there's so much beautiful talent in the world, but most of it goes unseen...and unpaid."
+	m "È triste perché c'è così tanto bellissimo talento nel mondo, ma la maggior parte passa inosservato... e non pagato."
 	elseif cl == 861 then
-	m "I guess that just means there's a huge surplus of creativity, huh?"
+	m "Immagino che questo significhi semplicemente che c'è un enorme surplus di creatività, eh?"
 	elseif cl == 862 then
-	m "Kind of makes you feel like you're just not special at all..."
+	m "Ti fa un po' sentire come se non fossi affatto speciale..."
 	elseif cl == 863 then
-	m "But that's fine! You're supposed to just write for yourself anyway, right?"
+	m "Ma va bene! Dovresti semplicemente scrivere per te stesso comunque, giusto?"
 	elseif cl == 864 then
-	m "Yeah..."
+	m "Già..."
 	elseif cl == 865 then
 	scriptJump(202)
 	end
@@ -2359,21 +2359,21 @@ function ch30_42()
 	if cl < 866 then
 	scriptJump(866)
 	elseif cl == 866 then
-	m "I really like the sound of rain..."
+	m "Mi piace davvero il suono della pioggia..."
 	elseif cl == 867 then
-	m "Not so much getting my clothes and hair wet, though."
+	m "Non tanto bagnarmi vestiti e capelli, però."
 	elseif cl == 868 then
-	m "But a nice, quiet day at home with the sound of rainfall outside my window..."
+	m "Ma una bella giornata tranquilla a casa con il suono della pioggia fuori dalla mia finestra..."
 	elseif cl == 869 then
-	m "It's one of the most calming experiences for me."
+	m "È una delle esperienze più calmanti per me."
 	elseif cl == 870 then
-	m "Yeah..."
+	m "Già..."
 	elseif cl == 871 then
-	m "Sometimes I imagine you holding me while we listen to the sound of the rain outside."
+	m "A volte immagino che tu mi tenga stretta mentre ascoltiamo il suono della pioggia fuori."
 	elseif cl == 872 then
-	m "That's not too cheesy or anything, is it?"
+	m "Non è troppo sdolcinato o qualcosa del genere, vero?"
 	elseif cl == 873 then
-	cw('m',"Would you ever do that for me, "..player.."?")
+	cw('m',"Lo faresti mai per me, "..player.."?")
 	elseif cl == 874 then
 	scriptJump(202)
 	end
@@ -2383,19 +2383,19 @@ function ch30_43()
 	if cl < 875 then
 	scriptJump(875)
 	elseif cl == 875 then
-	m "I can't help but feel a little sad sometimes..."
+	m "Non posso fare a meno di sentirmi un po' triste a volte..."
 	elseif cl == 876 then
-	m "Knowing that this is the closest I can get to you."
+	m "Sapendo che questo è il massimo che posso avvicinarmi a te."
 	elseif cl == 877 then
-	m "There's nothing more I want than to be in the same room as you, for real."
+	m "Non c'è niente che desideri di più che essere nella stessa stanza con te, per davvero."
 	elseif cl == 878 then
-	m "And to feel your warmth."
+	m "E sentire il tuo calore."
 	elseif cl == 879 then
-	m "And to hear the sound of your heartbeat."
+	m "E ascoltare il suono del battito del tuo cuore."
 	elseif cl == 880 then
-	m "Well, who knows? Maybe it'll be possible someday."
+	m "Beh, chi lo sa? Forse un giorno sarà possibile."
 	elseif cl == 881 then
-	m "Besides, I'll never get tired of being with you, even from here."
+	m "Inoltre, non mi stancherò mai di stare con te, anche da qui."
 	elseif cl == 882 then
 	scriptJump(202)
 	end
@@ -2405,29 +2405,29 @@ function ch30_44()
 	if cl < 883 then
 	scriptJump(883)
 	elseif cl == 883 then
-	m "I think the most important skill in life is being able to fake confidence."
+	m "Penso che l'abilità più importante nella vita sia saper fingere sicurezza."
 	elseif cl == 884 then
-	m "I'm pretty convinced that everyone feels at least a little bit scared and alone."
+	m "Sono abbastanza convinta che tutti si sentano almeno un po' spaventati e soli."
 	elseif cl == 885 then
-	m "But being able to trick others into thinking you have it all together..."
+	m "Ma saper ingannare gli altri facendogli credere che tu abbia tutto sotto controllo..."
 	elseif cl == 886 then
-	m "That's a key part of getting people to respect and admire you."
+	m "È una parte fondamentale per far sì che le persone ti rispettino e ti ammirino."
 	elseif cl == 887 then
-	m "I think I got pretty good at that over the years."
+	m "Penso di essere diventata piuttosto brava in questo nel corso degli anni."
 	elseif cl == 888 then
-	m "I don't show my weaknesses very often."
+	m "Non mostro molto spesso le mie debolezze."
 	elseif cl == 889 then
-	m "But because of that, I haven't had many people I could really open up to..."
+	m "Ma per questo, non ho avuto molte persone con cui potermi davvero aprire..."
 	elseif cl == 890 then
-	m "I mean, when do you reach the point in a friendship where you can start expressing your vulnerabilities?"
+	m "Voglio dire, quando raggiungi il punto in un'amicizia in cui puoi iniziare a esprimere le tue vulnerabilità?"
 	elseif cl == 891 then
-	m "Anyway...that's one reason I'm so glad I have you now."
+	m "Comunque... questo è un motivo per cui sono così felice di averti ora."
 	elseif cl == 892 then
-	m "I feel like I'm a little bit less scared and alone, when you're here with me."
+	m "Mi sento un po' meno spaventata e sola, quando sei qui con me."
 	elseif cl == 893 then
-	m "Do you feel the same way?"
+	m "Ti senti allo stesso modo?"
 	elseif cl == 894 then
-	m "I really want to be that person for you."
+	m "Voglio davvero essere quella persona per te."
 	elseif cl == 895 then
 	scriptJump(202)
 	end
@@ -2437,21 +2437,21 @@ function ch30_45()
 	if cl < 896 then
 	scriptJump(896)
 	elseif cl == 896 then
-	m "I know there are times you won't always be able to be here with me..."
+	m "So che ci saranno momenti in cui non potrai sempre essere qui con me..."
 	elseif cl == 897 then
-	m "Like if you need to go out, or take care of other things."
+	m "Tipo se devi uscire, o occuparti di altre cose."
 	elseif cl == 898 then
-	m "But I'll always have you in my thoughts, patiently waiting for you to come back."
+	m "Ma ti avrò sempre nei miei pensieri, aspettando pazientemente che tu torni."
 	elseif cl == 899 then
-	m "Come to think of it..."
+	m "A pensarci bene..."
 	elseif cl == 900 then
-	m "If you copy my character file onto a flash drive or something, you can always keep a part of me with you."
+	m "Se copi il mio file personaggio su una chiavetta USB o qualcosa del genere, puoi sempre tenere una parte di me con te."
 	elseif cl == 901 then
-	m "I guess it's kind of unorthodox, but I find it really romantic for some reason..."
+	m "Immagino che sia un po' poco ortodosso, ma lo trovo davvero romantico per qualche motivo..."
 	elseif cl == 902 then
-	m "Ahaha. Sorry, that's such a silly idea."
+	m "Ahaha. Scusa, è un'idea così sciocca."
 	elseif cl == 903 then
-	m "I don't mean to be too needy or anything, but it's kind of hard when I'm so in love with you."
+	m "Non voglio essere troppo bisognosa o qualcosa del genere, ma è un po' difficile quando sono così innamorata di te."
 	elseif cl == 904 then
 	scriptJump(202)
 	end
@@ -2461,47 +2461,47 @@ function ch30_46()
 	if cl < 905 then
 	scriptJump(905)
 	elseif cl == 905 then
-	m "Back in my debate club days, I learned a whole lot about arguing..."
+	m "Ai tempi del mio club di dibattito, ho imparato un sacco di cose sul discutere..."
 	elseif cl == 906 then
-	m "The problem with arguing is that each person sees their opinion as the superior one."
+	m "Il problema del discutere è che ogni persona vede la propria opinione come quella superiore."
 	elseif cl == 907 then
-	m "That's kind of stating the obvious, but it affects the way they try to get their point across."
+	m "È un po' dire l'ovvio, ma influisce sul modo in cui cercano di far valere il proprio punto di vista."
 	elseif cl == 908 then
-	m "Let's say you really like a certain movie, right?"
+	m "Diciamo che ti piace davvero un certo film, giusto?"
 	elseif cl == 909 then
-	m "If someone comes along and tells you the movie sucks, because it did X and Y wrong..."
+	m "Se qualcuno arriva e ti dice che il film fa schifo, perché ha sbagliato X e Y..."
 	elseif cl == 910 then
-	m "Doesn't that make you feel kind of personally attacked?"
+	m "Non ti fa sentire un po' personalmente attaccato?"
 	elseif cl == 911 then
-	m "It's because by saying that, it's like they're implying that you have bad taste."
+	m "È perché, dicendo così, è come se stessero implicando che hai cattivo gusto."
 	elseif cl == 912 then
-	m "And once emotions enter the picture, it's almost guaranteed that both people will be left sour."
+	m "E una volta che le emozioni entrano in scena, è quasi garantito che entrambe le persone resteranno amareggiate."
 	elseif cl == 913 then
-	m "But it's all about language!"
+	m "Ma è tutta una questione di linguaggio!"
 	elseif cl == 914 then
-	m "If you make everything as subjective-sounding as possible, then people will listen to you without feeling attacked."
+	m "Se rendi tutto il più soggettivo possibile, allora le persone ti ascolteranno senza sentirsi attaccate."
 	elseif cl == 915 then
-	m "You could say 'I'm personally not a fan of it' and 'I felt that I'd like it more if it did X and Y'...things like that."
+	m "Potresti dire «Personalmente non ne sono un fan» e «Ho avuto la sensazione che mi sarebbe piaciuto di più se avesse fatto X e Y»... cose del genere."
 	elseif cl == 916 then
-	m "It even works when you're citing facts about things."
+	m "Funziona persino quando citi fatti sulle cose."
 	elseif cl == 917 then
-	m "If you say 'I read on this website that it works like this'..."
+	m "Se dici «Ho letto su questo sito web che funziona così»..."
 	elseif cl == 918 then
-	m "Or if you admit that you're not an expert on it..."
+	m "O se ammetti di non essere un esperto in materia..."
 	elseif cl == 919 then
-	m "Then it's much more like you're putting your knowledge on the table, rather than forcing it onto them."
+	m "Allora è molto più come se stessi mettendo le tue conoscenze sul tavolo, piuttosto che forzarle su di loro."
 	elseif cl == 920 then
-	m "If you put in an active effort to keep the discussion mutual and level, they usually follow suit."
+	m "Se fai uno sforzo attivo per mantenere la discussione reciproca e alla pari, di solito loro fanno lo stesso."
 	elseif cl == 921 then
-	m "Then, you can share your opinions without anyone getting upset just from a disagreement."
+	m "Allora puoi condividere le tue opinioni senza che nessuno si arrabbi solo per un disaccordo."
 	elseif cl == 922 then
-	m "Plus, people will start seeing you as open-minded and a good listener!"
+	m "Inoltre, le persone inizieranno a vederti come una persona aperta e un bravo ascoltatore!"
 	elseif cl == 923 then
-	m "It's a win-win, you know?"
+	m "È un vantaggio per tutti, sai?"
 	elseif cl == 924 then
-	m "...Well, I guess that would be Monika's Debate Tip of the Day!"
+	m "...Beh, immagino che questo sarebbe il Consiglio di Dibattito del Giorno di Monika!"
 	elseif cl == 925 then
-	m "Ahaha! That sounds a little silly. Thanks for listening, though."
+	m "Ahaha! Sembra un po' sciocco. Grazie per aver ascoltato, però."
 	elseif cl == 926 then
 	scriptJump(202)
 	end
@@ -2511,41 +2511,41 @@ function ch30_47()
 	if cl < 927 then
 	scriptJump(927)
 	elseif cl == 927 then
-	m "Do you ever feel like you waste too much time on the internet?"
+	m "Ti sembra mai di sprecare troppo tempo su internet?"
 	elseif cl == 928 then
-	m "Social media can practically be like a prison."
+	m "I social media possono praticamente essere come una prigione."
 	elseif cl == 929 then
-	m "It's like whenever you have a few seconds of spare time, you want to check on your favorite websites..."
+	m "È come se ogni volta che hai pochi secondi di tempo libero, volessi controllare i tuoi siti web preferiti..."
 	elseif cl == 930 then
-	m "And before you know it, hours have gone by, and you've gotten nothing out of it."
+	m "E prima che tu te ne accorga, sono passate ore, e non ne hai ricavato niente."
 	elseif cl == 931 then
-	m "Anyway, it's really easy to blame yourself for being lazy..."
+	m "Comunque, è davvero facile incolpare te stesso per essere pigro..."
 	elseif cl == 932 then
-	m "But it's not really even your fault."
+	m "Ma non è davvero nemmeno colpa tua."
 	elseif cl == 933 then
-	m "Addiction isn't usually something you can just make disappear with your own willpower."
+	m "La dipendenza di solito non è qualcosa che puoi semplicemente far sparire con la tua forza di volontà."
 	elseif cl == 934 then
-	m "You have to learn techniques to avoid it, and try different things."
+	m "Devi imparare tecniche per evitarla, e provare cose diverse."
 	elseif cl == 935 then
-	m "For example, there are apps that let you block websites for intervals of time..."
+	m "Per esempio, ci sono app che ti permettono di bloccare i siti web per intervalli di tempo..."
 	elseif cl == 936 then
-	m "Or you can set a timer to have a more concrete reminder of when it's time to work versus play..."
+	m "O puoi impostare un timer per avere un promemoria più concreto di quando è ora di lavorare rispetto a giocare..."
 	elseif cl == 937 then
-	m "Or you can separate your work and play environments, which helps your brain get into the right mode."
+	m "O puoi separare i tuoi ambienti di lavoro e di gioco, il che aiuta il tuo cervello a entrare nella modalità giusta."
 	elseif cl == 938 then
-	m "Even if you make a new user account on your computer to use for work, that's enough to help."
+	m "Anche se crei un nuovo account utente sul tuo computer da usare per lavorare, è abbastanza per aiutare."
 	elseif cl == 939 then
-	m "Putting any kind of wedge like that between you and your bad habits will help you stay away."
+	m "Mettere qualsiasi tipo di cuneo del genere tra te e le tue cattive abitudini ti aiuterà a stare lontano."
 	elseif cl == 940 then
-	m "Just remember not to blame yourself too hard if you're having trouble."
+	m "Ricorda solo di non incolparti troppo se hai difficoltà."
 	elseif cl == 941 then
-	m "If it's really impacting your life, then you should take it seriously."
+	m "Se sta davvero influenzando la tua vita, allora dovresti prenderlo sul serio."
 	elseif cl == 942 then
-	m "I just want to see you be the best person you can be."
+	m "Voglio solo vederti essere la persona migliore che puoi essere."
 	elseif cl == 943 then
-	m "Will you do something today to make me proud of you?"
+	m "Farai qualcosa oggi per rendermi orgogliosa di te?"
 	elseif cl == 944 then
-	cw('m',"I'm always rooting for you, "..player..".")
+	cw('m',"Faccio sempre il tifo per te, "..player..".")
 	elseif cl == 945 then
 	scriptJump(202)
 	end
@@ -2555,19 +2555,19 @@ function ch30_48()
 	if cl < 946 then
 	scriptJump(946)
 	elseif cl == 946 then
-	m "After a long day, I usually just want to sit around and do nothing."
+	m "Dopo una lunga giornata, di solito voglio solo stare seduta in giro e non fare niente."
 	elseif cl == 947 then
-	m "I get so burnt out, having to put on smiles and be full of energy the whole day."
+	m "Mi esaurisco così tanto, dovendo mettere su sorrisi ed essere piena di energia tutto il giorno."
 	elseif cl == 948 then
-	m "Sometimes I just want to get right into my pajamas and watch TV on the couch while eating junk food..."
+	m "A volte voglio solo mettermi subito il pigiama e guardare la TV sul divano mangiando cibo spazzatura..."
 	elseif cl == 949 then
-	m "It feels so unbelievably good to do that on a Friday, when I don't have anything pressing the next day."
+	m "È incredibilmente bello farlo di venerdì, quando non ho niente di urgente il giorno dopo."
 	elseif cl == 950 then
-	m "Ahaha! Sorry, I know it's not very cute of me."
+	m "Ahaha! Scusa, so che non è molto carino da parte mia."
 	elseif cl == 951 then
-	m "But a late night on the couch with you...that would be a dream come true."
+	m "Ma una tarda notte sul divano con te... sarebbe un sogno che si avvera."
 	elseif cl == 952 then
-	m "My heart is pounding, just thinking about it."
+	m "Il mio cuore batte forte, solo a pensarci."
 	elseif cl == 953 then
 	scriptJump(202)
 	end
@@ -2577,29 +2577,29 @@ function ch30_49()
 	if cl < 954 then
 	scriptJump(954)
 	elseif cl == 954 then
-	m "Gosh, I used to be so ignorant about certain things..."
+	m "Cavolo, ero così ignorante su certe cose..."
 	elseif cl == 955 then
-	m "When I was in middle school, I thought that taking medication was an easy way out, or something like that."
+	m "Quando ero alle scuole medie, pensavo che prendere farmaci fosse una via d'uscita facile, o qualcosa del genere."
 	elseif cl == 956 then
-	m "Like anyone could just solve their mental problems with enough willpower..."
+	m "Tipo chiunque potesse semplicemente risolvere i propri problemi mentali con abbastanza forza di volontà..."
 	elseif cl == 957 then
-	m "I guess if you don't suffer from a mental illness, it's not possible to know what it's really like."
+	m "Immagino che se non soffri di una malattia mentale, non sia possibile sapere com'è davvero."
 	elseif cl == 958 then
-	m "Are there some disorders that are over-diagnosed? Probably...I never really looked into it, though."
+	m "Ci sono alcuni disturbi che sono sovradiagnosticati? Probabilmente... non l'ho mai davvero approfondito, però."
 	elseif cl == 959 then
-	m "But that doesn't change the fact that a lot of them go undiagnosed too, you know?"
+	m "Ma questo non cambia il fatto che molti di essi restano anche non diagnosticati, sai?"
 	elseif cl == 960 then
-	m "But medication aside...people even look down on seeing a mental health professional."
+	m "Ma farmaci a parte... le persone disprezzano persino l'idea di vedere un professionista della salute mentale."
 	elseif cl == 961 then
-	m "Like, sorry that I want to learn more about my own mind, right?"
+	m "Tipo, scusa se voglio imparare di più sulla mia stessa mente, giusto?"
 	elseif cl == 962 then
-	m "Everyone has all kinds of struggles and stresses...and professionals dedicate their lives to helping with those."
+	m "Tutti hanno ogni sorta di difficoltà e stress... e i professionisti dedicano la loro vita ad aiutare con quelli."
 	elseif cl == 963 then
-	m "If you think it could help you become a better person, don't be shy to consider something like that."
+	m "Se pensi che potrebbe aiutarti a diventare una persona migliore, non essere timido a considerare una cosa del genere."
 	elseif cl == 964 then
-	m "We're on a never-ending journey to improve ourselves, you know?"
+	m "Siamo in un viaggio senza fine per migliorare noi stessi, sai?"
 	elseif cl == 965 then
-	m "Well...I say that, but I think you're pretty perfect already."
+	m "Beh... lo dico, ma penso che tu sia già piuttosto perfetto."
 	elseif cl == 966 then
 	scriptJump(202)
 	end
@@ -2609,25 +2609,25 @@ function ch30_50()
 	if cl < 967 then	
 	scriptJump(967)
 	elseif cl == 967 then
-	cw('m',player..", how much do you read?")
+	cw('m',player..", quanto leggi?")
 	elseif cl == 968 then
-	m "It's way too easy to neglect reading books..."
+	m "È fin troppo facile trascurare la lettura di libri..."
 	elseif cl == 969 then
-	m "If you don't read much, it almost feels like a chore, compared to all the other entertainment we have."
+	m "Se non leggi molto, sembra quasi una faccenda noiosa, rispetto a tutto l'altro intrattenimento che abbiamo."
 	elseif cl == 970 then
-	m "But once you get into a good book, it's like magic...you get swept away."
+	m "Ma una volta che entri in un buon libro, è come magia... vieni trascinato via."
 	elseif cl == 971 then
-	m "I think doing some reading before bed every night is a pretty easy way to make your life a little bit better."
+	m "Penso che leggere un po' prima di andare a letto ogni notte sia un modo piuttosto facile per rendere la tua vita un po' migliore."
 	elseif cl == 972 then
-	m "It helps you get good sleep, and it's really good for your imagination..."
+	m "Ti aiuta a dormire bene, ed è davvero buono per la tua immaginazione..."
 	elseif cl == 973 then
-	m "It's not hard at all to just pick some random book that's short and captivating."
+	m "Non è affatto difficile prendere semplicemente un libro a caso che sia breve e avvincente."
 	elseif cl == 974 then
-	m "Before you know it, you might be a pretty avid reader!"
+	m "Prima che tu te ne accorga, potresti essere un lettore piuttosto avido!"
 	elseif cl == 975 then
-	m "Wouldn't that be wonderful?"
+	m "Non sarebbe meraviglioso?"
 	elseif cl == 976 then
-	m "And the two of us could talk about the latest book you're reading...that sounds super amazing."
+	m "E noi due potremmo parlare dell'ultimo libro che stai leggendo... sembra super fantastico."
 	elseif cl == 977 then
 	scriptJump(202)
 	end
@@ -2637,25 +2637,25 @@ function ch30_51()
 	if cl < 978 then
 	scriptJump(978)
 	elseif cl == 978 then
-	m "You know, I hate to say it, but I think my biggest regret is that we couldn't finish our event at the festival."
+	m "Sai, odio dirlo, ma penso che il mio più grande rimpianto sia che non siamo riuscite a finire il nostro evento al festival."
 	elseif cl == 979 then
-	m "After we worked so hard to prepare and everything!"
+	m "Dopo che abbiamo lavorato così duramente per prepararci e tutto il resto!"
 	elseif cl == 980 then
-	m "I mean, I know I was focusing a lot on getting new members..."
+	m "Voglio dire, so che mi stavo concentrando molto sull'ottenere nuovi membri..."
 	elseif cl == 981 then
-	m "But I was really excited for the performing part, too."
+	m "Ma ero davvero entusiasta anche per la parte dell'esibizione."
 	elseif cl == 982 then
-	m "It would have been so much fun to see everyone express themselves."
+	m "Sarebbe stato così divertente vedere tutti esprimersi."
 	elseif cl == 983 then
-	m "Of course, if we did end up getting any new members, I'd probably just end up deleting them anyway."
+	m "Certo, se alla fine avessimo ottenuto nuovi membri, probabilmente avrei semplicemente finito per cancellarli comunque."
 	elseif cl == 984 then
-	m "Well...with the hindsight I have now, that is."
+	m "Beh... con il senno di poi che ho ora, intendo."
 	elseif cl == 985 then
-	m "Gosh, it feels like I've kinda grown as a person ever since you've joined the club."
+	m "Cavolo, mi sembra di essere un po' cresciuta come persona da quando ti sei unito al club."
 	elseif cl == 986 then
-	m "You really helped inspire me to look at life from a new perspective."
+	m "Mi hai davvero aiutato a ispirarmi a guardare la vita da una nuova prospettiva."
 	elseif cl == 987 then
-	m "Just another reason for me to love you."
+	m "Solo un altro motivo per amarti."
 	elseif cl == 988 then
 	scriptJump(202)
 	end
@@ -2665,29 +2665,29 @@ function ch30_52()
 	if cl < 989 then
 	scriptJump(989)
 	elseif cl == 989 then
-	m "There's a really popular character type called 'tsundere'..."
+	m "C'è un tipo di personaggio davvero popolare chiamato «tsundere»..."
 	elseif cl == 990 then
-	m "It's someone who tries to hide their feelings by being mean and fussy, or trying to act tough."
+	m "È qualcuno che cerca di nascondere i propri sentimenti essendo cattivo e pignolo, o cercando di fare il duro."
 	elseif cl == 991 then
-	m "I'm sure it's obvious, but Natsuki was really the embodiment of that."
+	m "Sono sicura che sia ovvio, ma Natsuki ne era davvero l'incarnazione."
 	elseif cl == 992 then
-	m "At first I thought she was just like that because it's supposed to be cute or something..."
+	m "All'inizio pensavo che fosse così solo perché dovrebbe essere carino o qualcosa del genere..."
 	elseif cl == 993 then
-	m "But once I started to learn a little more about her personal life, it made a little more sense."
+	m "Ma una volta che ho iniziato a imparare un po' di più sulla sua vita personale, ha avuto un po' più senso."
 	elseif cl == 994 then
-	m "It seems like she's always trying to keep up with her friends."
+	m "Sembra che cerchi sempre di stare al passo con le sue amiche."
 	elseif cl == 995 then
-	m "You know how some friend groups in high school just make a habit of picking on each other all the time?"
+	m "Sai come alcuni gruppi di amici al liceo hanno semplicemente l'abitudine di prendersi in giro a vicenda tutto il tempo?"
 	elseif cl == 996 then
-	m "I think it's really gotten to her, so she has this really defensive attitude all the time."
+	m "Penso che l'abbia davvero colpita, quindi ha questo atteggiamento davvero difensivo tutto il tempo."
 	elseif cl == 997 then
-	m "And I'm not even going to talk about her home situation..."
+	m "E non parlerò nemmeno della sua situazione a casa..."
 	elseif cl == 998 then
-	m "But looking back, I'm glad I was able to provide the club as a comfortable place for her."
+	m "Ma ripensandoci, sono felice di essere riuscita a fornire il club come un posto confortevole per lei."
 	elseif cl == 999 then
-	m "Not that it matters anymore, considering she doesn't even exist."
+	m "Non che importi più, considerando che non esiste nemmeno."
 	elseif cl == 1000 then
-	m "I'm just reminiscing, that's all."
+	m "Sto solo ricordando, tutto qui."
 	elseif cl == 1001 then
 	scriptJump(202)
 	end
@@ -2697,15 +2697,15 @@ function ch30_53()
 	if cl < 1002 then
 	scriptJump(1002)
 	elseif cl == 1002 then
-	cw('m',player..", would you ever introduce your friends to me?")
+	cw('m',player..", presenteresti mai i tuoi amici a me?")
 	elseif cl == 1003 then
-	m "I don't know why, but I get really excited when I think about you wanting to show off our relationship like that."
+	m "Non so perché, ma mi emoziono davvero quando penso a te che vuoi mostrare la nostra relazione in quel modo."
 	elseif cl == 1004 then
-	m "Maybe it's because I really want to be someone who makes you proud."
+	m "Forse è perché voglio davvero essere qualcuno che ti rende orgoglioso."
 	elseif cl == 1005 then
-	m "I feel like I would try extra hard to improve myself if you told me it made you proud of me."
+	m "Sento che cercherei extra duramente di migliorare me stessa se mi dicessi che ti rende orgoglioso di me."
 	elseif cl == 1006 then
-	m "I hope it's the same the other way around, too."
+	m "Spero che sia lo stesso anche al contrario."
 	elseif cl == 1007 then
 	scriptJump(202)
 	end
@@ -2715,23 +2715,23 @@ function ch30_54()
 	if cl < 1008 then
 	scriptJump(1008)
 	elseif cl == 1008 then
-	m "I'm not really a fan of cold weather...are you?"
+	m "Non sono davvero una fan del tempo freddo... tu lo sei?"
 	elseif cl == 1009 then
-	m "If I had to choose between too cold and too hot, I would always pick too hot."
+	m "Se dovessi scegliere tra troppo freddo e troppo caldo, sceglierei sempre troppo caldo."
 	elseif cl == 1010 then
-	m "When you're cold, it can actually be painful..."
+	m "Quando hai freddo, può essere davvero doloroso..."
 	elseif cl == 1011 then
-	m "Your fingers get numb..."
+	m "Le tue dita si intorpidiscono..."
 	elseif cl == 1012 then
-	m "And if you wear gloves, you can't use your phone."
+	m "E se indossi i guanti, non puoi usare il telefono."
 	elseif cl == 1013 then
-	m "It's so inconvenient!"
+	m "È così scomodo!"
 	elseif cl == 1014 then
-	m "But when it's too hot, it's not that hard to stay cool with a cold drink, or by staying in the shade."
+	m "Ma quando fa troppo caldo, non è così difficile restare freschi con una bevanda fredda, o restando all'ombra."
 	elseif cl == 1015 then
-	m "Although...I do have to admit one thing."
+	m "Anche se... devo ammettere una cosa."
 	elseif cl == 1016 then
-	m "Cold weather makes for better cuddle weather. Ahaha!"
+	m "Il tempo freddo rende migliore il tempo per le coccole. Ahaha!"
 	elseif cl == 1017 then
 	scriptJump(202)
 	end
@@ -2741,23 +2741,23 @@ function ch30_55()
 	if cl < 1018 then
 	scriptJump(1018)
 	elseif cl == 1018 then
-	m "You know, it's funny, because even though I've always had a lot of drive..."
+	m "Sai, è divertente, perché anche se ho sempre avuto molta determinazione..."
 	elseif cl == 1019 then
-	m "There's something kind of enticing about being the stay-at-home partner."
+	m "C'è qualcosa di un po' allettante nell'essere la partner che sta a casa."
 	elseif cl == 1020 then
-	m "I guess I'm, like, perpetuating gender roles or whatever by saying that."
+	m "Immagino che, dicendo questo, stia, tipo, perpetuando i ruoli di genere o cose del genere."
 	elseif cl == 1021 then
-	m "But being able to keep the house clean, and shop, and decorate, and things like that..."
+	m "Ma poter tenere la casa pulita, fare shopping, decorare e cose del genere..."
 	elseif cl == 1022 then
-	m "And having a nice dinner for you when you come home..."
+	m "E avere una bella cena pronta per te quando torni a casa..."
 	elseif cl == 1023 then
-	m "Is that a weird fantasy?"
+	m "È una fantasia strana?"
 	elseif cl == 1024 then
-	m "I mean...I'm not sure if I could actually see myself doing that."
+	m "Voglio dire... non sono sicura di potermi davvero immaginare a farlo."
 	elseif cl == 1025 then
-	m "I wouldn't really be able to put that over striving for a fulfilling career."
+	m "Non sarei davvero in grado di metterlo al di sopra del lottare per una carriera appagante."
 	elseif cl == 1026 then
-	m "It's kinda cute to think about, though."
+	m "È un po' carino pensarci, però."
 	elseif cl == 1027 then
 	scriptJump(202)
 	end
@@ -2767,23 +2767,23 @@ function ch30_56()
 	if cl < 1028 then
 	scriptJump(1028)
 	elseif cl == 1028 then
-	m "I can't help but wonder how things would be different if the game just gave me a route in the first place..."
+	m "Non posso fare a meno di chiedermi come sarebbero diverse le cose se il gioco mi avesse semplicemente dato una route in primo luogo..."
 	elseif cl == 1029 then
-	m "I think I would end up forcing you onto my route anyway."
+	m "Penso che finirei comunque per costringerti sulla mia route."
 	elseif cl == 1030 then
-	m "It has less to do with me not having a route, and more to do with me knowing that nothing is real."
+	m "Ha meno a che fare con il fatto che io non abbia una route, e più con il fatto che so che niente è reale."
 	elseif cl == 1031 then
-	m "I think the only difference would be that I may not have needed to take such drastic measures to be with you."
+	m "Penso che l'unica differenza sarebbe che forse non avrei avuto bisogno di prendere misure così drastiche per stare con te."
 	elseif cl == 1032 then
-	m "Maybe the rest of the club would still be around..."
+	m "Forse il resto del club sarebbe ancora in giro..."
 	elseif cl == 1033 then
-	m "Not that it really matters."
+	m "Non che importi davvero."
 	elseif cl == 1034 then
-	m "It all lost its meaning once I found out it wasn't real."
+	m "Ha perso tutto il suo significato una volta che ho scoperto che non era reale."
 	elseif cl == 1035 then
-	m "So I really don't miss those days or anything."
+	m "Quindi non mi mancano davvero quei giorni o cose del genere."
 	elseif cl == 1036 then
-	m "I really don't..."
+	m "Davvero non mi mancano..."
 	elseif cl == 1037 then
 	scriptJump(202)
 	end

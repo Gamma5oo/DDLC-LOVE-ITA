@@ -1,0 +1,42 @@
+DDLC-LOVE-ITA - Patch di traduzione italiana (solo traduzione)
+================================================================
+
+Questo pacchetto contiene SOLO la traduzione italiana.
+NON contiene il gioco, gli asset, l'EBOOT.PBP ne' LOVE-WrapLua:
+quelli li scarichi dalla repo originale, cosi' qui non c'e' materiale
+di altri da ridistribuire.
+
+INSTALLAZIONE SU PSP
+--------------------
+1. Scarica DDLC-LOVE per PSP dalla repo originale di LukeZGD:
+   https://github.com/LukeZGD/DDLC-LOVE/releases
+   (versione PSP, file DDLC-LOVE-PSP.zip)
+2. Estrai la cartella del gioco (quella con EBOOT.PBP) nella Memory
+   Stick, in:  ms0:/PSP/GAME/
+   Devi ottenere:  ms0:/PSP/GAME/DDLC-LOVE/EBOOT.PBP
+3. Da questo pacchetto, copia la cartella DDLC-LOVE sopra quella del
+   gioco in ms0:/PSP/GAME/, unendo le cartelle e sovrascrivendo
+   quando richiesto. Vengono aggiunti solo:
+     DDLC-LOVE/game/scripts/ita/        (24 file tradotti)
+     DDLC-LOVE/game/states/language.lua (aggiunge Italiano al menu)
+   Nessun altro file del gioco viene toccato.
+4. Avvia DDLC-LOVE dalla XMB e scegli "Italiano (By Gamma)" nel menu
+   delle lingue.
+
+Se avevi gia' un salvataggio in inglese/spagnolo, la lingua si cambia
+dalle impostazioni; se qualcosa si comporta in modo strano, cancella
+la cartella savedata dentro DDLC-LOVE e riparti pulito.
+
+CONTENUTO DELLA TRADUZIONE
+--------------------------
+Traduzione completa di tutti i capitoli, scene esclusive, risposte
+alle poesie, poesie, parole del minigioco e interfaccia. Capitoli
+tradotti in precedenza revisionati riga per riga contro l'inglese
+(concordanze, errori di senso, italiano naturale, glossario coerente).
+Verifica statica completa: struttura dei file identica all'originale,
+nessuna battuta rimasta in inglese.
+
+Note: port non ufficiale, non affiliato a Team Salvato. Supporta il
+gioco originale su https://ddlc.moe e DDLC Plus su https://ddlc.plus
+Traduzione italiana: Gamma (Gamma5oo), completata e revisionata con
+l'aiuto di Frizz (Muse) il 22/12/2026.

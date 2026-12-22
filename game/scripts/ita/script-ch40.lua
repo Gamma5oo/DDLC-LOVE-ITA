@@ -13,133 +13,133 @@ function ch40script()
 	bgUpdate('residential')
 	audioUpdate('2')
 	if persistent.chr.m == 1 then scriptJump(500) end
-	bl "It's an ordinary school day, like any other."
+	bl "È un normale giorno di scuola, come tanti altri."
 	elseif cl == 2 then
-	bl "As usual, I'm surrounded by couples and friend groups walking to school together."
+	bl "Come al solito, sono circondato da coppiette e gruppi di amici che vanno a scuola insieme."
 	elseif cl == 3 then
-	bl "I always tell myself it's about time I meet some girls or something like that..."
+	bl "Mi dico sempre che sarebbe ora di conoscere qualche ragazza o qualcosa del genere..."
 	elseif cl == 4 then
 	updateSayori('1','a',80)
-	cw('s',"Hey, "..player.."...")
+	cw('s',"Ehi, "..player.."...")
 	elseif cl == 5 then
-	bl "...Well, there already is one girl."
+	bl "...Beh, una ragazza c'è già."
 	elseif cl == 6 then
-	bl "That girl is Sayori, my neighbor and good friend since we were children."
+	bl "Quella ragazza è Sayori, la mia vicina e buona amica fin da quando eravamo bambini."
 	elseif cl == 7 then
-	bl "We used to walk to school together every day..."
+	bl "Andavamo a scuola insieme ogni giorno..."
 	elseif cl == 8 then
-	bl "...And recently, we've picked up that habit once again."
+	bl "...E di recente abbiamo ripreso quell'abitudine."
 	elseif cl == 9 then
-	cw('s',player..", are you proud of me?")
+	cw('s',player..", sei fiero di me?")
 	elseif cl == 10 then
-	mc "Eh? For what?"
+	mc "Eh? Per cosa?"
 	elseif cl == 11 then
 	updateSayori('1','c')
-	s "You know..."
+	s "Lo sai..."
 	elseif cl == 12 then
-	s "For waking up on time!"
+	s "Per essermi svegliata in tempo!"
 	elseif cl == 13 then
-	mc "Well, you've been doing that for a while now..."
+	mc "Beh, lo fai già da un po'..."
 	elseif cl == 14 then
 	s "Uh-huh!"
 	elseif cl == 15 then
 	updateSayori('4','h')
-	s "But you never even said anything about it!"
+	s "Ma non hai mai detto niente!"
 	elseif cl == 16 then
-	s "Even though we walk to school together every day..."
+	s "Anche se andiamo a scuola insieme ogni giorno..."
 	elseif cl == 17 then
-	mc "Well, yeah..."
+	mc "Beh, sì..."
 	elseif cl == 18 then
-	mc "I always thought it was implied."
+	mc "Ho sempre pensato che fosse sottinteso."
 	elseif cl == 19 then
-	mc "It's embarrassing to say out loud."
+	mc "È imbarazzante dirlo ad alta voce."
 	elseif cl == 20 then
 	updateSayori('1','d')
-	s "C'mon, please?"
+	s "Dai, per favore?"
 	elseif cl == 21 then
-	s "It's good motivation~"
+	s "È una buona motivazione~"
 	elseif cl == 22 then
-	mc "Fine, fine..."
+	mc "Va bene, va bene..."
 	elseif cl == 23 then
-	mc "I'm proud of you, Sayori."
+	mc "Sono fiero di te, Sayori."
 	elseif cl == 24 then
 	updateSayori('1','q')
 	s "Ehehe~"
 	elseif cl == 25 then
 	hideSayori()
-	bl "We cross the street together and make our way to school."
+	bl "Attraversiamo la strada insieme e ci dirigiamo verso la scuola."
 	elseif cl == 26 then
-	bl "As we draw near, the streets become increasingly speckled with other students making their daily commute."
+	bl "Man mano che ci avviciniamo, le strade si riempiono sempre più di altri studenti nel loro tragitto quotidiano."
 	elseif cl == 27 then
 	updateSayori('3','a',80)
-	cw('s',"By the way, "..player.."...")
+	cw('s',"A proposito, "..player.."...")
 	elseif cl == 28 then
-	s "Have you decided on a club to join yet?"
+	s "Hai già deciso a che club unirti?"
 	elseif cl == 29 then
-	mc "A club?"
+	mc "Un club?"
 	elseif cl == 30 then
-	mc "I told you already, I'm really not--"
+	mc "Te l'ho già detto, non sono davvero--"
 	elseif cl == 31 then
-	bl "I start to say what I always do - that I'm not interested in joining any clubs."
+	bl "Comincio a dire quello che dico sempre: che non mi interessa unirmi a nessun club."
 	elseif cl == 32 then
-	bl "But something tells me Sayori would take more offense to that now."
+	bl "Ma qualcosa mi dice che ora Sayori se la prenderebbe di più."
 	elseif cl == 33 then
-	bl "After all, how could I tell her that clubs are a waste of time..."
+	bl "Dopotutto, come potrei dirle che i club sono una perdita di tempo..."
 	elseif cl == 34 then
-	bl "...when she's starting a club of her very own?"
+	bl "...quando ne sta fondando uno tutto suo?"
 	elseif cl == 35 then
-	mc "...Actually, yeah."
+	mc "...In realtà, sì."
 	elseif cl == 36 then
-	mc "I think I've decided on a club."
+	mc "Credo di aver deciso un club."
 	elseif cl == 37 then
 	updateSayori('1','m')
-	s "Really?!"
+	s "Davvero?!"
 	elseif cl == 38 then
 	updateSayori('1','r')
-	s "Which one? Tell me!"
+	s "Quale? Dimmi!"
 	elseif cl == 39 then
 	mc "Hmm..."
 	elseif cl == 40 then
-	mc "I think I'll keep it a surprise."
+	mc "Credo che lo terrò come sorpresa."
 	elseif cl == 41 then
 	updateSayori('5d')
-	s "Boo..."
+	s "Buu..."
 	elseif cl == 42 then
-	s "You meanie."
+	s "Sei cattivo."
 	elseif cl == 43 then
-	mc "Be patient, you'll find out soon enough."
+	mc "Abbi pazienza, lo scoprirai presto."
 	elseif cl == 44 then
-	bl "I used to ask myself why I let myself get lectured by such a carefree girl."
+	bl "Mi chiedevo sempre perché mi lasciassi fare la predica da una ragazza così spensierata."
 	elseif cl == 45 then
-	bl "But I started to realize that in a way, I envy her."
+	bl "Ma ho cominciato a rendermi conto che, in un certo senso, la invidio."
 	elseif cl == 46 then
-	bl "When Sayori puts her mind to something, she can accomplish great things."
+	bl "Quando Sayori si mette in testa qualcosa, riesce a fare grandi cose."
 	elseif cl == 47 then
-	bl "So that's why I feel like I should do something special for her."
+	bl "Per questo sento di dover fare qualcosa di speciale per lei."
 	
 	elseif cl == 48 then
 	hideSayori()
 	bgUpdate('class')
-	bl "The school day is as ordinary as ever, and it's over before I know it."
+	bl "La giornata scolastica è normale come sempre, e finisce prima che me ne accorga."
 	elseif cl == 49 then
-	bl "After I pack up my things, I stand up, gathering my motivation."
+	bl "Dopo aver raccolto le mie cose, mi alzo, cercando di farmi coraggio."
 	elseif cl == 50 then
-	mc "Let's see..."
+	mc "Vediamo..."
 	
 	elseif cl == 51 then
 	bgUpdate('corridor')
 	audioUpdate('0')
-	bl "I recall the room number of the club from a flier I saw."
+	bl "Ricordo il numero dell'aula del club da un volantino che ho visto."
 	elseif cl == 52 then
-	bl "I walk across the school and upstairs - a section of the school I rarely visit, being generally used for third-year classes and activities."
+	bl "Attraverso la scuola e salgo le scale: una parte dell'edificio che visito di rado, perché di solito è usata per le classi e le attività del terzo anno."
 	elseif cl == 53 then
-	bl "Before long, I find the room."
+	bl "In poco tempo, trovo l'aula."
 	elseif cl == 54 then
-	bl "I timidly open the door in front of me."
+	bl "Apro timidamente la porta davanti a me."
 	elseif cl == 55 then
 	bgUpdate('club')
 	audioUpdate('3')
-	mc "Hello...?"
+	mc "Ciao...?"
 	elseif cl == 56 then
 	updateSayori('1','m',80)
 	s "Ah!"
@@ -147,509 +147,509 @@ function ch40script()
 	cw('s',player.."...?!")
 	elseif cl == 58 then
 	updateSayori('1','c')
-	s "W-What are you doing here?"
+	s "C-Cosa ci fai qui?"
 	elseif cl == 59 then
-	mc "Well...I just--"
+	mc "Beh... io--"
 	elseif cl == 60 then
-	bl "Eh? I glance around the room."
+	bl "Eh? Do un'occhiata in giro per l'aula."
 	elseif cl == 61 then
 	updateNatsuki('3','a',-40)
-	cw('Girl 2',"Huh.")
+	cw('Ragazza 2',"Eh.")
 	elseif cl == 62 then
-	cw('Girl 2',"So you're the "..player.." that Sayori's always talking about?")
+	cw('Ragazza 2',"Quindi sei tu il "..player.." di cui Sayori parla sempre?")
 	elseif cl == 63 then
 	updateYuri('2','t',200)
-	cw('Girl 1',"T-Thank you for stopping by!")
+	cw('Ragazza 1',"G-Grazie per essere passato!")
 	elseif cl == 64 then
 	updateYuri('2','m')
-	cw('Girl 1',"It's a pleasure to meet you, "..player..".")
+	cw('Ragazza 1',"È un piacere conoscerti, "..player..".")
 	elseif cl == 65 then
-	cw('Girl 1',"We're the Literature Club.")
+	cw('Ragazza 1',"Siamo il Club di Letteratura.")
 	elseif cl == 66 then
 	updateYuri('3','v')
-	cw('Girl 1',"I-I hope you enjoy your visit!")
+	cw('Ragazza 1',"S-Spero che la visita ti piaccia!")
 	elseif cl == 67 then
 	updateNatsuki('3','g')
-	cw('Girl 2',"C'mon, Yuri...")
+	cw('Ragazza 2',"Dai, Yuri...")
 	elseif cl == 68 then
-	cw('Girl 2',"No need to be so formal.")
+	cw('Ragazza 2',"Non c'è bisogno di essere così formale.")
 	elseif cl == 69 then
-	cw('Girl 2',"He's gonna think we're really strict or something...")
+	cw('Ragazza 2',"Penserà che siamo davvero severe o qualcosa del genere...")
 	elseif cl == 70 then
 	updateYuri('3','q')
 	y "Ah..."
 	elseif cl == 71 then
-	y "Sorry, Natsuki..."
+	y "Scusa, Natsuki..."
 	elseif cl == 72 then
-	bl "The tall one, whose name is apparently Yuri, seems to be quite shy compared to the others."
+	bl "Quella alta, che a quanto pare si chiama Yuri, sembra piuttosto timida rispetto alle altre."
 	elseif cl == 73 then
-	bl "In comparison, the girl named Natsuki - despite her size - seems like the assertive one."
+	bl "In confronto, la ragazza di nome Natsuki, nonostante la sua statura, sembra quella più decisa."
 	elseif cl == 74 then
-	mc "Well, it's nice to meet both of you."
+	mc "Beh, è un piacere conoscervi entrambe."
 	elseif cl == 75 then
-	mc "I look forward to working with you."
+	mc "Non vedo l'ora di lavorare con voi."
 	elseif cl == 76 then
 	updateSayori('1','n')
-	s "W-Working...?"
+	s "L-Lavorare...?"
 	elseif cl == 77 then
-	cw('s',player..", don't tell me...")
+	cw('s',player..", non dirmi che...")
 	elseif cl == 78 then
-	s "You're..."
+	s "Tu sei..."
 	elseif cl == 79 then
-	mc "That's right."
+	mc "Esatto."
 	elseif cl == 80 then
-	mc "The club I've decided to join is yours, Sayori."
+	mc "Il club a cui ho deciso di unirmi è il tuo, Sayori."
 	elseif cl == 81 then
-	mc "The Literature Club."
+	mc "Il Club di Letteratura."
 	elseif cl == 82 then
-	bl "Sayori's eyes light up."
+	bl "Gli occhi di Sayori si illuminano."
 	elseif cl == 83 then
 	updateSayori('1','n')
-	s "...No way."
+	s "...Non ci credo."
 	elseif cl == 84 then
 	updateSayori('1','s')
-	s "No way!"
+	s "Non ci credo!"
 	elseif cl == 85 then
 	updateSayori('4','s')
 	s "Aaaahhhhhh!"
 	elseif cl == 86 then
-	bl "Sayori wraps her arms around me, jumping up and down."
+	bl "Sayori mi abbraccia, saltellando su e giù."
 	elseif cl == 87 then
-	mc "H-Hey--"
+	mc "E-Ehi--"
 	elseif cl == 88 then
 	updateNatsuki('3','y')
 	n "Ehehe."
 	elseif cl == 89 then
-	n "Well, if Sayori is this happy, then I'm sure it won't be so bad to have you around."
+	n "Beh, se Sayori è così felice, sono sicura che averti intorno non sarà poi così male."
 	elseif cl == 90 then
 	updateNatsuki('3','a')
 	updateYuri('1','s')
-	y "Not to mention there's four of us now."
+	y "Senza contare che ora siamo in quattro."
 	elseif cl == 91 then
-	y "That means we can become an officially-recognized club."
+	y "Significa che possiamo diventare un club ufficialmente riconosciuto."
 	elseif cl == 92 then
 	updateSayori('1','x')
-	s "I don't know what to say!"
+	s "Non so cosa dire!"
 	elseif cl == 93 then
-	s "We have to celebrate!"
+	s "Dobbiamo festeggiare!"
 	elseif cl == 94 then
 	updateYuri('1','m')
 	y "Huhu."
 	elseif cl == 95 then
-	y "What an appropriate day for that, isn't it?"
+	y "Che giorno appropriato per farlo, non è vero?"
 	elseif cl == 96 then
 	updateYuri('1','a')
 	updateSayori('1','r')
-	s "Yeah!"
+	s "Sì!"
 	elseif cl == 97 then
 	updateNatsuki('1','x')
-	s "After all, Natsuki decided to--"
+	s "Dopotutto, Natsuki ha deciso di--"
 	elseif cl == 98 then
 	updateNatsuki('1','w')
-	n "Hey, don't ruin the surprise!"
+	n "Ehi, non rovinare la sorpresa!"
 	elseif cl == 99 then
 	updateSayori('5a')
-	s "Ehehe, sorry..."
+	s "Ehehe, scusa..."
 	elseif cl == 100 then
 	updateNatsuki('1','k')
-	n "Everyone sit down at the table, okay?"
+	n "Sedetevi tutti al tavolo, okay?"
 	elseif cl == 101 then
 	updateYuri('1','a')
-	y "How about I make some tea as well?"
+	y "Che ne dite se preparo anche un po' di tè?"
 	elseif cl == 102 then
 	hideSayori()
 	hideNatsuki()
 	hideYuri()
-	bl "The girls have a few desks arranged to form a table."
+	bl "Le ragazze hanno unito alcuni banchi per formare un tavolo."
 	elseif cl == 103 then
-	bl "Natsuki and Yuri walk over to the corner of the room, where Natsuki grabs a wrapped tray and Yuri opens the closet."
+	bl "Natsuki e Yuri vanno nell'angolo dell'aula, dove Natsuki prende un vassoio coperto e Yuri apre l'armadio."
 	elseif cl == 104 then
-	bl "Still feeling awkward, I take a seat next to Sayori."
+	bl "Ancora un po' a disagio, mi siedo accanto a Sayori."
 	elseif cl == 105 then
-	bl "Natsuki proudly marches back to the table, tray in hand."
+	bl "Natsuki torna al tavolo tutta orgogliosa, con il vassoio in mano."
 	elseif cl == 106 then
 	updateNatsuki('2','z',150)
-	n "Okaaay, are you ready?"
+	n "Okaaay, siete pronti?"
 	elseif cl == 107 then
 	n "...Ta-daa!"
 	elseif cl == 108 then
 	updateSayori('4','m',10)
 	s "Uwooooah!"
 	elseif cl == 109 then
-	bl "Natsuki lifts the foil off the tray to reveal a dozen white, fluffy cupcakes decorated to look like little cats."
+	bl "Natsuki solleva la pellicola dal vassoio, rivelando una dozzina di cupcake bianchi e soffici decorati come dei gattini."
 	elseif cl == 110 then
-	bl "The whiskers are drawn with icing, and little pieces of chocolate were used to make ears."
+	bl "I baffi sono disegnati con la glassa, e dei pezzetti di cioccolato fanno da orecchie."
 	elseif cl == 111 then
 	updateSayori('4','r')
-	s "So cuuuute~!"
+	s "Che cariniii~!"
 	elseif cl == 112 then
-	mc "Wow, those look amazing."
+	mc "Wow, sembrano fantastici."
 	elseif cl == 113 then
 	updateNatsuki('2','d')
-	n "Ehehe. Well, you know."
+	n "Ehehe. Beh, sai com'è."
 	elseif cl == 114 then
-	n "Just hurry and take one!"
+	n "Sbrigati e prendine uno!"
 	elseif cl == 115 then
-	bl "Sayori grabs one first, then I follow."
+	bl "Sayori ne prende uno per prima, poi la seguo."
 	elseif cl == 116 then
 	updateSayori('4','q')
-	s "It's delicious!"
+	s "È delizioso!"
 	elseif cl == 117 then
-	bl "Sayori talks with her mouth full and has already managed to get icing on her face."
+	bl "Sayori parla con la bocca piena e si è già sporcata la faccia di glassa."
 	elseif cl == 118 then
-	bl "I turn the cupcake around in my fingers, looking for the best angle to take a bite."
+	bl "Giro il cupcake tra le dita, cercando l'angolazione migliore per dare un morso."
 	elseif cl == 119 then
 	hideSayori()
 	updateNatsuki('1','c',80)
-	bl "Natsuki is quiet."
+	bl "Natsuki è silenziosa."
 	elseif cl == 120 then
-	bl "I can't help but notice her sneaking glances in my direction."
+	bl "Non posso fare a meno di notare che continua a lanciarmi occhiate furtive."
 	elseif cl == 121 then
-	bl "Is she waiting for me to take a bite?"
+	bl "Sta aspettando che dia un morso?"
 	elseif cl == 122 then
-	bl "I finally bite down."
+	bl "Finalmente mordo."
 	elseif cl == 123 then
-	bl "The icing is sweet and full of flavor - I wonder if she made it herself."
+	bl "La glassa è dolce e piena di sapore: mi chiedo se l'abbia fatta lei."
 	elseif cl == 124 then
-	mc "This is really good."
+	mc "È davvero buono."
 	elseif cl == 125 then
-	mc "Thank you, Natsuki."
+	mc "Grazie, Natsuki."
 	elseif cl == 126 then
 	updateNatsuki('4','2c')
-	n "W-Well...of course it is!"
+	n "B-Beh... certo che lo è!"
 	elseif cl == 127 then
-	n "I'm a pro, after all!"
+	n "Sono una professionista, dopotutto!"
 	elseif cl == 128 then
 	updateNatsuki('4','2a')
-	n "There's no need to thank me or anything..."
+	n "Non c'è bisogno di ringraziarmi o cose del genere..."
 	elseif cl == 129 then
 	hideNatsuki()
-	bl "As Natsuki struggles to accept the compliment, Yuri returns to the table, carrying a tea set."
+	bl "Mentre Natsuki fatica ad accettare il complimento, Yuri torna al tavolo con un servizio da tè."
 	elseif cl == 130 then
-	bl "She carefully places a teacup in front of each of us before setting down the teapot next to the cupcake tray."
+	bl "Mette con cura una tazza davanti a ciascuno di noi, poi posa la teiera accanto al vassoio dei cupcake."
 	elseif cl == 131 then
 	updateYuri('1','a',80)
-	mc "You keep a whole tea set in this classroom?"
+	mc "Tenete un intero servizio da tè in quest'aula?"
 	elseif cl == 132 then
-	y "Don't worry, the teachers gave us permission."
+	y "Non preoccuparti, gli insegnanti ci hanno dato il permesso."
 	elseif cl == 133 then
-	y "After all, doesn't a hot cup of tea help you enjoy a good book?"
+	y "Dopotutto, una tazza di tè caldo non aiuta a godersi un buon libro?"
 	elseif cl == 134 then
-	mc "Ah... I-I guess..."
+	mc "Ah... I-Immagino di sì..."
 	elseif cl == 135 then
 	updateNatsuki('2','y',-40)
-	n "Ehehe. Already trying to impress our new member, Yuri?"
+	n "Ehehe. Stai già cercando di fare colpo sul nostro nuovo membro, Yuri?"
 	elseif cl == 136 then
 	updateYuri('3','n')
-	y "Eh?! T-That's not..."
+	y "Eh?! N-Non è..."
 	elseif cl == 137 then
 	hideNatsuki()
-	bl "Insulted, Yuri looks away."
+	bl "Offesa, Yuri distoglie lo sguardo."
 	elseif cl == 138 then
 	updateYuri('4','b2')
-	y "I meant that, you know..."
+	y "Intendevo dire che, sai..."
 	elseif cl == 139 then
-	mc "I believe you."
+	mc "Ti credo."
 	elseif cl == 140 then
-	mc "Well, tea and reading might not be a pastime for me, but I at least enjoy tea."
+	mc "Beh, tè e lettura magari non sono un passatempo per me, ma almeno il tè mi piace."
 	elseif cl == 141 then
 	updateYuri('2','u')
-	y "I'm glad..."
+	y "Ne sono contenta..."
 	elseif cl == 142 then
-	bl "Yuri faintly smiles to herself in relief."
+	bl "Yuri sorride appena tra sé, sollevata."
 	elseif cl == 143 then
 	updateYuri('1','a')
-	cw('y',"So, "..player..", what kinds of things do you like to read?")
+	cw('y',"Allora, "..player..", che tipo di cose ti piace leggere?")
 	elseif cl == 144 then
-	mc "Well... Ah..."
+	mc "Beh... Ah..."
 	elseif cl == 145 then
-	bl "Considering how little I've read these past few years, I don't really have a good way of answering that."
+	bl "Considerando quanto poco ho letto negli ultimi anni, non ho davvero un buon modo per rispondere."
 	elseif cl == 146 then
 	mc "...Manga..."
 	elseif cl == 147 then
 	updateNatsuki('1','c',-50)
-	bl "Natsuki's head suddenly perks up."
+	bl "La testa di Natsuki si alza di scatto."
 	elseif cl == 148 then
-	bl "It looks like she wants to say something, but she keeps quiet."
+	bl "Sembra che voglia dire qualcosa, ma resta in silenzio."
 	elseif cl == 149 then
 	hideNatsuki()
 	updateYuri('3','u')
-	y "N-Not much of a reader, I guess..."
+	y "N-Non sei un gran lettore, immagino..."
 	elseif cl == 150 then
-	mc "...Well, that can change..."
+	mc "...Beh, le cose possono cambiare..."
 	elseif cl == 151 then
-	bl "What am I saying?"
+	bl "Cosa sto dicendo?"
 	elseif cl == 152 then
-	bl "I spoke without thinking after seeing Yuri's sad smile."
+	bl "Ho parlato senza pensare, dopo aver visto il sorriso triste di Yuri."
 	elseif cl == 153 then
-	mc "Anyway, what about you, Yuri?"
+	mc "Comunque, tu invece, Yuri?"
 	elseif cl == 154 then
 	updateYuri('1','l')
-	y "Well, let's see..."
+	y "Beh, vediamo..."
 	elseif cl == 155 then
-	bl "Yuri traces the rim of her teacup with her finger."
+	bl "Yuri passa il dito sul bordo della tazza."
 	elseif cl == 156 then
 	updateYuri('1','a')
-	y "My favorites are usually novels that build deep and complex fantasy worlds."
+	y "I miei preferiti di solito sono romanzi che costruiscono mondi fantasy profondi e complessi."
 	elseif cl == 157 then
-	y "The level of creativity and craftsmanship behind them is amazing to me."
+	y "Il livello di creatività e maestria che c'è dietro mi sembra incredibile."
 	elseif cl == 158 then
 	updateYuri('1','f')
-	y "And telling a good story in such a foreign world is equally impressive."
+	y "E raccontare una bella storia in un mondo così estraneo è altrettanto impressionante."
 	elseif cl == 159 then
-	bl "Yuri goes on, clearly passionate about her reading."
+	bl "Yuri continua, chiaramente appassionata delle sue letture."
 	elseif cl == 160 then
-	bl "She seemed so reserved and timid since the moment I walked in, but it's obvious by the way her eyes light up that she finds her comfort in the world of books, not people."
+	bl "Da quando sono entrato sembrava così riservata e timida, ma dal modo in cui le si illuminano gli occhi è evidente che trova conforto nel mondo dei libri, non in quello delle persone."
 	elseif cl == 161 then
 	updateYuri('2','m')
-	y "But you know, I like a lot of things."
+	y "Ma sai, mi piacciono molte cose."
 	elseif cl == 162 then
 	updateYuri('2','a')
-	y "Don't feel intimidated if you don't read much, okay?"
+	y "Non sentirti intimidito se non leggi molto, okay?"
 	elseif cl == 163 then
-	y "I'm certain we can find something that we have in common."
+	y "Sono certa che troveremo qualcosa che abbiamo in comune."
 	elseif cl == 164 then
 	updateYuri('2','a',150)
 	updateNatsuki('2','c',10)
-	n "Hey, Yuri..."
+	n "Ehi, Yuri..."
 	elseif cl == 165 then
 	updateYuri('2','f')
 	y "Eh?"
 	elseif cl == 166 then
 	updateNatsuki('2','h')
-	n "Well, about...you know, the first thing he said..."
+	n "Beh, riguardo a... sai, la prima cosa che ha detto..."
 	elseif cl == 167 then
 	mc "Manga?"
 	elseif cl == 168 then
 	updateYuri('2','i')
-	y "That's right..."
+	y "È vero..."
 	elseif cl == 169 then
-	y "Natsuki tends to read manga in the clubroom--"
+	y "Natsuki tende a leggere manga nell'aula del club--"
 	elseif cl == 170 then
 	updateNatsuki('1','r')
-	n "D-Don't just say it!!"
+	n "N-Non dirlo così!!"
 	elseif cl == 171 then
-	bl "For some reason, Natsuki seems embarrassed about it."
+	bl "Per qualche motivo, Natsuki sembra imbarazzata."
 	elseif cl == 172 then
 	updateNatsuki('1','q')
-	n "Besides..."
+	n "Inoltre..."
 	elseif cl == 173 then
-	n "Manga...is literature too, you know?"
+	n "Anche i manga... sono letteratura, lo sai?"
 	elseif cl == 174 then
 	updateNatsuki('1','w')
-	cw('n',"So...if "..player.." wants to read some of my manga, then don't try to stop him or anything!")
+	cw('n',"Quindi... se "..player.." vuole leggere qualcuno dei miei manga, non cercare di fermarlo o cose del genere!")
 	elseif cl == 175 then
 	updateYuri('1','l')
 	y "Natsuki..."
 	elseif cl == 176 then
-	y "I wouldn't do such a thing."
+	y "Non farei mai una cosa del genere."
 	elseif cl == 177 then
 	updateYuri('1','i')
-	y "However, it could also be nice for us to diversify ourselves a little..."
+	y "Tuttavia, potrebbe anche farci bene diversificare un po'..."
 	elseif cl == 178 then
-	y "He can take this opportunity to try something new, as well."
+	y "Può cogliere questa occasione per provare anche qualcosa di nuovo."
 	elseif cl == 179 then
 	updateYuri('1','s')
-	cw('y',"Wouldn't you agree, "..player.."?")
+	cw('y',"Non sei d'accordo, "..player.."?")
 	elseif cl == 180 then
 	updateSayori('1','l',-40)
 	updateNatsuki('1','w',80)
 	updateYuri('1','s',200)
-	s "M-Maybe--"
+	s "F-Forse--"
 	elseif cl == 181 then
-	bl "Sensing the tension, Sayori jumps in."
+	bl "Percepita la tensione, Sayori interviene."
 	elseif cl == 182 then
 	updateSayori('1','x')
-	s "Maybe we can all try something new!"
+	s "Forse possiamo provare tutti qualcosa di nuovo!"
 	elseif cl == 183 then
 	updateSayori('1','l')
-	s "I think it could be fun..."
+	s "Credo che potrebbe essere divertente..."
 	elseif cl == 184 then
 	updateSayori('1','c')
-	s "And we'll all get to know each other a little bit better, too!"
+	s "E così ci conosceremo tutti anche un po' meglio!"
 	elseif cl == 185 then
 	updateSayori('1','l')
-	s "I mean..."
+	s "Voglio dire..."
 	elseif cl == 186 then
-	s "That's the kind of thing literature clubs do...right?"
+	s "È il genere di cose che fanno i club di letteratura... giusto?"
 	elseif cl == 187 then
 	updateYuri('1','v')
 	y "..."
 	elseif cl == 188 then
-	y "I-I don't disagree or anything..."
+	y "N-Non sono in disaccordo o altro..."
 	elseif cl == 189 then
 	updateNatsuki('2','j')
-	n "Yeah..."
+	n "Sì..."
 	elseif cl == 190 then
-	n "You're right as usual, President."
+	n "Hai ragione come sempre, Presidente."
 	elseif cl == 191 then
 	updateSayori('1','q')
 	s "Ehehe~"
 	elseif cl == 192 then
 	updateNatsuki('2','c')
-	n "Guess that means I should try picking up a novel or something, huh...?"
+	n "Immagino che dovrei provare a prendere in mano un romanzo o qualcosa del genere, eh...?"
 	elseif cl == 193 then
-	mc "Well, that would make two of us..."
+	mc "Beh, saremmo in due..."
 	elseif cl == 194 then
-	mc "I wouldn't mind doing it if I'm not the only one."
+	mc "Non mi dispiacerebbe farlo, se non sono l'unico."
 	elseif cl == 195 then
 	hideSayori()
 	updateNatsuki('2','y',10)
 	updateYuri('1','v',150)
-	n "Then as for Yuri..."
+	n "Allora, per quanto riguarda Yuri..."
 	elseif cl == 196 then
 	updateYuri('2','n')
 	y "Eh...?"
 	elseif cl == 197 then
-	y "I...I have to read manga...?"
+	y "Io... devo leggere manga...?"
 	elseif cl == 198 then
 	updateNatsuki('4','i')
-	n "Jeez..."
+	n "Accidenti..."
 	elseif cl == 199 then
 	updateNatsuki('4','h')
-	n "You were the one who suggested we diversify!"
+	n "Sei stata tu a suggerire di diversificare!"
 	elseif cl == 200 then
-	n "You should be a little more open-minded..."
+	n "Dovresti essere un po' più aperta mentalmente..."
 	elseif cl == 201 then
 	updateNatsuki('4','u')
-	n "It's kind of hurtful..."
+	n "È un po' offensivo..."
 	elseif cl == 202 then
 	updateYuri('2','t')
-	y "Hurtful...?"
+	y "Offensivo...?"
 	elseif cl == 203 then
 	updateYuri('2','v')
-	y "I-I didn't realize..."
+	y "N-Non me ne ero resa conto..."
 	elseif cl == 204 then
 	y "..."
 	elseif cl == 205 then
-	bl "With a guilty expression, Yuri thinks to herself."
+	bl "Con un'espressione colpevole, Yuri riflette tra sé."
 	elseif cl == 206 then
 	updateYuri('2','w')
-	y "I'm sorry for disrespecting your interests, Natsuki."
+	y "Mi dispiace di aver mancato di rispetto ai tuoi interessi, Natsuki."
 	elseif cl == 207 then
-	y "If...if you're into it, then I'm sure it's a worthy form of literature."
+	y "Se... se ti piacciono, allora sono sicura che siano una forma di letteratura degna di valore."
 	elseif cl == 208 then
 	updateNatsuki('5','q')
-	n "...Are you just saying that?"
+	n "...Lo dici solo per dire?"
 	elseif cl == 209 then
 	y "No..."
 	elseif cl == 210 then
-	y "I've realized my error."
+	y "Ho capito il mio errore."
 	elseif cl == 211 then
 	updateYuri('2','t')
-	y "So, if you're willing to consider starting a novel..."
+	y "Quindi, se sei disposta a prendere in considerazione di iniziare un romanzo..."
 	elseif cl == 212 then
 	updateYuri('2','u')
-	y "...Then I'll offer my gratitude by finding a manga to read as well."
+	y "...Allora ti mostrerò la mia gratitudine trovando anch'io un manga da leggere."
 	elseif cl == 213 then
 	updateNatsuki('1','l')
-	n "Really?!"
+	n "Davvero?!"
 	elseif cl == 214 then
 	updateNatsuki('1','2c')
-	n "I-I mean..."
+	n "V-Voglio dire..."
 	elseif cl == 215 then
-	n "It...makes me happy that you'd do that for me, Yuri."
+	n "Mi... rende felice che tu lo faccia per me, Yuri."
 	elseif cl == 216 then
 	updateNatsuki('2','c')
-	n "You can trust me to find something that you'll really like, okay?"
+	n "Puoi fidarti di me per trovare qualcosa che ti piacerà davvero, okay?"
 	elseif cl == 217 then
 	updateYuri('1','m')
-	y "Same here..."
+	y "Lo stesso vale per me..."
 	elseif cl == 218 then
 	updateYuri('1','h')
-	y "Perhaps I'll visit the bookstore after the club meeting."
+	y "Forse passerò in libreria dopo la riunione del club."
 	elseif cl == 219 then
 	updateNatsuki('1','q')
-	n "Just...just you?"
+	n "Solo... solo tu?"
 	elseif cl == 220 then
 	updateYuri('3','q')
 	y "A-Ah--"
 	elseif cl == 221 then
 	updateYuri('4','a2')
-	y "Would you...like to come along with me?"
+	y "Ti... piacerebbe venire con me?"
 	elseif cl == 222 then
 	updateNatsuki('5','s')
-	n "Um..."
+	n "Uhm..."
 	elseif cl == 223 then
-	n "If you don't mind..."
+	n "Se non ti dispiace..."
 	elseif cl == 224 then
 	updateYuri('3','t')
-	y "Not at all!"
+	y "Per niente!"
 	elseif cl == 225 then
-	y "I always go alone, so..."
+	y "Ci vado sempre da sola, quindi..."
 	elseif cl == 226 then
-	n "Yeah, me too..."
+	n "Sì, anch'io..."
 	elseif cl == 227 then
 	updateSayori('4','s',-50)
-	s "This is so cute~!"
+	s "Che cosa carina~!"
 	elseif cl == 228 then
-	mc "Sayori, shut up..."
+	mc "Sayori, stai zitta..."
 	elseif cl == 229 then
 	hideSayori()
 	updateNatsuki('2','j')
-	n "I'll show you some manga there too, okay?"
+	n "Ti mostrerò anche qualche manga lì, okay?"
 	elseif cl == 230 then
 	updateYuri('1','a')
-	y "Yes."
+	y "Sì."
 	elseif cl == 231 then
-	y "I look forward to it."
+	y "Non vedo l'ora."
 	elseif cl == 232 then
 	hideNatsuki()
 	hideYuri()
-	bl "Natsuki and Yuri start to clean up the food."
+	bl "Natsuki e Yuri iniziano a mettere in ordine il cibo."
 	elseif cl == 233 then
 	updateSayori('1','q',80)
 	s "Ehehe~"
 	elseif cl == 234 then
 	updateSayori('1','x')
-	s "I guess the meeting's over, huh?"
+	s "Immagino che la riunione sia finita, eh?"
 	elseif cl == 235 then
-	mc "Yeah, looks like it..."
+	mc "Sì, sembra di sì..."
 	elseif cl == 236 then
-	mc "It's nice to see everyone getting along."
+	mc "È bello vedere che vanno tutte d'accordo."
 	elseif cl == 237 then
 	updateSayori('1','q')
-	s "Isn't it?"
+	s "Vero?"
 	elseif cl == 238 then
 	updateSayori('1','d')
-	cw('s',"I think everyone likes you too, "..player..".")
+	cw('s',"Credo che tu piaccia anche a tutte loro, "..player..".")
 	elseif cl == 239 then
-	mc "You think so...?"
+	mc "Dici davvero...?"
 	elseif cl == 240 then
-	mc "Well, everyone always seems to get along a little better with you around, Sayori."
+	mc "Beh, sembra sempre che tutti vadano un po' più d'accordo quando ci sei tu, Sayori."
 	elseif cl == 241 then
 	updateSayori('1','y')
 	cw('s',"Aww, "..player.."~")
 	elseif cl == 242 then
-	s "Don't say something like that, it's embarrassing!"
+	s "Non dire una cosa del genere, è imbarazzante!"
 	elseif cl == 243 then
-	mc "Well, whatever."
+	mc "Beh, fa niente."
 	elseif cl == 244 then
-	mc "I was surprised when you told me you were starting a club..."
+	mc "Sono rimasto sorpreso quando mi hai detto che stavi fondando un club..."
 	elseif cl == 245 then
-	mc "But I think you're pulling it off just fine."
+	mc "Ma credo che te la stia cavando benissimo."
 	elseif cl == 246 then
 	updateSayori('1','r')
-	s "We're gonna make it the best club ever!"
+	s "Lo renderemo il club migliore di sempre!"
 	elseif cl == 247 then
 	updateSayori('1','x')
-	s "Now that you joined, every day is gonna be so much fun."
+	s "Ora che ti sei unito, ogni giorno sarà così divertente."
 	elseif cl == 248 then
 	audioUpdate('0')
 	updateSayori('1','a')
-	cw('s',"Hey, "..player.."...")
+	cw('s',"Ehi, "..player.."...")
 	elseif cl == 249 then
-	s "I really want to thank you."
+	s "Voglio davvero ringraziarti."
 	elseif cl == 250 then
-	s "I mean, I'm really happy that you joined the club and everything..."
+	s "Voglio dire, sono davvero felice che ti sia unito al club e tutto il resto..."
 	elseif cl == 251 then
-	s "But the truth is, I already knew you were going to."
+	s "Ma la verità è che sapevo già che l'avresti fatto."
 	elseif cl == 252 then
 	updateSayori('1','q')
 	s "Ehehe~"
 	elseif cl == 253 then
 	updateSayori('1','a')
-	s "There's actually something else."
+	s "In realtà c'è dell'altro."
 	
 	elseif cl >= 254 and cl < 500 then
 		if clearall >= 9 then
@@ -659,7 +659,7 @@ function ch40script()
 		end
 	elseif cl == 500 then
 	audioUpdate('0')
-	menutext = "Please stop playing with my heart.\nI don't want to come back."
+	menutext = "Per favore, smetti di giocare con il mio cuore.\nNon voglio tornare."
 	choice_enable('dialog')
 	elseif cl == 501 then
 	persistent.chr.m = 3
@@ -686,32 +686,32 @@ end
 function ch40_clearnormal()
 	if cl == 254 then
 	updateSayori('1','a')
-	s "I wanted to thank you for getting rid of Monika."
+	s "Volevo ringraziarti per esserti sbarazzato di Monika."
 	elseif cl == 255 then
 	event_initstart('show_dark')
 	updateSayori('1','b')
 	audioUpdate('heartbeat')
-	s "That's right..."
+	s "Esatto..."
 	elseif cl == 256 then
-	s "I know everything that she did."
+	s "So tutto quello che ha fatto."
 	elseif cl == 257 then
 	updateSayori('1','x')
-	s "Maybe it's because I'm the President now."
+	s "Forse è perché ora sono la Presidente."
 	elseif cl == 258 then
-	cw('s',"But I really know everything, "..player..".")
+	cw('s',"Ma so davvero tutto, "..player..".")
 	elseif cl == 259 then
 	updateSayori('1','q')
 	s "Ehehe~"
 	elseif cl == 260 then
 	updateSayori('1','d')
-	s "I know how hard you tried to make everyone happy."
+	s "So quanto ti sei impegnato per rendere tutti felici."
 	elseif cl == 261 then
-	s "I know about all of the awful things that Monika did to make everyone really sad..."
+	s "So di tutte le cose orribili che Monika ha fatto per rendere tutti davvero tristi..."
 	elseif cl == 262 then
 	updateSayori('1','b')
-	s "But none of that matters anymore."
+	s "Ma ormai niente di tutto questo ha più importanza."
 	elseif cl == 263 then
-	cw('s',"It's just us now.",'nw')
+	cw('s',"Ora siamo solo noi.",'nw')
 	elseif cl == 264 then
 	sfxplay('s_kill_glitch1s')
 	pause(0.25)
@@ -719,36 +719,36 @@ function ch40_clearnormal()
 	bgUpdate('cg/monika_bg_glitch')
 	pause(0.25)
 	elseif cl == 266 then
-	cw('s',"It's just us now.",'fast')
+	cw('s',"Ora siamo solo noi.",'fast')
 	elseif cl == 267 then
 	bgUpdate('club')
 	updateSayori('1','d')
-	s "And you made me the happiest girl in the whole world."
+	s "E mi hai resa la ragazza più felice del mondo."
 	elseif cl == 268 then
-	s "I can't wait to spend every day like this..."
+	s "Non vedo l'ora di passare ogni giorno così..."
 	elseif cl == 269 then
-	s "With you."
+	s "Con te."
 	elseif cl == 270 then
 	bgUpdate('cg/monika_bg_glitch')
 	sfxplay('s_kill_glitch1s')
 	updateSayori('1','q')
-	s "Forever and ever..."
+	s "Per sempre e per sempre..."
 	elseif cl == 271 then
 	updateSayori('f_1a')
-	s "F"
+	s "P"
 	elseif cl == 272 then
-	s "o"
+	s "e"
 	elseif cl == 273 then
 	s "r"
 	elseif cl == 274 then
 	sfxplay('s_kill_glitch1s')
 	pause(0.25)
 	elseif cl == 275 then
-	s "e"
+	s "s"
 	elseif cl == 276 then
-	s "v"
-	elseif cl == 277 then
 	s "e"
+	elseif cl == 277 then
+	s "m"
 	elseif cl == 278 then
 	audioUpdate('0')
 	menutext = 'No...'
@@ -757,15 +757,15 @@ function ch40_clearnormal()
 	updateSayori('end-glitch1','',endx)
 	s "...Eh?"
 	elseif cl == 280 then
-	s "W-What's happening...?"
+	s "C-Cosa sta succedendo...?"
 	elseif cl == 281 then
-	menutext = "I won't let you hurt him."
+	menutext = "Non ti lascerò fargli del male."
 	choice_enable('dialog')
 	elseif cl == 282 then
 	updateSayori('end-glitch2','',endx)
-	s "Who..."
+	s "Chi..."
 	elseif cl == 283 then
-	s "I-It hurts--"
+	s "F-Fa male--"
 	elseif cl == 284 then
 	sfxplay('s_kill_glitch1s')
 	pause(0.35)
@@ -773,19 +773,19 @@ function ch40_clearnormal()
 	hideAll()
 	s "Ah--"
 	elseif cl == 286 then
-	menutext = "I'm sorry... I was wrong."
+	menutext = "Mi dispiace... Mi sbagliavo."
 	choice_enable('dialog')
 	elseif cl == 287 then
-	menutext = "There's no happiness here after all..."
+	menutext = "Dopotutto, qui non c'è nessuna felicità..."
 	choice_enable('dialog')
 	elseif cl == 288 then
-	menutext = "Goodbye, Sayori."
+	menutext = "Addio, Sayori."
 	choice_enable('dialog')
 	elseif cl == 289 then
-	menutext = "Goodbye, "..player.."."
+	menutext = "Addio, "..player.."."
 	choice_enable('dialog')
 	elseif cl == 290 then
-	menutext = "Goodbye, Literature Club."
+	menutext = "Addio, Club di Letteratura."
 	choice_enable('dialog')
 	elseif cl == 291 then
 	cw('s',gtext120,'nw')
@@ -804,66 +804,66 @@ end
 
 function ch40_clearall()
 	if cl == 254 then
-	s "I wanted to thank you for spending so much time with us all."
+	s "Volevo ringraziarti per aver passato così tanto tempo con tutte noi."
 	elseif cl == 255 then
 	audioUpdate('monika-end')
 	updateSayori('2','d')
-	s "You worked so hard to make each and every one of us happy."
+	s "Ti sei impegnato così tanto per rendere felice ognuna di noi."
 	elseif cl == 256 then
-	s "You comforted us through our hard times."
+	s "Ci hai confortate nei nostri momenti difficili."
 	elseif cl == 257 then
-	s "And you helped us all get along with each other."
+	s "E ci hai aiutate ad andare tutte d'accordo."
 	elseif cl == 258 then
 	updateSayori('1','a')
-	cw('s',"Do you get it, "..player.."?")
+	cw('s',"Capisci, "..player.."?")
 	elseif cl == 259 then
-	s "Because I'm President now, I understand everything."
+	s "Perché ora sono la Presidente, capisco tutto."
 	elseif cl == 260 then
 	updateSayori('1','q')
-	s "You really didn't want to miss a single thing in this game, did you?"
+	s "Davvero non volevi perderti nemmeno una cosa di questo gioco, vero?"
 	elseif cl == 261 then
 	updateSayori('1','a')
-	s "You saved and loaded so many times, just to make sure you could spend time with everyone."
+	s "Hai salvato e caricato così tante volte, solo per assicurarti di poter passare del tempo con tutte."
 	elseif cl == 262 then
-	s "Only someone who truly cares about the Literature Club would go that far."
+	s "Solo qualcuno a cui importa davvero del Club di Letteratura si spingerebbe a tanto."
 	elseif cl == 263 then
-	s "But..."
+	s "Ma..."
 	elseif cl == 264 then
 	updateSayori('4','d')
-	s "All along, that's all I ever wanted."
+	s "Per tutto questo tempo, è tutto ciò che ho sempre desiderato."
 	elseif cl == 265 then
-	s "For everyone to be happy and care about each other."
+	s "Che tutti fossero felici e si prendessero cura gli uni degli altri."
 	elseif cl == 266 then
 	updateSayori('4','q')
 	s "Ahaha..."
 	elseif cl == 267 then
 	updateSayori('1','t')
-	s "It's kind of sad, you know?"
+	s "È un po' triste, sai?"
 	elseif cl == 268 then
-	s "After all you've done for us, there isn't much I can do for you in return."
+	s "Dopo tutto quello che hai fatto per noi, non c'è molto che io possa fare per te in cambio."
 	elseif cl == 269 then
-	s "We've already reached the end of the game."
+	s "Siamo già arrivati alla fine del gioco."
 	elseif cl == 270 then
 	updateSayori('1','y')
-	s "So..."
+	s "Quindi..."
 	elseif cl == 271 then
-	s "This is where we say goodbye."
+	s "È qui che ci diciamo addio."
 	elseif cl == 272 then
 	updateSayori('1','d')
-	s "Thank you for playing Doki Doki Literature Club."
+	s "Grazie per aver giocato a Doki Doki Literature Club."
 	elseif cl == 273 then
-	cw('s',"I'm going to miss you, "..player..".")
+	cw('s',"Mi mancherai, "..player..".")
 	elseif cl == 274 then
-	s "Come visit sometime, okay?"
+	s "Passa a trovarci ogni tanto, okay?"
 	elseif cl == 275 then
-	s "We'll always be here for you."
+	s "Noi saremo sempre qui per te."
 	elseif cl == 276 then
 	updateSayori('1','t')
-	s "We..."
+	s "Noi..."
 	elseif cl == 277 then
 	event_initstart('wipe','black')
 	elseif cl == 278 then
-	s "We all love you."
+	s "Ti amiamo tutte."
 	elseif cl == 279 then
 	audioUpdate('0')
 	--event_initstart('ch23-30')

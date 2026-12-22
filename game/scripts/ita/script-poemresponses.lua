@@ -3,9 +3,9 @@ function poemresponses()
 		audioUpdate('5')
 		--set up menutext
 		if poemsread == 0 then
-			menutext = "Who should I show my poem to first?"
+			menutext = "A chi dovrei mostrare per prima la mia poesia?"
 		else
-			menutext = "Who should I show my poem to next?"
+			menutext = "A chi dovrei mostrare adesso la mia poesia?"
 		end
 
 		if menu_enabled ~= true then
@@ -16,17 +16,17 @@ function poemresponses()
 	elseif cl == 667 or cl == 668 then --first time poem script
 		if (chapter == 1 or chapter == 21) and poemsread == 0 then
 			if choicepick == tr.names[1] then
-				if cl == 667 then cw('bl',"I'm definitely most comfortable sharing it with Sayori first.")
-				elseif cl == 668 then cw('bl',"She's my good friend, after all.") end
+				if cl == 667 then cw('bl',"Di sicuro mi sento più a mio agio a condividerla prima con Sayori.")
+				elseif cl == 668 then cw('bl',"Dopotutto è una mia cara amica.") end
 			elseif choicepick == tr.names[2] then
-				if cl == 667 then cw('bl',"I told Natsuki I was interested in her poems yesterday.")
-				elseif cl == 668 then cw('bl',"It's probably only fair if I shared mine with her first.") end
+				if cl == 667 then cw('bl',"Ieri ho detto a Natsuki che le sue poesie mi interessavano.")
+				elseif cl == 668 then cw('bl',"Quindi è giusto che condivida la mia prima con lei.") end
 			elseif choicepick == tr.names[3] then
-				if cl == 667 then cw('bl',"Yuri seems the most experienced, so I should start with her.")
-				elseif cl == 668 then cw('bl',"I can trust her opinion to be fair.") end
+				if cl == 667 then cw('bl',"Yuri sembra la più esperta, quindi dovrei iniziare da lei.")
+				elseif cl == 668 then cw('bl',"Posso fidarmi che il suo parere sarà onesto.") end
 			elseif choicepick == tr.names[4] then
-				if cl == 667 then cw('bl',"I should start with Monika.")
-				elseif cl == 668 then cw('bl',"Yesterday she seemed eager to read my poem, and I want her to know I'm putting in effort.") end
+				if cl == 667 then cw('bl',"Dovrei iniziare da Monika.")
+				elseif cl == 668 then cw('bl',"Ieri sembrava impaziente di leggere la mia poesia, e voglio che sappia che mi sto impegnando.") end
 			end
 		elseif chapter > 1 or poemsread > 0 then
 			scriptJump(669)
@@ -169,66 +169,66 @@ function ch1_y_bad()
 	elseif cl == 672 then
 		cw('y',"...")
 	elseif cl == 673 then
-		cw('bl',"Yuri stares at the poem.")
+		cw('bl',"Yuri fissa la poesia.")
 	elseif cl == 674 then
-		cw('bl',"A minute passes, more than enough time for her to finish reading.")
+		cw('bl',"Passa un minuto, più che sufficiente perché finisca di leggerla.")
 	elseif cl == 675 then
-		cw('mc',"Um...")
+		cw('mc',"Ehm...")
 	elseif cl == 675 then
 		cw('y',"Oh!")
 	elseif cl == 676 then
 		updateYuri('3','n')
-		cw('y',"S-Sorry...!")
+		cw('y',"S-Scusa...!")
 	elseif cl == 677 then
-		cw('y',"I forgot to start speaking...")
+		cw('y',"Mi sono dimenticata di iniziare a parlare...")
 	elseif cl == 678 then
-		cw('y',"U-Um!")
+		cw('y',"E-Ehm!")
 	elseif cl == 679 then
-		cw('mc',"It\'s fine, don\'t force yourself.")
+		cw('mc',"Non preoccuparti, non forzarti.")
 	elseif cl == 680 then
 		updateYuri('2','v')
-		cw('y',"I\'m not...")
+		cw('y',"Non mi sto forzando...")
 	elseif cl == 681 then
-		cw('y',"I just need to put my thoughts into words.")
+		cw('y',"Devo solo mettere in parole i miei pensieri.")
 	elseif cl == 682 then
-		cw('y',"Hold on...")
+		cw('y',"Aspetta un momento...")
 	elseif cl == 683 then
-		cw('y',"...Okay.")
+		cw('y',"...Va bene.")
 	elseif cl == 684 then
 		updateYuri('1','f')
-		cw('y',"This is your first time writing a poem, right?")
+		cw('y',"È la prima volta che scrivi una poesia, vero?")
 	elseif cl == 685 then
-		cw('mc',"Er, yeah...")
+		cw('mc',"Ehm, sì...")
 	elseif cl == 686 then
-		cw('mc',"Why do you ask?")
+		cw('mc',"Perché me lo chiedi?")
 	elseif cl == 687 then
-		cw('y',"I\'m just making sure.")
+		cw('y',"Volevo solo esserne sicura.")
 	elseif cl == 688 then
-		cw('y',"I guessed that it might be after reading through it.")
+		cw('y',"L'ho immaginato dopo averla letta.")
 	elseif cl == 689 then
-		cw('mc',"Ah, so it\'s that bad.")
+		cw('mc',"Ah, quindi fa così schifo.")
 	elseif cl == 690 then
 		updateYuri('2','p')
 		cw('y',"No!!")
 	elseif cl == 691 then
 		updateYuri('2','o')
-		cw('y',"...Did I just raise my voice...?")
+		cw('y',"...Ho appena alzato la voce...?")
 	elseif cl == 692 then
 		updateYuri('4','c2')
-		cw('y',"Uu, I\'m so sorry...")
+		cw('y',"Uu, mi dispiace tantissimo...")
 	elseif cl == 693 then
-		cw('bl',"Yuri buries her face in her hands.")
+		cw('bl',"Yuri si nasconde il viso tra le mani.")
 	elseif cl == 694 then
-		cw('bl',"I couldn't help but notice that it's been several minutes and we really haven't gotten anywhere.")
+		cw('bl',"Non posso fare a meno di notare che sono passati diversi minuti e non siamo arrivati da nessuna parte.")
 	elseif cl == 695 then
-		cw('bl',"It might take Yuri a while to get used to new people...")
+		cw('bl',"Forse a Yuri serve un po' di tempo per abituarsi alle persone nuove...")
 	elseif cl == 696 then
-		cw('mc',"It\'s fine, I really didn\'t notice.")
+		cw('mc',"Tranquilla, non me ne sono nemmeno accorto.")
 	elseif cl == 697 then
-		cw('mc',"What were you saying?")
+		cw('mc',"Cosa stavi dicendo?")
 	elseif cl == 698 then
 		updateYuri('2','u')
-		cw('y',"Right...um...")
+		cw('y',"Giusto... ehm...")
 	elseif cl >= 699 then
 		ch1_y_shared()
 	end
@@ -243,66 +243,66 @@ function ch1_y_shared()
 		scriptJump(705)
 	elseif cl == 705 then
 		updateYuri('1','a')
-		cw('y',"It\'s just that there are specific writing habits that are usually typical of new writers.")
+		cw('y',"È solo che ci sono certe abitudini di scrittura tipiche di chi è alle prime armi.")
 	elseif cl == 706 then
-		cw('y',"And having been through that myself, I kind of learned to pick up on them.")
+		cw('y',"E avendoci avuto a che fare anch'io, ho imparato in qualche modo a riconoscerle.")
 	elseif cl == 707 then
 		updateYuri('1','i')
-		cw('y',"I think the most noticeable thing I recognize in new writers is that they try to make their style very deliberate.")
+		cw('y',"Credo che la cosa più evidente che noto nei nuovi scrittori sia che cercano di rendere il loro stile molto ricercato.")
 	elseif cl == 708 then
-		cw('y',"In other words, they tend to pick a writing style separate from the topic matter, and they form-fit the two together.")
+		cw('y',"In altre parole, tendono a scegliere uno stile di scrittura separato dall'argomento, e poi cercano di far combaciare i due a forza.")
 	elseif cl == 709 then
 		updateYuri('1','a')
-		cw('y',"The end result is that both the style and the expressiveness are weakened.")
+		cw('y',"Il risultato finale è che sia lo stile sia l'espressività ne escono indeboliti.")
 	elseif cl == 710 then
-		cw('bl',"Once Yuri finds her train of thought, it's as if her demeanor totally changes.")
+		cw('bl',"Appena Yuri ritrova il filo dei suoi pensieri, è come se il suo atteggiamento cambiasse del tutto.")
 	elseif cl == 711 then
-		cw('bl',"Her stammering is completely gone, and she sounds like an expert.")
+		cw('bl',"Il suo balbettio è completamente sparito, e sembra un'esperta.")
 	elseif cl == 712 then
 		updateYuri('1','k')
-		cw('y',"Of course, that\'s not something you can be blamed for.")
+		cw('y',"Certo, non è una cosa di cui ti si possa dare la colpa.")
 	elseif cl == 713 then
-		cw('y',"There are so many different skills and techniques that go into writing even a simple poem.")
+		cw('y',"Ci sono così tante abilità e tecniche diverse dietro anche una semplice poesia.")
 	elseif cl == 714 then
 		updateYuri('1','a')
-		cw('y',"Not just finding them and building them, but getting them to work together is probably the most challenging part.")
+		cw('y',"Non solo scoprirle e svilupparle, ma farle funzionare insieme è probabilmente la parte più difficile.")
 	elseif cl == 715 then
-		cw('y',"It might take you some time, but it all comes with practice, and learning by example, and trying new things.")
+		cw('y',"Potrebbe volerci un po' di tempo, ma arriva tutto con la pratica, imparando dagli esempi e provando cose nuove.")
 	elseif cl == 716 then
-		cw('y',"I also hope that everyone else in the club gives you valuable feedback.")
+		cw('y',"Spero anche che tutti gli altri nel club ti diano dei riscontri utili.")
 	elseif cl == 717 then
 		updateYuri('1','l')
-		cw('y',"Natsuki can be a little bit biased, though...")
+		cw('y',"Natsuki può essere un po' di parte, però...")
 	elseif cl == 718 then
-		cw('mc',"Biased? How?")
+		cw('mc',"Di parte? In che senso?")
 	elseif cl == 719 then
 		updateYuri('2','a')
-		cw('y',"U-Um...")
+		cw('y',"E-Ehm...")
 	elseif cl == 720 then
-		cw('y',"Well...")
+		cw('y',"Beh...")
 	elseif cl == 721 then
-		cw('y',"Never mind...")
+		cw('y',"Lascia perdere...")
 	elseif cl == 722 then
-		cw('y',"I shouldn\'t be talking about people like that...")
+		cw('y',"Non dovrei parlare così delle persone...")
 	elseif cl == 723 then
-		cw('y',"Sorry...")
+		cw('y',"Scusa...")
 	elseif cl == 724 then
-		cw('mc',"It\'s fine.")
+		cw('mc',"Non fa niente.")
 	elseif cl == 725 then
-		cw('bl',"I'm not sure if Yuri is apologizing to herself, to me, or to Natsuki.")
+		cw('bl',"Non so se Yuri si stia scusando con se stessa, con me o con Natsuki.")
 	elseif cl == 726 then
-		cw('mc',"Do you mind if I read your poem now?")
+		cw('mc',"Ti dispiace se ora leggo la tua poesia?")
 	elseif cl == 727 then
 		updateYuri('3','c')
-		cw('y',"Please do!")
+		cw('y',"Prego, fai pure!")
 	elseif cl == 728 then
-		cw('y',"I\'d love to share my thought process behind it...")
+		cw('y',"Mi piacerebbe condividere il ragionamento che c'è dietro...")
 	elseif cl == 729 then
-		cw('bl',"Yuri smiles dreamily, as if that's a rare opportunity for her.")
+		cw('bl',"Yuri sorride sognante, come se per lei fosse un'occasione rara.")
 	elseif cl == 730 then
-		cw('bl',"Which itself is kind of funny...")
+		cw('bl',"Il che è già di per sé un po' buffo...")
 	elseif cl == 731 then
-		cw('bl',"...After all, isn't this supposed to be a literature club?")
+		cw('bl',"...Dopotutto, questo non dovrebbe essere un club di letteratura?")
 	elseif cl == 732 then
 		poem("poem_y1")
 	elseif cl == 733 then
@@ -310,130 +310,130 @@ function ch1_y_shared()
 		updateYuri('3','t')
 		cw('y',"...")
 	elseif cl == 734 then
-		cw('y',"I...I\'m sorry I have such terrible handwriting!")
+		cw('y',"Mi... mi dispiace di avere una calligrafia così terribile!")
 	elseif cl == 735 then
-		cw('mc',"What??")
+		cw('mc',"Cosa??")
 	elseif cl == 736 then
-		cw('mc',"I wasn\'t thinking that at all...")
+		cw('mc',"Non stavo affatto pensando quello...")
 	elseif cl == 737 then
 		updateYuri('2','v')
-		cw('y',"But it took you a long time to read...")
+		cw('y',"Ma ci hai messo tanto a leggerla...")
 	elseif cl == 738 then
 		cw('mc',"Ah--")
 	elseif cl == 739 then
-		cw('mc',"Well, I just don\'t read script very often...")
+		cw('mc',"Beh, è che non leggo spesso in corsivo...")
 	elseif cl == 740 then
-		cw('mc',"I actually think your handwriting is pretty.")
+		cw('mc',"In realtà trovo che la tua calligrafia sia molto bella.")
 	elseif cl == 741 then
 		updateYuri('2','t')
 		cw('y',"Eh?")
 	elseif cl == 742 then
 		updateYuri('2','u')
-		cw('y',"That\'s...a relief...")
+		cw('y',"È... un sollievo...")
 	elseif cl == 743 then
-		cw('mc',"Also, I liked the poem.")
+		cw('mc',"Inoltre, la poesia mi è piaciuta.")
 	elseif cl == 744 then
-		cw('mc',"Even though it\'s short, it was really descriptive.")
+		cw('mc',"Anche se è breve, era davvero molto descrittiva.")
 	elseif cl == 745 then
 		updateYuri('2','t')
-		cw('y',"It wasn\'t too short?")
+		cw('y',"Non era troppo breve?")
 	elseif cl == 746 then
-		cw('y',"I usually write longer poems...")
+		cw('y',"Di solito scrivo poesie più lunghe...")
 	elseif cl == 747 then
-		cw('mc',"Not at all.")
+		cw('mc',"Per niente.")
 	elseif cl == 748 then
 		updateYuri('1','m')
-		cw('y',"I\'m...really glad you like it.")
+		cw('y',"Sono... davvero felice che ti piaccia.")
 	elseif cl == 749 then
-		cw('y',"I\'ll be honest...")
+		cw('y',"Sarò onesta...")
 	elseif cl == 750 then
 		updateYuri('1','a')
-		cw('y',"Since it\'s our first time sharing, I wanted to write something a little more mild.")
+		cw('y',"Dato che è la prima volta che le condividiamo, volevo scrivere qualcosa di un po' più delicato.")
 	elseif cl == 751 then
-		cw('y',"Something easy to digest, I suppose.")
+		cw('y',"Qualcosa di facile da digerire, immagino.")
 	elseif cl == 752 then
-		cw('mc',"Are you into ghosts, Yuri?")
+		cw('mc',"Ti piacciono i fantasmi, Yuri?")
 	elseif cl == 753 then
 		updateYuri('1','m')
 		cw('y',"Huhu.")
 	elseif cl == 754 then
-		cw('y',"Actually, the story isn\'t about a ghost at all, "..player..".")
+		cw('y',"In realtà, la storia non parla affatto di un fantasma, "..player..".")
 	elseif cl == 755 then
-		cw('mc',"Really?")
+		cw('mc',"Davvero?")
 	elseif cl == 756 then
-		cw('mc',"I must have totally missed the point...")
+		cw('mc',"Devo aver proprio mancato il punto...")
 	elseif cl == 757 then
 		updateYuri('1','u')
-		cw('y',"Well, I suppose you did only glance over it, after all...")
+		cw('y',"Beh, immagino che tu l'abbia solo scorsa, dopotutto...")
 	elseif cl == 758 then
-		cw('y',"But remember that poets often express their own thoughts, feelings, and experiences in their work.")
+		cw('y',"Ma ricorda che i poeti spesso esprimono nelle loro opere i propri pensieri, sentimenti ed esperienze.")
 	elseif cl == 759 then
 		updateYuri('1','a')
-		cw('y',"They usually do more than tell a simple story, or paint a picture.")
+		cw('y',"Di solito fanno più che raccontare una semplice storia, o dipingere un'immagine.")
 	elseif cl == 760 then
-		cw('y',"In this case, perhaps the subject of the poem is only being symbolically compared to a ghost.")
+		cw('y',"In questo caso, forse il soggetto della poesia viene solo paragonato simbolicamente a un fantasma.")
 	elseif cl == 761 then
 		updateYuri('2','l')
-		cw('y',"Lingering in her last remaining place of comfort, unable to let go of the past.")
+		cw('y',"Che si attarda nel suo ultimo luogo di conforto rimasto, incapace di lasciarsi il passato alle spalle.")
 	elseif cl == 762 then
-		cw('y',"And soon to be left with nothing...")
+		cw('y',"E presto destinata a restare senza nulla...")
 	elseif cl == 763 then
-		cw('mc',"...That\'s a lot more solemn, putting it that way.")
+		cw('mc',"...Detta così è molto più solenne.")
 	elseif cl == 764 then
-		cw('mc',"I hadn\'t even thought of that...")
+		cw('mc',"Non ci avevo nemmeno pensato...")
 	elseif cl == 765 then
-		cw('mc',"That\'s impressive.")
+		cw('mc',"È impressionante.")
 	elseif cl >= 766 then
 		if poemopinion == "good" then
 			if cl == 766 then
 				updateYuri('2','f')
 				cw('y',"Eh?")
 			elseif cl == 767 then
-				cw('y',"I-It\'s nothing, really!")
+				cw('y',"N-Non è niente, davvero!")
 			elseif cl == 768 then
-				cw('y',"Yours was impressive too, so...")
+				cw('y',"Anche la tua era impressionante, quindi...")
 			elseif cl == 769 then
-				cw('mc',"Nah...")
+				cw('mc',"Ma no...")
 			elseif cl == 770 then
-				cw('mc',"If anything, I could probably learn a thing or two from you.")
+				cw('mc',"Se mai, probabilmente potrei imparare un paio di cose da te.")
 			elseif cl == 771 then
 				updateYuri('3','a')
-				cw('y',"...You think so?")
+				cw('y',"...Lo pensi davvero?")
 			elseif cl == 772 then
-				cw('mc',"Yeah, of course.")
+				cw('mc',"Sì, certo.")
 			elseif cl == 773 then
 				cw('y',"Ah...")
 			elseif cl == 774 then
 				updateYuri('2','s')
-				cw('y',"You know...")
+				cw('y',"Sai...")
 			elseif cl == 775 then
-				cw('y',"I was really nervous about doing all this.")
+				cw('y',"Ero davvero nervosa all'idea di fare tutto questo.")
 			elseif cl == 776 then
-				cw('y',"But in the end, I enjoyed it.")
+				cw('y',"Ma alla fine mi è piaciuto.")
 			elseif cl == 777 then
-				cw('y',"I\'m going to keep doing my best for you, "..player..".")
+				cw('y',"Continuerò a dare il meglio di me per te, "..player..".")
 			elseif cl == 778 then
 				cw('mc',"Ah...")
 			elseif cl == 779 then
-				cw('mc',"Me too.")
+				cw('mc',"Anche a me.")
 			elseif cl == 780 then
 				poemfinish('y')
 			end
 		else
 			if cl == 766 then
 				updateYuri('1','u')
-				cw('y',"It\'s nothing, really...")
+				cw('y',"Non è niente, davvero...")
 			elseif cl == 767 then
-				cw('y',"Well...it makes me happy that you think that.")
+				cw('y',"Beh... mi rende felice che tu lo pensi.")
 			elseif cl == 768 then
 				updateYuri('1','a')
-				cw('y',"Just remember that it won\'t be long before you pick up on these things, too.")
+				cw('y',"Ricorda solo che non passerà molto prima che anche tu inizi a notare queste cose.")
 			elseif cl == 769 then
-				cw('mc',"Yeah, maybe you\'re right.")
+				cw('mc',"Sì, forse hai ragione.")
 			elseif cl == 770 then
-				cw('mc',"I guess I\'ll have to keep trying.")
+				cw('mc',"Immagino che dovrò continuare a provarci.")
 			elseif cl == 771 then
-				cw('y',"I\'m counting on you.")
+				cw('y',"Conto su di te.")
 			elseif cl == 772 then
 				poemfinish('y')
 			end
@@ -446,81 +446,81 @@ function ch1_y_good()
 		updateYuri('1','e')
 		cw('y',"...")
 	elseif cl == 671 then
-		cw('bl',"As Yuri reads the poem, I notice her eyes lighten.")
+		cw('bl',"Mentre Yuri legge la poesia, noto che i suoi occhi si illuminano.")
 	elseif cl == 672 then
 		updateYuri('2','f')
-		cw('y',"...Exceptional.")
+		cw('y',"...Eccezionale.")
 	elseif cl == 673 then
-		cw('mc',"Eh? What was that?")
+		cw('mc',"Eh? Cosa hai detto?")
 	elseif cl == 674 then
 		cw('y',"...?")
 	elseif cl == 675 then
 		updateYuri('1','n')
-		cw('y',"D-Did I say that out loud...?")
+		cw('y',"L-L'ho detto ad alta voce...?")
 	elseif cl == 676 then
-		cw('bl',"Yuri first covers her mouth, but then ends up covering her whole face.")
+		cw('bl',"Yuri prima si copre la bocca, ma poi finisce per coprirsi tutto il viso.")
 	elseif cl == 677 then
 		updateYuri('4','c2')
-		cw('y',"I...!")
+		cw('y',"Io...!")
 	elseif cl == 678 then
 		cw('y',"Uu...")
 	elseif cl == 679 then
-		cw('y',"(He\'s going to hate me...)")
+		cw('y',"(Mi odierà...)")
 	elseif cl == 680 then
-		cw('mc',"Um...")
+		cw('mc',"Ehm...")
 	elseif cl == 681 then
-		cw('mc',"You really didn\'t do anything wrong, Yuri...")
+		cw('mc',"Non hai fatto davvero niente di sbagliato, Yuri...")
 	elseif cl == 682 then
 		updateYuri('4','a2')
 		cw('y',"Eh...?")
 	elseif cl == 683 then
-		cw('y',"That\'s...")
+		cw('y',"Questo è...")
 	elseif cl == 684 then
 		updateYuri('2','q')
-		cw('y',"I-I guess you\'re right...")
+		cw('y',"C-Credo che tu abbia ragione...")
 	elseif cl == 685 then
-		cw('y',"What am I getting so nervous for?")
+		cw('y',"Perché mi sto innervosendo così tanto?")
 	elseif cl == 686 then
 		cw('y',"A-Ahaha...")
 	elseif cl == 687 then
 		updateYuri('2','l')
-		cw('bl',"Yuri takes a breath.")
+		cw('bl',"Yuri fa un respiro profondo.")
 	elseif cl == 688 then
-		cw('y',"So...")
+		cw('y',"Allora...")
 	elseif cl == 689 then
 		updateYuri('1','a')
-		cw('y',"What kind of writing experience do you have?")
+		cw('y',"Che esperienza hai con la scrittura?")
 	elseif cl == 690 then
-		cw('y',"Your use of imagery and metaphors indicates you\'ve written a lot of poetry before.")
+		cw('y',"Il tuo uso di immagini e metafore indica che hai già scritto molte poesie.")
 	elseif cl == 691 then
-		cw('mc',"Really...?")
+		cw('mc',"Davvero...?")
 	elseif cl == 692 then
-		cw('mc',"Wow, that\'s a huge compliment coming from you.")
+		cw('mc',"Wow, è un complimento enorme detto da te.")
 	elseif cl == 693 then
-		cw('mc',"This is actually my first time, really.")
+		cw('mc',"In realtà è davvero la mia prima volta.")
 	elseif cl == 694 then
 		updateYuri('1','e')
-		cw('y',"Huh...?")
+		cw('y',"Eh...?")
 	elseif cl == 695 then
-		cw('bl',"Yuri stares at me blankly, then looks at my poem again.")
+		cw('bl',"Yuri mi fissa con aria vuota, poi guarda di nuovo la mia poesia.")
 	elseif cl == 696 then
 		updateYuri('2','h')
 		cw('y',"...")
 	elseif cl == 697 then
-		cw('y',"...Well, I know that!")
+		cw('y',"...Beh, lo so!")
 	elseif cl == 698 then
-		cw('y',"I just meant...u-um...")
+		cw('y',"Volevo solo dire... e-ehm...")
 	elseif cl == 699 then
-		cw('bl',"Yuri trails off, unable to find an excuse.")
+		cw('bl',"Yuri si interrompe, incapace di trovare una scusa.")
 	elseif cl == 700 then
-		cw('bl',"She traces her finger along the words in the poem, as if breaking it down more thoroughly.")
+		cw('bl',"Segue con il dito le parole della poesia, come se la stesse analizzando più a fondo.")
 	elseif cl == 701 then
 		updateYuri('2','l')
-		cw('y',"...Yeah.")
+		cw('y',"...Sì.")
 	elseif cl == 702 then
-		cw('y',"Okay.")
+		cw('y',"Va bene.")
 	elseif cl == 703 then
-		cw('y',"This is the reason I was able to tell.")
+		cw('y',"Ecco perché sono riuscita a capirlo.")
 	elseif cl >= 704 then 
 		ch1_y_shared()
 	end
@@ -534,72 +534,72 @@ function ch1_n_end()
 	elseif cl == 706 then
 		poem_disable()
 		updateNatsuki('2','q')
-		cw('n',"Yeah...")
+		cw('n',"Sì...")
 	elseif cl == 707 then
-		cw('n',"I told you that you weren\'t gonna like it.")
+		cw('n',"Te l'avevo detto che non ti sarebbe piaciuta.")
 	elseif cl == 708 then
-		cw('mc',"I like it.")
+		cw('mc',"Mi piace.")
 	elseif cl == 709 then
 		updateNatsuki('2','h')
-		cw('n',"What?")
+		cw('n',"Cosa?")
 	elseif cl == 710 then
-		cw('n',"Just be honest!")
+		cw('n',"Sii onesto!")
 	elseif cl == 711 then
-		cw('mc',"I am.")
+		cw('mc',"Lo sono.")
 	elseif cl == 712 then
-		cw('mc',"Why are you so convinced that I wouldn\'t like it?")
+		cw('mc',"Perché sei così convinta che non mi sarebbe piaciuta?")
 	elseif cl == 713 then
 		updateNatsuki('5','w')
-		cw('n',"Well--")
+		cw('n',"Beh--")
 	elseif cl == 714 then
-		cw('n',"Because!")
+		cw('n',"Perché!")
 	elseif cl == 715 then
-		cw('n',"Everyone in high school thinks that writing has to be all sophisticated and stuff...")
+		cw('n',"Tutti alle superiori pensano che la scrittura debba essere tutta sofisticata e cose del genere...")
 	elseif cl == 716 then
 		updateNatsuki('2','q')
-		cw('n',"So people don\'t even take my writing seriously.")
+		cw('n',"Così la gente non prende nemmeno sul serio quello che scrivo.")
 	elseif cl == 717 then
-		cw('mc',"But isn\'t the point of poems for people to express themselves?")
+		cw('mc',"Ma lo scopo delle poesie non è che le persone esprimano se stesse?")
 	elseif cl == 718 then
-		cw('mc',"Your writing style wouldn\'t make your message any less valid.")
+		cw('mc',"Il tuo stile di scrittura non renderebbe il tuo messaggio meno valido.")
 	elseif cl == 719 then
 		updateNatsuki('1','k')
-		cw('n',"Yes! Exactly!")
+		cw('n',"Sì! Esatto!")
 	elseif cl == 720 then
-		cw('n',"I like when it\'s easy to read, but it hits you hard.")
+		cw('n',"Mi piace quando è facile da leggere, ma ti colpisce forte.")
 	elseif cl == 721 then
 		updateNatsuki('1','c')
-		cw('n',"Like in this poem.")
+		cw('n',"Come in questa poesia.")
 	elseif cl == 722 then
-		cw('n',"Seeing everyone around you do great things can be really disheartening...")
+		cw('n',"Vedere tutti intorno a te fare grandi cose può essere davvero scoraggiante...")
 	elseif cl == 723 then
-		cw('n',"So I decided to write about it.")
+		cw('n',"Quindi ho deciso di scriverci su.")
 	elseif cl == 724 then
-		cw('mc',"Yeah, I understand.")
+		cw('mc',"Sì, capisco.")
 	elseif cl == 725 then
 		updateNatsuki('2','a')
-		cw('n',"But the other nice thing about simple writing is that it puts more weight on the wordplay.")
+		cw('n',"Ma l'altra cosa bella della scrittura semplice è che dà più peso ai giochi di parole.")
 	elseif cl == 726 then
-		cw('n',"Like I set up for a rhyme at the end, but then made it fall flat on purpose.")
+		cw('n',"Come quando ho preparato una rima alla fine, ma poi l'ho fatta cadere apposta.")
 	elseif cl == 727 then
-		cw('n',"It helps bring out the feeling in the last line.")
+		cw('n',"Aiuta a far emergere l'emozione nell'ultimo verso.")
 	elseif cl == 728 then
-		cw('mc',"So you did...")
+		cw('mc',"Quindi l'hai fatto apposta...")
 	elseif cl == 729 then
-		cw('mc',"I guess more went into it than I realized.")
+		cw('mc',"Immagino che ci fosse più lavoro di quanto pensassi.")
 	elseif cl == 730 then
 		updateNatsuki('4','y')
-		cw('n',"That\'s what it means to be a pro!")
+		cw('n',"È questo che significa essere una professionista!")
 	elseif cl == 731 then
-		cw('n',"I\'m glad you learned something.")
+		cw('n',"Sono contenta che tu abbia imparato qualcosa.")
 	elseif cl == 732 then
-		cw('n',"Didn\'t expect that from the youngest one here, did you?")
+		cw('n',"Non te lo aspettavi dalla più giovane qui dentro, vero?")
 	elseif cl == 733 then
-		cw('mc',"Yeah...guess not.")
+		cw('mc',"Sì... immagino di no.")
 	elseif cl == 734 then
-		cw('bl',"I decide to humor her with that last comment.")
+		cw('bl',"Decido di darle corda su quest'ultimo commento.")
 	elseif cl == 735 then
-		cw('bl',"I don\'t really care how old everyone is, but if Natsuki is feeling proud then I won\'t take that away from her.")
+		cw('bl',"Non mi importa davvero di quanti anni abbiano tutti, ma se Natsuki si sente orgogliosa non voglio toglierglielo.")
 	elseif cl == 736 then
 		poemfinish('n')
 	end
@@ -620,51 +620,51 @@ function ch1_n_bad()
 	elseif cl == 672 then
 		audioUpdate('5')
 		updateNatsuki('2','b')
-		cw('n',player..", if you\'re not going to take this club seriously then go home.")
+		cw('n',player..", se non hai intenzione di prendere sul serio questo club, allora torna a casa.")
 	elseif cl == 673 then
-		cw('mc',"W-What??")
+		cw('mc',"C-Cosa??")
 	elseif cl == 674 then
-		cw('mc',"Harsh...")
+		cw('mc',"Che dura...")
 	elseif cl == 675 then
 		updateNatsuki('4','2c')
-		cw('n',"What, you expect me to believe that you actually put effort into this?")
+		cw('n',"Cosa, ti aspetti che creda che ci hai davvero messo impegno?")
 	elseif cl == 676 then
-		cw('n',"Do you think I\'m stupid?")
+		cw('n',"Pensi che io sia stupida?")
 	elseif cl == 677 then
-		cw('mc',"I\'m not a writer!")
+		cw('mc',"Non sono uno scrittore!")
 	elseif cl == 678 then
-		cw('mc',"Maybe it\'s not very good, but yeah, I did put in effort.")
+		cw('mc',"Magari non è granché, ma sì, ci ho messo impegno.")
 	elseif cl == 679 then
-		cw('mc',"We all start somewhere, right?")
+		cw('mc',"Tutti iniziamo da qualche parte, no?")
 	elseif cl == 680 then
-		cw('mc',"If you\'re still proud of the first poem you ever wrote, then I\'d like to read it.")
+		cw('mc',"Se sei ancora orgogliosa della prima poesia che hai scritto, mi piacerebbe leggerla.")
 	elseif cl == 681 then
 		updateNatsuki('1','o')
 		cw('n',"!!")
 	elseif cl == 682 then
-		cw('mc',"Painful to think about?")
+		cw('mc',"Fa male anche solo pensarci?")
 	elseif cl == 683 then
 		updateNatsuki('1','r')
 		cw('n',"...")
 	elseif cl == 684 then
 		updateNatsuki('4','q')
-		cw('n',"Fine.")
+		cw('n',"Va bene.")
 	elseif cl == 685 then
-		cw('n',"Well, sorry.")
+		cw('n',"Beh, scusa.")
 	elseif cl == 686 then
 		updateNatsuki('4','c')
-		cw('n',"You\'ll get better, anyway.")
+		cw('n',"Comunque migliorerai.")
 	elseif cl == 687 then
-		cw('n',"I\'d tell you what to improve, but you\'re better off just trying again.")
+		cw('n',"Ti direi cosa migliorare, ma faresti meglio a riprovarci e basta.")
 	elseif cl == 688 then
-		cw('mc',"Fair enough...")
+		cw('mc',"Mi sembra giusto...")
 	elseif cl == 689 then
-		cw('mc',"Well, to each their own, I guess.")
+		cw('mc',"Beh, a ognuno il suo, immagino.")
 	elseif cl == 690 then
 		updateNatsuki('4','q')
-		cw('n',"Anyway, I guess I gotta share mine now...")
+		cw('n',"Comunque, immagino di dover condividere la mia adesso...")
 	elseif cl == 691 then
-		cw('n',"Knowing you, you\'ll probably think it\'s stupid.")
+		cw('n',"Conoscendoti, probabilmente penserai che è stupida.")
 	elseif cl >= 692 then
 		ch1_n_end()
 	end
@@ -677,32 +677,32 @@ function ch1_n_med()
 		cw('mc',"...?")
 	elseif cl == 672 then 
 		updateNatsuki('2','k')
-		cw('n',"...Well, it\'s about what I expected from someone like you.")
+		cw('n',"...Beh, è più o meno quello che mi aspettavo da uno come te.")
 	elseif cl == 673 then 
-		cw('mc',"That\'s a little blunt...")
+		cw('mc',"È un po' brusco...")
 	elseif cl == 674 then 
 		updateNatsuki('2','c')
-		cw('n',"Well, excuse me.")
+		cw('n',"Beh, scusami tanto.")
 	elseif cl == 675 then 
-		cw('n',"It\'s not like I said it was bad.")
+		cw('n',"Non è che abbia detto che faceva schifo.")
 	elseif cl == 676 then 
-		cw('n',"It just didn\'t evoke any emotions.")
+		cw('n',"Semplicemente non mi ha trasmesso nessuna emozione.")
 	elseif cl == 677 then
-		cw('mc',"So basically, it\'s not cute enough for your tastes?")
+		cw('mc',"Quindi in pratica non è abbastanza carina per i tuoi gusti?")
 	elseif cl == 678 then
 		updateNatsuki('4','f')
-		cw('n',"Do you want to get smacked?")
+		cw('n',"Vuoi prendere uno schiaffo?")
 	elseif cl == 679 then
-		cw('mc',"I\'ll pass...")
+		cw('mc',"Passo...")
 	elseif cl == 680 then
 		updateNatsuki('2','2b')
 		cw('n',"Sigh...")
 	elseif cl == 681 then 
 		updateNatsuki('2','c')
-		cw('n',"Well anyway, I guess I need to show you mine.")
+		cw('n',"Beh, comunque, immagino di doverti mostrare la mia.")
 	elseif cl == 682 then 
 		updateNatsuki('4','q')
-		cw('n',"Not that you\'ll like it.")
+		cw('n',"Non che ti piacerà.")
 	elseif cl >= 683 then
 		ch1_n_end()
 	end
@@ -715,77 +715,77 @@ function ch1_n_good()
 		cw('mc',"...?")
 	elseif cl == 672 then
 		updateNatsuki('1','t')
-		cw('n',"...Okay, well let\'s start with the things I don\'t like!")
+		cw('n',"...Va bene, cominciamo dalle cose che non mi piacciono!")
 	elseif cl == 673 then
-		cw('n',"First of all, um...")
+		cw('n',"Prima di tutto, ehm...")
 	elseif cl == 674 then
 		cw('mc',"...")
 	elseif cl == 675 then
-		cw('bl',"Natsuki re-reads my poem.")
+		cw('bl',"Natsuki rilegge la mia poesia.")
 	elseif cl == 676 then
 		updateNatsuki('4','c')
-		cw('n',"N-never mind. I don\'t feel like giving you my opinion.")
+		cw('n',"L-Lascia perdere. Non ho voglia di darti la mia opinione.")
 	elseif cl == 677 then
-		cw('mc',"Eh? Then what\'s the point of sharing in the first place?")
+		cw('mc',"Eh? E allora che senso ha condividerle?")
 	elseif cl == 678 then
-		cw('mc',"I wrote this when I could have been doing other things.")
+		cw('mc',"Ho scritto questa invece di fare altre cose.")
 	elseif cl == 679 then
 		updateNatsuki('4','r')
 		cw('n',"Uu...")
 	elseif cl == 680 then
-		cw('mc',"In fact, remember how I said I wanted to read your poems?")
+		cw('mc',"Infatti, ricordi quando ho detto che volevo leggere le tue poesie?")
 	elseif cl == 681 then
-		cw('mc',"That\'s what I had in mind when writing this.")
+		cw('mc',"È quello che avevo in mente mentre la scrivevo.")
 	elseif cl == 682 then
-		cw('mc',"I want to help you feel comfortable enough to share yours.")
+		cw('mc',"Voglio aiutarti a sentirti abbastanza a tuo agio da condividere le tue.")
 	elseif cl == 683 then
-		cw('mc',"Like Monika said.")
+		cw('mc',"Come ha detto Monika.")
 	elseif cl == 684 then
 		updateNatsuki('4','x')
 		cw('n',"Uuuu...!")
 	elseif cl == 685 then
 		updateNatsuki('1','h')
-		cw('n',"Well I would be more comfortable sharing my poem if yours was really bad!")
+		cw('n',"Beh, mi sentirei più a mio agio a condividere la mia poesia se la tua facesse davvero schifo!")
 	elseif cl == 686 then
 		updateNatsuki('1','w')
-		cw('n',"You were supposed to show me some dumb poem and make me go 'Hah, well it's not that great but let me show you what real literature looks like!'")
+		cw('n',"Dovevi mostrarmi una poesia stupida e farmi dire «Ah, beh, non è granché, ma lascia che ti mostri cos'è la vera letteratura!»")
 	elseif cl == 687 then
 		updateNatsuki('1','h')
-		cw('n',"And you went and ruined it!")
+		cw('n',"E tu sei andato e hai rovinato tutto!")
 	elseif cl == 688 then
-		cw('n',"I hope you\'re happy!")
+		cw('n',"Spero che tu sia contento!")
 	elseif cl == 689 then
 		cw('mc',"...")
 	elseif cl == 690 then
-		cw('mc',"...So, in other words, you\'re saying you liked it?")
+		cw('mc',"...Quindi, in altre parole, stai dicendo che ti è piaciuta?")
 	elseif cl == 691 then
 		updateNatsuki('1','o')
 		cw('n',"Urk--")
 	elseif cl == 692 then
-		cw('bl',"Natsuki\'s retort gets caught in her throat.")
+		cw('bl',"La replica di Natsuki le si blocca in gola.")
 	elseif cl == 693 then
 		updateNatsuki('1','x')
-		cw('n',"Uuuuuuuuu...You\'re so...!")
+		cw('n',"Uuuuuuuuu... Sei così...!")
 	elseif cl == 694 then
-		cw('n',"You just...you...don\'t understand anything, do you?")
+		cw('n',"Tu semplicemente... tu... non capisci niente, vero?")
 	elseif cl == 695 then
 		updateNatsuki('5','q')
-		cw('n',"I already told you that, you don\'t have to go announcing it to the world like you\'re all self-important!")
+		cw('n',"Te l'avevo già detto, non devi andare ad annunciarlo al mondo come se fossi chissà chi!")
 	elseif cl == 696 then
-		cw('mc',"Pretty sure you never actually said that...")
+		cw('mc',"Sono abbastanza sicuro che non l'hai mai detto davvero...")
 	elseif cl == 697 then
-		cw('bl',"I say that mostly to myself.")
+		cw('bl',"Lo dico più che altro a me stesso.")
 	elseif cl == 698 then
-		cw('bl',"Natsuki must really hate me or something.")
+		cw('bl',"Natsuki deve davvero odiarmi o qualcosa del genere.")
 	elseif cl == 699 then
-		cw('bl',"I can\'t figure out if it\'s a win or a loss that she liked my poem.")
+		cw('bl',"Non riesco a capire se il fatto che la mia poesia le sia piaciuta sia una vittoria o una sconfitta.")
 	elseif cl == 700 then
-		cw('mc',"In any case... You still need to show me yours, right?")
+		cw('mc',"In ogni caso... Devi ancora mostrarmi la tua, giusto?")
 	elseif cl == 701 then
 		updateNatsuki('5','s')
-		cw('n',"Gr... Fine, I guess.")
+		cw('n',"Gr... Va bene, immagino.")
 	elseif cl == 702 then
-		cw('n',"Only because Monika will make me if I don\'t.")
+		cw('n',"Solo perché Monika me lo farà fare se non lo faccio io.")
 	elseif cl >= 703 then
 		ch1_n_end()
 	end
@@ -797,66 +797,66 @@ function ch1_m_end2()
 	elseif cl == 750 then
 		poem_disable()
 		updateMonika('1','a')
-		cw('m',"So...what do you think?")
+		cw('m',"Allora... cosa ne pensi?")
 	elseif cl == 751 then
-		cw('mc',"Hmm...it's very...freeform, if that's what you call it.")
+		cw('mc',"Hmm... è molto... libera, se è così che si chiama.")
 	elseif cl == 752 then
-		cw('mc',"Sorry, I'm not really the right person to ask for feedback...")
+		cw('mc',"Scusa, non sono davvero la persona giusta a cui chiedere un parere...")
 	elseif cl == 753 then
 		updateMonika('2','e')
-		cw('m',"Ahaha. It's okay.")
+		cw('m',"Ahaha. Non fa niente.")
 	elseif cl == 754 then
 		updateMonika('2','b')
-		cw('m',"Yeah, that kind of style has gotten pretty popular nowadays.")
+		cw('m',"Sì, quel tipo di stile è diventato piuttosto popolare ultimamente.")
 	elseif cl == 755 then
-		cw('m',"That is, a lot of poems have been putting emphasis on the timing between words and lines.")
+		cw('m',"Cioè, molte poesie stanno dando importanza ai tempi tra le parole e i versi.")
 	elseif cl == 756 then
 		updateMonika('2','a')
-		cw('m',"When performed out loud, it can be really powerful.")
+		cw('m',"Quando viene recitata ad alta voce, può essere davvero potente.")
 	elseif cl == 757 then
-		cw('mc',"What was the inspiration behind this one?")
+		cw('mc',"Qual è stata l'ispirazione per questa?")
 	elseif cl == 758 then
 		cw('m',"Ah...")
 	elseif cl == 759 then
 		updateMonika('3','d')
-		cw('m',"Well, I'm not sure if I know how to put it...")
+		cw('m',"Beh, non sono sicura di sapere come spiegarlo...")
 	elseif cl == 760 then
 		updateMonika('3','a')
-		cw('m',"I guess you could say that I had some kind of epiphany recently.")
+		cw('m',"Immagino si possa dire che di recente ho avuto una specie di epifania.")
 	elseif cl == 761 then
-		cw('m',"It's been influencing my poems a bit.")
+		cw('m',"Sta influenzando un po' le mie poesie.")
 	elseif cl == 762 then
-		cw('mc',"An epiphany?")
+		cw('mc',"Un'epifania?")
 	elseif cl == 763 then
 		updateMonika('1','a')
-		cw('m',"Yeah...something like that.")
+		cw('m',"Sì... qualcosa del genere.")
 	elseif cl == 764 then
-		cw('m',"I'm kind of nervous to talk about deep stuff like that, because it's kind of coming on strongly...")
+		cw('m',"Sono un po' nervosa all'idea di parlare di cose così profonde, perché è un po' come esporsi troppo...")
 	elseif cl == 765 then
-		cw('m',"Maybe after everyone is better friends with each other.")
+		cw('m',"Magari quando saremo tutti più amici tra di noi.")
 	elseif cl == 766 then
 		updateMonika('1','j')
-		cw('m',"Anyway...")
+		cw('m',"Comunque...")
 	elseif cl == 767 then
 		updateMonika('3','b')
-		cw('m',"Here's Monika's Writing Tip of the Day!")
+		cw('m',"Ecco il Consiglio di Scrittura del Giorno di Monika!")
 	elseif cl == 768 then
-		cw('m',"Sometimes when you're writing a poem - or a story - your brain gets too fixated on a specific point...")
+		cw('m',"A volte, quando stai scrivendo una poesia - o una storia - il tuo cervello si fissa troppo su un punto preciso...")
 	elseif cl == 769 then
-		cw('m',"If you try so hard to make it perfect, then you'll never make any progress.")
+		cw('m',"Se cerchi così tanto di renderla perfetta, non farai mai progressi.")
 	elseif cl == 770 then
-		cw('m',"Just force yourself to get something down on the paper, and tidy it up later!")
+		cw('m',"Costringiti semplicemente a mettere qualcosa sulla carta, e sistemalo più tardi!")
 	elseif cl == 771 then
-		cw('m',"Another way to think about it is this:")
+		cw('m',"Un altro modo di vederla è questo:")
 	elseif cl == 772 then
-		cw('m',"If you keep your pen in the same spot for too long, you'll just get a big dark puddle of ink.")
+		cw('m',"Se tieni la penna nello stesso punto per troppo tempo, otterrai solo una grande pozza scura d'inchiostro.")
 	elseif cl == 773 then
-		cw('m',"So just move your hand, and go with the flow!")
+		cw('m',"Quindi muovi la mano, e lasciati trasportare!")
 	elseif cl == 774 then
 		updateMonika('3','k')
-		cw('m',"...That's my advice for today!")
+		cw('m',"...Questo è il mio consiglio per oggi!")
 	elseif cl == 775 then
-		cw('m',"Thanks for listening~")
+		cw('m',"Grazie per avermi ascoltata~")
 	elseif cl == 776 then
 		poemfinish('m')
 	end

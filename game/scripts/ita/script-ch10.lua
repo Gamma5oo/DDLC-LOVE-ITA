@@ -10,17 +10,17 @@ function ch10script()
 		audioUpdate('2g')
 		cw(s_name,gtext)
 	elseif cl == 2 then
-		bl "Vedo una ragazza fastidiosa che corre verso di me da lontano, agitando le braccia in aria come se fosse completamente ignara dell'attenzione che potrebbe attirare su di sé."
+		bl "Vedo una ragazza fastidiosa che corre verso di me da lontano, agitando le braccia in aria come se non si accorgesse affatto dell'attenzione che attira su di sé."
 	elseif cl == 3 then
-		cw('bl',"Quella ragazza è "..s_name..", la mia vicina e amica fin da quando eravamo bambini.")
+		cw('bl',"Quella ragazza è "..s_name..", la mia vicina e buona amica fin da quando eravamo bambini.")
 	elseif cl == 4 then
-		bl "Sai, il tipo di amico che non ti saresti mai aspettato di fare oggi, ma che funziona solo perché ci conosciamo da così tanto tempo?"
+		bl "Sai, il tipo di amica che oggi non ti vedresti mai a farti, ma che funziona perché vi conoscete da così tanto tempo?"
 	elseif cl == 5 then
-		bl "Un tempo camminavamo insieme a scuola in giorni come questo, ma a partire dalle scuole superiori lei iniziò a dormire sempre più tardi e io mi stancavo di aspettare."
+		bl "Un tempo andavamo a scuola insieme a piedi in giorni come questo, ma dall'inizio delle superiori lei ha cominciato a svegliarsi sempre più tardi, e io mi sono stancato di aspettarla."
 	elseif cl == 6 then
-		bl "Ma se lei vuole inseguirmi in questo modo, mi sento quasi meglio a scappare via."
+		bl "Ma se deve inseguirmi così, quasi farei meglio a scappare."
 	elseif cl == 7 then
-		cw('bl',"Tuttavia, sospiro e mi fermo davanti al semaforo e lascio che "..s_name.." mi raggiunga.")
+		cw('bl',"Eppure sospiro, mi fermo davanti alle strisce pedonali e lascio che "..s_name.." mi raggiunga.")
 		event_init('s_glitch')
 	elseif cl == 8 then
 		if gs == 0 then

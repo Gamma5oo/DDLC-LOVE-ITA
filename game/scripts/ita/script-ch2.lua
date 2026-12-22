@@ -25,13 +25,13 @@ function ch2script()
 		updateSayori('1','q')
 		cw('s',"Ehehe~")
 	elseif cl == 1156 then
-		cw('s',"Sono semplicemente ancora abituata al fatto che tu sia nel club, è tutto.")
+		cw('s',"È solo che non sono ancora abituata ad averti nel club, tutto qui.")
 	elseif cl == 1157 then
-		cw('mc',"Vedo...")
+		cw('mc',"Capisco...")
 	elseif cl == 1158 then
-		cw('mc',"...È una cosa piuttosto semplice da cui ti metti di buon umore.")
+		cw('mc',"...Basta così poco per metterti di buon umore?")
 	elseif cl == 1159 then
-		cw('mc',"Ma suppongo che con te siano sempre le cose semplici, comunque.")
+		cw('mc',"Ma con te sono sempre le cose semplici, immagino.")
 	elseif cl == 1160 then
 		updateSayori('1','d')
 		cw('s',"A proposito...")
@@ -43,7 +43,7 @@ function ch2script()
 		cw('mc',"No, grazie.")
 	elseif cl == 1164 then
 		updateSayori('4','h')
-		cw('s',"Eh?")
+		cw('s',"Eh??")
 	elseif cl == 1165 then
 		cw('s',"T-Non è da te per niente!!")
 	elseif cl == 1166 then
@@ -54,7 +54,7 @@ function ch2script()
 		updateSayori('4','l')
 		cw('s',"E-Eh?")
 	elseif cl == 1169 then
-		cw('s',"Perché... tutti di colpo?")
+		cw('s',"Perché... così all'improvviso?")
 	elseif cl == 1170 then
 		cw('mc',"Nessun motivo, davvero.")
 	elseif cl == 1171 then
@@ -63,20 +63,20 @@ function ch2script()
 		updateSayori('1','l')
 		cw('s',"A-Ah...")
 	elseif cl == 1173 then
-		cw('bl',"Sayori recupera nervosamente il portafoglio.")
+		cw('bl',"Sayori tira fuori nervosamente il portamonete.")
 	elseif cl == 1174 then
-		cw('bl',"Fatica con la fibura e riesce ad aprirlo.")
+		cw('bl',"Armeggia con la chiusura e riesce ad aprirlo.")
 	elseif cl == 1175 then
 		cw('bl',"Poi lo capovolge e lascia che il contenuto si sparga sulla scrivania.")
 	elseif cl == 1176 then
-		cw('bl',"Solo due piccole monete cadono fuori.")
+		cw('bl',"Cadono fuori solo due monetine.")
 	elseif cl == 1177 then
 		updateSayori('5a')
 		cw('s',"A-Ahaha...")
 	elseif cl == 1178 then
 		cw('mc',"Lo sapevo...")
 	elseif cl == 1179 then
-		cw('mc',"Ti vedo attraverso, Sayori.")
+		cw('mc',"Per me sei un libro aperto, Sayori.")
 	elseif cl == 1180 then
 		updateSayori('5c')
 		cw('s',"Non è giusto!")
@@ -85,11 +85,11 @@ function ch2script()
 	elseif cl == 1182 then
 		cw('mc',"È semplice.")
 	elseif cl == 1183 then
-		cw('mc',"Se avessi avuto abbastanza soldi fin dall'inizio, avresti comprato uno snack prima di venire al club.")
+		cw('mc',"Se avessi avuto abbastanza soldi fin dall'inizio, avresti comprato uno snack prima di venire in aula.")
 	elseif cl == 1184 then
 		cw('mc',"Quindi, o non hai fame e volevi una scusa per fare una passeggiata...")
 	elseif cl == 1185 then
-		cw('mc',"O avevi pianificato di dimenticare comoda che avevi speso tutti i tuoi soldi, così che io ti prestassi qualcosa!")
+		cw('mc',"Oppure avevi in mente di fare finta di aver speso tutti i soldi, così io te ne avrei prestati!")
 	elseif cl == 1186 then
 		cw('mc',"Ma c'è un'altra cosa...")
 	elseif cl == 1187 then
@@ -102,24 +102,24 @@ function ch2script()
 	elseif cl == 1190 then
 		cw('s',"Mi arrendo!")
 	elseif cl == 1191 then
-		cw('s',"Non farmi sentire in colpaoo!")
+		cw('s',"Non farmi sentire in colpaaa!")
 	elseif cl == 1192 then
 		cw('mc',"Se ti senti in colpa, significa che meriti di sentirti in colpa...")
 	elseif cl == 1193 then
 		updateYuri('1','c',200)
 		cw('y',"Ahaha.")
 	elseif cl == 1194 then
-		cw('bl',"Yuri ride improvvisamente.")
+		cw('bl',"Yuri si lascia sfuggire una risatina.")
 	elseif cl == 1195 then
 		updateSayori('4','g')
-		cw('bl',"Non mi ero accorta che stava ascoltando.")
+		cw('bl',"Non mi ero accorto che stesse ascoltando.")
 	elseif cl == 1196 then
 		cw('bl',"Il suo viso è dietro il libro, come sempre.")
 	elseif cl == 1197 then
 		updateYuri('3','n')
 		cw('y',"A-Ah!")
 	elseif cl == 1198 then
-		cw('y',"Non stavo ascoltando o niente--!")
+		cw('y',"Non stavo ascoltando né niente--!")
 	elseif cl == 1199 then
 		updateYuri('3','o')
 		cw('y',"Era solo... qualcosa nel mio libro...")
@@ -130,16 +130,16 @@ function ch2script()
 		cw('s',"Di' a "..player.." di prestarmi un po' di soldi...")
 	elseif cl == 1202 then
 		updateYuri('3','h')
-		cw('y',"Non--!")
+		cw('y',"Ma--!")
 	elseif cl == 1203 then
 		cw('y',"Non coinvoltermi in questo modo, Sayori...")
 	elseif cl == 1204 then
 		cw('y',"Comunque...")
 	elseif cl == 1205 then
 		updateYuri('1','k')
-		cw('y',"Dovresti comprare solo ciò che puoi permetterti responsabilmente...")
+		cw('y',"Dovresti comprare solo quello che puoi davvero permetterti...")
 	elseif cl == 1206 then
-		cw('y',"E francamente, dopo un piccolo scherzo come quello, la tua sofferenza è una giusta retribuzione.")
+		cw('y',"E francamente, dopo una marachella del genere, la tua sofferenza è una punizione più che giusta.")
 	elseif cl == 1207 then
 		updateSayori('1','b')
 		cw('mc',"...")
@@ -150,9 +150,9 @@ function ch2script()
 		cw('y',"Ho appena...")
 	elseif cl == 1210 then
 		updateYuri('4','c2')
-		cw('y',"N-Non volevo dirlo!!")
+		cw('y',"N-Non volevo dire quello!!")
 	elseif cl == 1211 then
-		cw('y',"Mi sono lasciata assorbire troppo dal libro...")
+		cw('y',"Mi ero lasciata assorbire troppo dal libro...")
 	elseif cl == 1212 then
 		cw('y',"Uu...")
 	elseif cl == 1213 then
@@ -167,7 +167,7 @@ function ch2script()
 		updateYuri('3','v')
 		cw('y',"È che...")
 	elseif cl == 1217 then
-		cw('y',"Non c'è modo che tu possa pensarlo...")
+		cw('y',"Impossibile che tu lo pensi davvero...")
 	elseif cl == 1218 then
 		updateSayori('1','x')
 		cw('s',"Avevi ragione, comunque...")
@@ -175,7 +175,7 @@ function ch2script()
 		cw('s',"Ho fatto qualcosa di sbagliato e ora devo accettare la rivoluzione.")
 	elseif cl == 1220 then
 		updateYuri('3','h')
-		cw('y',"Retribuzione...")
+		cw('y',"Punizione...")
 	elseif cl == 1221 then
 		updateSayori('1','l')
 		cw('s',"Quella!")
@@ -183,25 +183,25 @@ function ch2script()
 		cw('y',"Comunque, venendo da te, Sayori...")
 	elseif cl == 1223 then
 		updateYuri('1','a')
-		cw('y',"Suppongo che ci sia un po' di diavolo dentro ognuno di noi, non è così?")
+		cw('y',"Immagino che ci sia un piccolo diavolo in ognuno di noi, vero?")
 	elseif cl == 1224 then
 		updateSayori('1','q')
 		cw('s',"Ehehe...")
 	elseif cl == 1225 then
-		cw('mc',"Non lasciate che vi inganni.")
+		cw('mc',"Non lasciarti ingannare.")
 	elseif cl == 1226 then
 		cw('mc',"Sayori sa esattamente cosa sta facendo.")
 	elseif cl == 1227 then
-		cw('mc',"Dopotutto, vi ha detto che mi stava portando al club prima di dirmelo...")
+		cw('mc',"Dopotutto, ha detto a voi che mi avrebbe portato al club prima ancora di dirlo a me...")
 	elseif cl == 1228 then
 		updateSayori('1','h')
 		cw('s',"B-Però...!")
 	elseif cl == 1229 then
 		cw('s',"Non saresti venuto se non fosse stato per i cupcake...")
 	elseif cl == 1230 then
-		cw('s',"Così ho dovuto ingannare Natsuki per farli fare!")
+		cw('s',"Quindi ho dovuto convincere Natsuki con l'inganno a prepararli!")
 	elseif cl == 1231 then
-		cw('mc',"Dai, dami più credito di così, Sayori.")
+		cw('mc',"Dai, dammi un po' più di fiducia, Sayori.")
 	elseif cl == 1232 then
 		updateSayori('1','l')
 		cw('s',"Ehehe...")
@@ -213,42 +213,42 @@ function ch2script()
 		updateSayori('4','p')
 		cw('s',"Kyaa--!")
 	elseif cl == 1235 then
-		cw('bl',"Di punto bianco, qualcosa colpisce Sayori in faccia e rotola sulla scrivania.")
+		cw('bl',"Dal nulla, qualcosa colpisce Sayori in faccia e rotola sulla scrivania.")
 	elseif cl == 1236 then
 		updateSayori('4','j')
-		cw('s',"Ohi...")
+		cw('s',"Ahi...")
 	elseif cl == 1237 then
-		cw('s',"Cosa è stato--")
+		cw('s',"Che cos'era--")
 	elseif cl == 1238 then
 		updateSayori('4','n')
-		cw('s',"Eh?")
+		cw('s',"Eh??")
 	elseif cl == 1239 then
-		cw('s',"U-Una cookie!")
+		cw('s',"U-Un biscotto!")
 	elseif cl == 1240 then
-		cw('bl',"Dopo tutto, è una cookie gigante avvolta nella plastica.")
+		cw('bl',"In effetti è un biscotto gigante incartato nella plastica.")
 	elseif cl == 1241 then
 		cw('bl',"Sayori guarda intorno.")
 	elseif cl == 1242 then
 		updateSayori('4','m')
 		cw('s',"È-È un miracolo??")
 	elseif cl == 1243 then
-		cw('s',"È perché ho pagato la mia restituzione!")
+		cw('s',"È perché ho scontato la mia restituzione!")
 	elseif cl == 1244 then
-		cw('mc',"Retribuzione...")
+		cw('mc',"Punizione...")
 	elseif cl == 1245 then
 		updateSayori('4','n')
 		updateYuri('1','u')
-		cw('y',"In realtà, quella quasi funzionava...")
+		cw('y',"In realtà, quella quasi ci stava...")
 	elseif cl == 1246 then
 		updateNatsuki('3','z',-40)
 		cw('n',"Ahahaha!")
 	elseif cl == 1247 then
-		cw('n',"Stavo per dartelo.")
+		cw('n',"Volevo solo dartelo.")
 	elseif cl == 1248 then
 		updateNatsuki('3','d')
-		cw('n',"Ma poi ho sentito parlare dei cupcake.")
+		cw('n',"Ma poi ti ho sentita spifferare la storia dei cupcake.")
 	elseif cl == 1249 then
-		cw('n',"Era totalmente vale la pena vedere la tua reazione, però. Ahaha!")
+		cw('n',"Però ne è valsa assolutamente la pena, per la tua reazione. Ahaha!")
 	elseif cl == 1250 then
 		updateSayori('4','m')
 		cw('s',"N-Natsuki!")
@@ -258,14 +258,14 @@ function ch2script()
 		updateSayori('4','s')
 		cw('s',"Sono così felice...")
 	elseif cl == 1253 then
-		cw('bl',"Sayori abbraccia la cookie.")
+		cw('bl',"Sayori abbraccia il biscotto.")
 	elseif cl == 1254 then
-		cw('mc',"Che vuoi, mangiala pure...")
+		cw('mc',"Ma dai, mangialo e basta...")
 	elseif cl == 1255 then
-		cw('bl',"Sayori strappa rapidamente l'imballaggio e prende un grosso morso.")
+		cw('bl',"Sayori strappa in fretta l'involucro e dà un grosso morso.")
 	elseif cl == 1256 then
 		updateSayori('4','q')
-		cw('s',"Che buono...")
+		cw('s',"Bwuono...")
 	elseif cl == 1257 then
 		updateSayori('4','o')
 		cw('s',"Mmf--!")
@@ -278,66 +278,66 @@ function ch2script()
 		updateNatsuki('3','a')
 		cw('n',"Ehehe.")
 	elseif cl == 1261 then
-		cw('n',"State facendo molto per una sola cookie.")
+		cw('n',"Stai facendo un sacco di storie per un solo biscotto.")
 	elseif cl == 1262 then
-		cw('bl',"Natsuki prende un morso della sua cookie.")
+		cw('bl',"Natsuki dà un morso al suo biscotto.")
 	elseif cl == 1263 then
 		updateSayori('1','c')
-		cw('s',"Ah, la tua sembra davvero buona anche, Natsuki!")
+		cw('s',"Ah, anche il tuo sembra buonissimo, Natsuki!")
 	elseif cl == 1264 then
-		cw('s',"Posso provarla?")
+		cw('s',"Posso assaggiarlo?")
 	elseif cl == 1265 then
 		updateNatsuki('4','e')
-		cw('n',"Che vuoi...")
+		cw('n',"Uffa...")
 	elseif cl == 1266 then
-		cw('n',"I mendichi non possono scegliere!")
+		cw('n',"Chi chiede non può fare la schizzinosa!")
 	elseif cl == 1267 then
 		updateSayori('1','h')
-		cw('s',"Ma la tua è al cioccolato...")
+		cw('s',"Ma il tuo è al cioccolato...")
 	elseif cl == 1268 then
 		updateNatsuki('4','c')
-		cw('n',"Sì, perché pensi che ti ho dato quella lì?")
+		cw('n',"Già, secondo te perché ti ho dato quello?")
 	elseif cl == 1269 then
 		updateSayori('1','g')
 		cw('s',"Va bene...")
 	elseif cl == 1270 then
 		updateSayori('1','q')
-		cw('s',"Comunque, sono davvero felice che l'hai condivisa con me.")
+		cw('s',"Però sono davvero felice che tu l'abbia condiviso con me.")
 	elseif cl == 1271 then
 		cw('s',"Ehehe~")
 	elseif cl == 1272 then
 		updateSayori('1','q',15)
-		cw('bl',"Sayori esce dalla sua sedia e va dietro Natsuki, poi le avvolge le braccia intorno.")
+		cw('bl',"Sayori si alza dalla sedia, va dietro Natsuki e l'abbraccia.")
 	elseif cl == 1273 then
 		updateNatsuki('1','2c')
-		cw('n',"Ah-- Che vuoi...")
+		cw('n',"Ah-- Ma dai...")
 	elseif cl == 1274 then
-		cw('n',"Lo capisco, lo capisco.")
+		cw('n',"Ho capito, ho capito.")
 	elseif cl == 1275 then
-		cw('bl',"Cookie ancora in mano, Natsuki si alza per spingere Sayori via da lei.")
+		cw('bl',"Con il biscotto ancora in mano, Natsuki allunga una mano per staccarsi Sayori di dosso.")
 	elseif cl == 1276 then
 		updateSayori('1','m')
 		cw('s',"...Om.")
 	elseif cl == 1277 then
-		cw('bl',"Sayori si china improvvisamente e prende un morso dalla cookie di Natsuki.")
+		cw('bl',"All'improvviso Sayori si china e dà un morso al biscotto di Natsuki.")
 	elseif cl == 1278 then
 		updateNatsuki('1','p')
 		cw('n',"E-Ehi!!")
 	elseif cl == 1279 then
-		cw('n',"Hai appena fatto sul serio?!")
+		cw('n',"L'hai fatto davvero?!")
 	elseif cl == 1280 then
 		updateSayori('1','q')
 		cw('s',"Uhuhuhu!")
 	elseif cl == 1281 then
 		hideSayori()
-		cw('bl',"Bocca piena, Sayori se ne va a passo di sicurezza.")
+		cw('bl',"Con la bocca piena, Sayori scappa al sicuro.")
 	elseif cl == 1282 then
 		updateYuri('1','c')
 		cw('bl',"Anche Yuri e io ridiamo.")
 	elseif cl == 1283 then
 		updateYuri('1','a')
 		updateNatsuki('1','w')
-		cw('n',"Che vuoi! A volte sei proprio una bambina!")
+		cw('n',"Ma dai! A volte sei proprio una bambina!")
 	elseif cl == 1284 then
 		updateNatsuki('1','h')
 		cw('n',"Monika! Puoi dire a Sayori--")
@@ -347,22 +347,22 @@ function ch2script()
 	elseif cl == 1286 then
 		cw('bl',"Natsuki guarda intorno.")
 	elseif cl == 1287 then
-		cw('bl',"Monika non è nella sala del club.")
+		cw('bl',"Monika non è in aula.")
 	elseif cl == 1288 then
 		updateNatsuki('4','q')
 		cw('n',"Ugh...")
 	elseif cl == 1289 then
-		cw('n',"Dove è Monika, comunque?")
+		cw('n',"Dov'è Monika, a proposito?")
 	elseif cl == 1290 then
 		updateYuri('2','f')
 		cw('y',"Buona domanda...")
 	elseif cl == 1291 then
-		cw('y',"Qualche di voi ha sentito qualcosa sul fatto che sia in ritardo oggi?")
+		cw('y',"Qualcuna di voi sa se oggi sarebbe arrivata in ritardo?")
 	elseif cl == 1292 then
 		updateSayori('1','b',80)
 		cw('s',"Non io...")
 	elseif cl == 1293 then
-		cw('mc',"Sì, nemmeno io.")
+		cw('mc',"No, nemmeno io.")
 	elseif cl == 1294 then
 		updateYuri('2','l')
 		cw('y',"Hm...")
@@ -388,7 +388,7 @@ function ch2script()
 		cw('s',"Ha un...!")
 	elseif cl == 1303 then
 		updateYuri('1','a')
-		cw('y',"Ahaha. Non sarei sorpresa.")
+		cw('y',"Ahaha. Non mi sorprenderebbe.")
 	elseif cl == 1304 then
 		cw('y',"È probabilmente più desiderabile di tutti noi messi insieme.")
 	elseif cl == 1305 then
@@ -396,44 +396,44 @@ function ch2script()
 		cw('s',"Ehehe, è vero...")
 	elseif cl == 1306 then
 		updateNatsuki('1','p')
-		cw('n",'Per favore?!')
+		cw('n',"Come, prego?!")
 	elseif cl == 1307 then
 		hideNatsuki()
 		hideSayori()
 		hideYuri()
-		cw('bl',"Improvvisamente, la porta si apre violentemente.")
+		cw('bl',"All'improvviso la porta si spalanca.")
 	elseif cl == 1308 then
 		updateMonika('1','g',-60)
-		cw('m',"Scusate! Sono super scusata!")
+		cw('m',"Scusate! Scusatemi tantissimo!")
 	elseif cl == 1309 then
 		cw('mc',"Ah, eccoti...")
 	elseif cl == 1310 then
-		cw('m',"Non volevo essere in ritardo...")
+		cw('m',"Non volevo arrivare in ritardo...")
 	elseif cl == 1311 then
-		cw('m',"Spero che non vi preoccupiate o niente!")
+		cw('m',"Spero che non vi siate preoccupati o altro!")
 	elseif cl == 1312 then
 		updateSayori('4','n',30)
-		cw('s',"Eh?")
+		cw('s',"Eh??")
 	elseif cl == 1313 then
-		cw('s',"Monika ha scelto il club sul suo fidanzato dopo tutto!")
+		cw('s',"Alla fine Monika ha scelto il club invece del fidanzato!")
 	elseif cl == 1314 then
-		cw('s',"Sei così volitiva!")
+		cw('s',"Sei così determinata!")
 	elseif cl == 1315 then
 		updateMonika('1','l')
 		cw('m',"F-Fidanzato...?")
 	elseif cl == 1316 then
-		cw('m',"Di cosa state parlando?")
+		cw('m',"Ma di che stai parlando?")
 	elseif cl == 1317 then
-		cw('bl',"Monika mi guarda con curiosità.")
+		cw('bl',"Monika mi guarda perplessa.")
 	elseif cl == 1318 then
-		cw('mc',"Ah, non importa...")
+		cw('mc',"Ah, lascia stare...")
 	elseif cl == 1319 then
 		cw('mc',"Cosa ti ha trattenuta, comunque?")
 	elseif cl == 1320 then
 		updateMonika('1','e')
 		cw('m',"Ah...")
 	elseif cl == 1321 then
-		cw('m',"Bene, la mia ultima ora oggi era studio libero.")
+		cw('m',"Allora, la mia ultima ora oggi era di studio libero.")
 	elseif cl == 1322 then
 		cw('m',"Per essere onesta, ho perso un po' il senso del tempo...")
 	elseif cl == 1323 then
@@ -442,26 +442,26 @@ function ch2script()
 		updateNatsuki('2','c',120)
 		cw('n',"Non ha senso, però.")
 	elseif cl == 1325 then
-		cw('n',"Avresti sentito il campanaccio, almeno.")
+		cw('n',"Avresti almeno sentito la campanella.")
 	elseif cl == 1326 then
 		updateMonika('1','m')
-		cw('m',"Devo non averlo sentito, visto che stavo praticando il pianoforte...")
+		cw('m',"Non devo averla sentita, visto che mi stavo esercitando al pianoforte...")
 	elseif cl == 1327 then
 		updateYuri('1','e',220)
 		cw('y',"Pianoforte...?")
 	elseif cl == 1328 then
-		cw('y',"Non sapevo che suonassi anche musica, Monika.")
+		cw('y',"Non sapevo che suonassi anche tu, Monika.")
 	elseif cl == 1329 then
 		updateMonika('1','l')
 		cw('m',"Ah, non proprio...!")
 	elseif cl == 1330 then
-		cw('m',"Ho iniziato di recente.")
+		cw('m',"Ho appena iniziato, di recente.")
 	elseif cl == 1331 then
 		updateMonika('1','m')
 		cw('m',"Ho sempre voluto imparare il pianoforte.")
 	elseif cl == 1332 then
 		updateSayori('4','x')
-		cw('s',"È così cool!")
+		cw('s',"Che bello!")
 	elseif cl == 1333 then
 		cw('s',"Dovresti suonare qualcosa per noi, Monika!")
 	elseif cl == 1334 then
@@ -470,21 +470,21 @@ function ch2script()
 		cw('bl',"Monika mi guarda.")
 	elseif cl == 1336 then
 		updateMonika('1','a')
-		cw('m',"Forse quando sarò un po' migliore, lo farò.")
+		cw('m',"Magari quando sarò migliorata un po' lo farò.")
 	elseif cl == 1337 then
 		updateSayori('4','q')
 		cw('s',"Yay~!")
 	elseif cl == 1338 then
-		cw('mc',"Suona cool.")
+		cw('mc',"Sembra bello.")
 	elseif cl == 1339 then
-		cw('mc',"Lo aspetterei anche io.")
+		cw('mc',"Anch'io non vedo l'ora.")
 	elseif cl == 1340 then
 		updateMonika('1','b')
-		cw('m',"È così?")
+		cw('m',"Davvero?")
 	elseif cl == 1341 then
 		cw('m',"In tal caso...")
 	elseif cl == 1342 then
-		cw('m',"Non vi deluderò, "..player..".")
+		cw('m',"Non ti deluderò, "..player..".")
 	elseif cl == 1343 then
 		hideNatsuki()
 		hideSayori()
@@ -494,16 +494,16 @@ function ch2script()
 	elseif cl == 1344 then
 		cw('mc',"Ah...")
 	elseif cl == 1345 then
-		cw('mc',"Non intendevo pressione o niente di simile!")
+		cw('mc',"Non volevo metterti pressione né niente del genere!")
 	elseif cl == 1346 then
 		updateMonika('1','a')
 		cw('m',"Ahaha, non preoccuparti.")
 	elseif cl == 1347 then
-		cw('m',"Ho praticato un sacco di recente.")
+		cw('m',"Di recente mi sono esercitata tantissimo.")
 	elseif cl == 1348 then
-		cw('m',"E mi piacerebbe davvero l'opportunità di condividere quando sarò pronta.")
+		cw('m',"E mi piacerebbe davvero condividere qualcosa con voi, quando sarò pronta.")
 	elseif cl == 1349 then
-		cw('mc',"Vedo...")
+		cw('mc',"Capisco...")
 	elseif cl == 1350 then
 		cw('mc',"In tal caso, buona fortuna.")
 	elseif cl == 1351 then
@@ -516,66 +516,66 @@ function ch2script()
 		cw('mc',"Non...non proprio.")
 	elseif cl == 1354 then
 		hideMonika()
-		cw('bl',"Scegliere di lasciare fuori l'escursione giocosa di Sayori.")
+		cw('bl',"Decido di non raccontare la marachella di Sayori.")
 	elseif cl == 1355 then
-		cw('bl',"Sono sicuro che Natsuki finirà per lamentarsi con lei, comunque.")
+		cw('bl',"Tanto sono sicuro che Natsuki finirà per lamentarsene con lei.")
 	elseif cl == 1356 then
-		cw('bl',"Sembra che tutti si siano già sistemati.")
+		cw('bl',"Sembra che tutti si siano già messi comodi.")
 	elseif cl == 1357 then
-		cw('bl',"Sayori ha già finito tutta la sua cookie in qualche modo.")
+		cw('bl',"Sayori, chissà come, ha già finito tutto il suo biscotto.")
 	elseif cl == 1358 then
-		cw('bl',"Yuri è tornata al suo libro, e Natsuki è scomparsa nell'armadio.")
+		cw('bl',"Yuri è tornata al suo libro e Natsuki è sparita nell'armadio.")
 	end
 	
 	if cl == 1638 then
 		bgUpdate('club')
 		audioUpdate('3')
 		updateMonika('5a','',80)
-		cw('m',"Ok, tutti!")
+		cw('m',"Bene, tutti quanti!")
 	elseif cl == 1639 then
-		cw('m',"Abbiamo finito di leggere le poesie degli altri, giusto?")
+		cw('m',"Abbiamo finito di leggere le poesie a vicenda, vero?")
 	elseif cl == 1640 then
-		cw('m',"Ho qualcosa di extra pianificato per oggi, quindi se tutti potreste venire a sedersi davanti alla sala...")
+		cw('m',"Ho in programma qualcosa in più per oggi, quindi potreste sedervi tutti davanti?")
 	elseif cl == 1641 then
 		updateNatsuki('3','c',-40)
 		cw('n',"È per il festival?")
 	elseif cl == 1642 then
 		updateMonika('1','j')
-		cw('m',"Bene, più o meno~")
+		cw('m',"Diciamo di sì~")
 	elseif cl == 1643 then
 		updateMonika('1','a')
 		updateNatsuki('1','m')
 		cw('n',"Ugh. Dobbiamo davvero fare qualcosa per il festival?")
 	elseif cl == 1644 then
-		cw('n',"Non è come se potessimo mettere insieme qualcosa di buono in pochi giorni.")
+		cw('n',"Non è che possiamo mettere insieme qualcosa di buono in pochi giorni.")
 	elseif cl == 1645 then
-		cw('n',"Finiremo solo per umiliarci invece di ottenere nuovi membri.")
+		cw('n',"Finiremo solo per fare una figuraccia invece di attirare nuovi membri.")
 	elseif cl == 1646 then
 		updateYuri('2','g',200)
-		cw('y',"È una preoccupazione anche mia.")
+		cw('y',"Preoccupa anche me.")
 	elseif cl == 1647 then
-		cw('y',"Non mi trovo bene con le preparazioni dell'ultimo minuto...")
+		cw('y',"Non sono brava con i preparativi dell'ultimo minuto...")
 	elseif cl == 1648 then
 		updateMonika('1','b')
 		cw('m',"Non preoccupatevi così tanto!")
 	elseif cl == 1649 then
-		cw('m',"Lo manterremo semplice, ok?")
+		cw('m',"Faremo una cosa semplice, ok?")
 	elseif cl == 1650 then
 		updateMonika('1','a')
-		cw('m',"Non avremo bisogno di molto più che di alcune decorazioni.")
+		cw('m',"Ci servirà poco più di qualche decorazione.")
 	elseif cl == 1651 then
-		cw('m',"Sayori ha lavorato su poster, e ho progettato alcuni volantini che possiamo distribuire durante l'evento.")
+		cw('m',"Sayori sta preparando i manifesti, e io ho preparato dei volantini da distribuire durante l'evento.")
 	elseif cl == 1652 then
 		updateNatsuki('3','c')
-		cw('n',"Ok, è tutto grande...")
+		cw('n',"Ok, tutto molto bello, ma...")
 	elseif cl == 1653 then
-		cw('n',"Ma non ci dice cosa faremo effettivamente per l'evento.")
+		cw('n',"Questo non ci dice cosa faremo davvero per l'evento.")
 	elseif cl == 1654 then
 		updateMonika('1','d')
-		cw('m',"Ah, scusate! Pensavo che lo aveste già sentito.")
+		cw('m',"Ah, scusate! Pensavo ne foste già al corrente.")
 	elseif cl == 1655 then
 		updateMonika('1','b')
-		cw('m',"Staremo facendo un'esibizione!")
+		cw('m',"Faremo un'esibizione!")
 	elseif cl == 1656 then
 		updateNatsuki('3','h')
 		cw('n',"Un'esibizione?")
@@ -587,15 +587,15 @@ function ch2script()
 		cw('y',"Ehm, Monika...")
 	elseif cl == 1659 then
 		updateMonika('1','k')
-		cw('m',"Sì! Staremo facendo un'esibizione di poesia.")
+		cw('m',"Sì! Faremo un'esibizione di poesia.")
 	elseif cl == 1660 then
 		updateMonika('1','b')
 		cw('m',"Ognuno di noi sceglierà una poesia da recitare durante l'evento.")
 	elseif cl == 1661 then
-		cw('m',"Ma la parte cool è che lasceremo anche altri venire su a recitare poesie!")
+		cw('m',"Ma la parte bella è che anche chiunque altro potrà salire a recitare le sue poesie!")
 	elseif cl == 1662 then
 		updateMonika('1','a')
-		cw('m',"Sayori lo sta mettendo su tutti i poster in caso qualcuno voglia prepararsi in anticipo.")
+		cw('m',"Sayori lo sta scrivendo su tutti i manifesti, nel caso qualcuno voglia prepararsi in anticipo.")
 	elseif cl == 1663 then
 		updateYuri('3','o',220)
 		updateMonika('1','a',120)
@@ -603,53 +603,53 @@ function ch2script()
 		updateSayori('4','q',-60)
 		cw('s',"Ehehe~")
 	elseif cl == 1664 then
-		cw('bl',"Sayori, che stava colorando un poster, lo alza per mostrarlo.")
+		cw('bl',"Sayori, che stava colorando un manifesto, lo solleva per mostrarcelo.")
 	elseif cl == 1665 then
 		updateNatsuki('4','w')
 		cw('n',"Stai scherzando, Monika?")
 	elseif cl == 1666 then
-		cw('n',"Non hai...non hai già iniziato a mettere su quei poster, vero?")
+		cw('n',"Non avrai... non avrai già iniziato ad appendere quei manifesti, vero?")
 	elseif cl == 1667 then
 		updateMonika('1','d')
-		cw('m',"Eh? Bene, l'ho fatto...")
+		cw('m',"Eh? Sì, ho iniziato...")
 	elseif cl == 1668 then
-		cw('m',"Pensi davvero che sia un'idea così cattiva...?")
+		cw('m',"Pensi davvero che sia una pessima idea...?")
 	elseif cl == 1669 then
 		updateNatsuki('1','s')
-		cw('n',"Bene, no.")
+		cw('n',"No, beh.")
 	elseif cl == 1670 then
-		cw('n',"Non è un'idea cattiva.")
+		cw('n',"Non è una pessima idea.")
 	elseif cl == 1671 then
 		updateNatsuki('1','w')
-		cw('n',"Ma non mi sono iscritta per questo, lo sai!")
+		cw('n',"Ma non mi sono iscritta per fare questo, sai!")
 	elseif cl == 1672 then
 		updateNatsuki('1','x')
-		cw('n',"Non c'è modo che io stia esibendo davanti a un gruppo di persone così!")
+		cw('n',"Non mi esibirò mai davanti a un gruppo di persone, così!")
 	elseif cl == 1673 then
 		updateYuri('3','r')
 		cw('y',"Io...io sono d'accordo con Natsuki!")
 	elseif cl == 1674 then
 		updateYuri('3','w')
-		cw('y',"Non potrei mai...nella mia vita...fare qualcosa di simile...")
+		cw('y',"Non potrei mai... in vita mia... fare una cosa del genere...")
 	elseif cl == 1675 then
-		cw('bl',"Immaginandolo, Yuri scuote la testa con paura.")
+		cw('bl',"Al solo pensiero, Yuri scuote la testa spaventata.")
 	elseif cl == 1676 then
 		updateSayori('1','g')
-		cw('s',"Ragazzi...")
+		cw('s',"Ragazze...")
 	elseif cl == 1677 then
 		updateMonika('1','g')
 		cw('m',"No, Sayori...")
 	elseif cl == 1678 then
-		cw('m',"Capisco da dove vengono.")
+		cw('m',"Capisco il loro punto di vista.")
 	elseif cl == 1679 then
-		cw('m',"Ricordate che Natsuki e Yuri non hanno mai condiviso le loro poesie con nessuno fino a pochi giorni fa...")
+		cw('m',"Ricorda che Natsuki e Yuri non hanno mai condiviso le loro poesie con nessuno fino a pochi giorni fa...")
 	elseif cl == 1680 then
-		cw('m',"È molto chiedere che recitino le loro poesie ad alta voce davanti a una sala piena di persone.")
+		cw('m',"È chiedere molto che recitino le loro poesie ad alta voce davanti a una sala piena di gente.")
 	elseif cl == 1681 then
 		updateMonika('1','r')
-		cw('m',"Suppongo di averlo trascurato un po'.")
+		cw('m',"Immagino di non averci pensato abbastanza.")
 	elseif cl == 1682 then
-		cw('m',"Quindi, mi scuso.")
+		cw('m',"Quindi scusatemi.")
 	elseif cl == 1683 then
 		updateNatsuki('5','g')
 		cw('n',"...")
@@ -657,25 +657,25 @@ function ch2script()
 		updateMonika('1','i')
 		cw('m',"...Ma!")
 	elseif cl == 1685 then
-		cw('m',"Penso ancora che dovremmo dare il nostro meglio!")
+		cw('m',"Però penso ancora che dovremmo dare il massimo!")
 	elseif cl == 1686 then
 		updateMonika('1','d')
-		cw('m',"Siamo gli unici responsabili del destino di questo club.")
+		cw('m',"Siamo noi i soli responsabili del destino di questo club.")
 	elseif cl == 1687 then
-		cw('m',"Se iniziamo l'evento e ognuno mette in scena una buona esibizione...")
+		cw('m',"Se apriamo l'evento e ognuno farà una bella esibizione...")
 	elseif cl == 1688 then
 		updateMonika('3','a')
 		cw('m',"Allora ispirerà gli altri a fare lo stesso!")
 	elseif cl == 1689 then
-		cw('m',"E più persone si esibiscono, meglio saremo in grado di mostrare a tutti di cosa si tratta la letteratura!")
+		cw('m',"E più persone si esibiranno, meglio riusciremo a mostrare a tutti cos'è davvero la letteratura!")
 	elseif cl == 1690 then
 		updateSayori('1','r')
 		cw('s',"Sì!")
 	elseif cl == 1691 then
 		updateSayori('1','x')
-		cw('s',"Si tratta di esprimere i tuoi sentimenti...")
+		cw('s',"Significa esprimere i propri sentimenti...")
 	elseif cl == 1692 then
-		cw('s',"Essere intimo con te stesso...")
+		cw('s',"Entrare in intimità con se stessi...")
 	elseif cl == 1693 then
 		cw('s',"Trovare nuovi orizzonti...")
 	elseif cl == 1694 then
@@ -684,22 +684,22 @@ function ch2script()
 		updateMonika('4','b')
 		cw('m',"Esatto!")
 	elseif cl == 1696 then
-		cw('m',"E sono quelle ragioni che ci fanno essere in questo club oggi.")
+		cw('m',"Ed è per queste ragioni che siamo tutti in questo club, oggi.")
 	elseif cl == 1697 then
 		updateMonika('4','e')
-		cw('m',"Non volete condividere con gli altri?")
+		cw('m',"Non volete condividerlo con gli altri?")
 	elseif cl == 1698 then
-		cw('m',"Ispirarli a trovare gli stessi sentimenti che vi hanno portato qui in primo luogo?")
+		cw('m',"Ispirarli a trovare gli stessi sentimenti che vi hanno portato qui fin dall'inizio?")
 	elseif cl == 1699 then
 		updateMonika('1','e')
-		cw('m',"Lo so che lo fate.")
+		cw('m',"So che lo volete.")
 	elseif cl == 1700 then
-		cw('m',"So che tutti lo facciamo.")
+		cw('m',"So che lo vogliamo tutti.")
 	elseif cl == 1701 then
 		updateMonika('1','b')
-		cw('m',"E se basta stare davanti alla sala per due minuti e recitare una poesia...")
+		cw('m',"E se basta stare davanti a tutti per due minuti e recitare una poesia...")
 	elseif cl == 1702 then
-		cw('m',"...Allora so che potete farla!")
+		cw('m',"...Allora so che potete farcela!")
 	elseif cl == 1703 then
 		updateMonika('1','a')
 		updateNatsuki('5','s')
@@ -717,98 +717,98 @@ function ch2script()
 	elseif cl == 1708 then
 		cw('mc',"Sono d'accordo...")
 	elseif cl == 1709 then
-		cw('mc',"Non penso sia troppo da chiedere.")
+		cw('mc',"Non credo sia chiedere troppo.")
 	elseif cl == 1710 then
-		cw('mc',"Penso che Sayori e Monika stiano cercando davvero di ottenere nuovi membri.")
+		cw('mc',"Credo che Sayori e Monika si stiano impegnando davvero tanto per attirare nuovi membri.")
 	elseif cl == 1711 then
-		cw('mc',"Il minimo che possiamo fare è aiutarle un po'.")
+		cw('mc',"Il minimo che possiamo fare è dare loro una mano.")
 	elseif cl == 1712 then
 		updateNatsuki('5','h')
-		cw('n',"Bene...forse, ma...")
+		cw('n',"Beh... forse, ma...")
 	elseif cl == 1713 then
 		cw('n',"...")
 	elseif cl == 1714 then
-		cw('bl',"Sembra che Natsuki non abbia più argomenti.")
+		cw('bl',"Sembra che Natsuki non abbia più argomenti da opporre.")
 	elseif cl == 1715 then
 		cw('n',"Uu...")
 	elseif cl == 1716 then
 		updateNatsuki('1','q')
 		cw('n',"...Ok, va bene!")
 	elseif cl == 1717 then
-		cw('n',"Suppongo che dovrò farla finita.")
+		cw('n',"Immagino che dovrò farmene una ragione.")
 	elseif cl == 1718 then
 		updateSayori('4','r')
-		cw('s',"Bene~!")
+		cw('s',"Evviva~!")
 	elseif cl == 1719 then
 		updateSayori('4','a')
 		updateMonika('1','e')
-		cw('m',"Puf...")
+		cw('m',"Uff...")
 	elseif cl == 1720 then
 		cw('m',"Grazie, Natsuki.")
 	elseif cl == 1721 then
-		cw('m',"Cosa ne dici tu, Yuri...?")
+		cw('m',"E tu, Yuri...?")
 	elseif cl == 1722 then
 		cw('y',"...")
 	elseif cl == 1723 then
-		cw('bl',"Yuri guarda intorno con tristezza alle facce espianti degli altri.")
+		cw('bl',"Yuri guarda sconsolata i volti pieni di aspettativa degli altri.")
 	elseif cl == 1724 then
 		cw('y',"Sigh...")
 	elseif cl == 1725 then
-		cw('y',"I-Non credo di avere davvero una scelta...")
+		cw('y',"N-Non credo di avere davvero scelta...")
 	elseif cl == 1726 then
 		updateSayori('4','r')
-		cw('s',"Ahaha! È tutti!")
+		cw('s',"Ahaha! Ci siamo tutti!")
 	elseif cl == 1727 then
 		cw('s',"Sei la migliore, Yuri~")
 	elseif cl == 1728 then
 		updateSayori('4','a')
-		cw('y',"Questo club sarà seriamente la mia morte...")
+		cw('y',"Questo club mi ucciderà, sul serio...")
 	elseif cl == 1729 then
 		updateMonika('1','l')
-		cw('m',"Oh cielo...")
+		cw('m',"Oh, santo cielo...")
 	elseif cl == 1730 then
 		updateMonika('1','n')
-		cw('m',"Starai bene, Yuri.")
+		cw('m',"Andrà tutto bene, Yuri.")
 	elseif cl == 1731 then
 		cw('m',"Ma comunque...")
 	elseif cl == 1732 then
 		updateMonika('1','b')
-		cw('m',"Passiamo all'evento principale!")
+		cw('m',"Passiamo al piatto forte!")
 	elseif cl == 1733 then
-		cw('m',"Voglio che ognuno di voi scelga una delle sue poesie.")
+		cw('m',"Voglio che ognuno di voi scelga una delle proprie poesie.")
 	elseif cl == 1734 then
-		cw('m',"Praticheremo recitarle davanti agli altri.")
+		cw('m',"Ci eserciteremo a recitarle davanti agli altri.")
 	elseif cl == 1735 then
 		updateMonika('1','a')
 		updateNatsuki('1','p')
-		cw('n',"N-N-Non può essere!!")
+		cw('n',"N-N-Neanche per sogno!!")
 	elseif cl == 1736 then
 		updateYuri('3','n')
 		cw('y',"Monika...!")
 	elseif cl == 1737 then
-		cw('y',"È troppo improvviso...!")
+		cw('y',"È tutto troppo improvviso...!")
 	elseif cl == 1738 then
 		updateMonika('2','a')
-		cw('m',"Bene, se non puoi recitare la tua poesia davanti al club, come ti aspetti di farlo davanti a estranei?")
+		cw('m',"Beh, se non riesci a recitarla davanti al club, come pensi di farlo davanti a degli sconosciuti?")
 	elseif cl == 1739 then
 		updateYuri('4','c2')
 		updateNatsuki('1','o')
 		cw('y',"Oh no...")
 	elseif cl == 1740 then
 		updateMonika('2','a')
-		cw('m',"Non preoccupatevi.")
+		cw('m',"Non preoccuparti.")
 	elseif cl == 1741 then
-		cw('m',"Inizierò io per aiutare tutti a sentirsi un po' più a proprio agio.")
+		cw('m',"Comincerò io, per mettere tutti un po' più a proprio agio.")
 	elseif cl == 1742 then
 		updateSayori('1','r')
-		cw('s',"Posso andare dopo??")
+		cw('s',"Posso essere la prossima??")
 	elseif cl == 1743 then
 		cw('m',"Ahaha. Certo.")
 	elseif cl == 1744 then
 		updateMonika('2','d')
 		cw('m',"Ora, vediamo...")
 	elseif cl == 1745 then
-		cw('bl',"Monika sfoglia il suo quaderno fino alla poesia specifica che ha in mente per sé.")
+		cw('bl',"Monika sfoglia il quaderno fino alla poesia che ha scelto per sé.")
 	elseif cl == 1746 then
 		cw('bl',"Poi si mette dietro il podio.")
 	elseif cl == 1747 then
@@ -816,129 +816,129 @@ function ch2script()
 		hideNatsuki()
 		hideYuri()
 		updateMonika('1','a',80)
-		cw('m',"Il titolo di questa poesia è The Way They Fly.")
+		cw('m',"Il titolo di questa poesia è Come volano.")
 	elseif cl == 1748 then
 		updateMonika('1','r')
-		cw('m',"Ahem...")
+		cw('m',"Ehm...")
 	elseif cl == 1749 then
 		updateMonika('1','a')
 		cw('bl',"Monika inizia a recitare la sua poesia.")
 	elseif cl == 1750 then
 		cw('bl',"La sua voce chiara e sicura riempie la sala.")
 	elseif cl == 1751 then
-		cw('bl',"Più di tutto, la sua inflessione è immacolata.")
+		cw('bl',"Più di tutto, la sua intonazione è perfetta.")
 	elseif cl == 1752 then
-		cw('bl',"Sa esattamente come applicare l'emozione dietro ogni riga che recita, dando vita alle parole.")
+		cw('bl',"Sa esattamente come mettere emozione in ogni verso che recita, dando vita alle parole.")
 	elseif cl == 1753 then
-		cw('bl',"È qualcosa che ha fatto prima, o è semplicemente una talentuosa?")
+		cw('bl',"È qualcosa che ha già fatto, o le viene naturale?")
 	elseif cl == 1754 then
-		cw('bl',"Guardo intorno a me.")
+		cw('bl',"Mi guardo intorno.")
 	elseif cl == 1755 then
-		cw('bl',"Tutti hanno gli occhi su Monika.")
+		cw('bl',"Tutti guardano Monika.")
 	elseif cl == 1756 then
-		cw('bl',"Sayori sembra stupita.")
+		cw('bl',"Sayori sembra incantata.")
 	elseif cl == 1757 then
 		cw('bl',"Yuri ha un'espressione intensa sul viso che non capisco.")
 	elseif cl == 1758 then
 		updateMonika('1','j')
-		cw('bl',"Finalmente, Monika finisce la recitazione.")
+		cw('bl',"Alla fine Monika termina la recitazione.")
 	elseif cl == 1759 then
-		cw('bl',"I quattro di noi applaudono.")
+		cw('bl',"Noi quattro applaudiamo.")
 	elseif cl == 1760 then
-		cw('bl',"Monika prende un respiro e sorride.")
+		cw('bl',"Monika fa un respiro e sorride.")
 	elseif cl == 1761 then
 		updateMonika('1','a')
 		updateSayori('4','m',200)
-		cw('s',"Quella...quella è stata così buona, Monika!")
+		cw('s',"È... è stata bellissima, Monika!")
 	elseif cl == 1762 then
 		updateMonika('1','j')
-		cw('m',"Ahaha, grazie molto.")
+		cw('m',"Ahaha, grazie mille.")
 	elseif cl == 1763 then
 		updateMonika('1','a')
-		cw('m',"Stavo solo sperando di dare un buon esempio.")
+		cw('m',"Volevo solo dare il buon esempio.")
 	elseif cl == 1764 then
-		cw('m',"Sei pronta a andare dopo, Sayori?")
+		cw('m',"Sei pronta per il tuo turno, Sayori?")
 	elseif cl == 1765 then
 		updateYuri('2','r',-40)
-		cw('y',"Io...io andrò dopo!!")
+		cw('y',"Io... vado io, adesso!!")
 	elseif cl == 1766 then
 		updateSayori('1','n')
-		cw('s',"Uwah! Yuri è tutta eccitata di colpo!")
+		cw('s',"Uwah! Yuri si è caricata all'improvviso!")
 	elseif cl == 1767 then
-		cw('bl',"Yuri stringe un foglio di carta tra le mani e si alza.")
+		cw('bl',"Yuri stringe un foglio tra le mani e si alza.")
 	elseif cl == 1768 then
-		cw('bl',"Tenendo la testa bassa, cammina rapidamente verso il podio.")
+		cw('bl',"A testa bassa, si dirige in fretta verso il podio.")
 	elseif cl == 1769 then
 		hideMonika()
 		hideSayori()
 		updateYuri('2','v',80)
-		cw('y',"Questa poesia si chiama--!")
+		cw('y',"La poesia si intitola--!")
 	elseif cl == 1770 then
-		cw('bl',"Yuri guarda ansiosamente ognuno di noi.")
+		cw('bl',"Yuri lancia uno sguardo ansioso a ciascuno di noi.")
 	elseif cl == 1771 then
-		cw('s',"Puoi farla, Yuri...")
+		cw('s',"Ce la puoi fare, Yuri...")
 	elseif cl == 1772 then
-		cw('y',"È...si chiama...Afterimage of a Crimson Eye.")
+		cw('y',"Si... si intitola... Immagine residua di un occhio cremisi.")
 	elseif cl == 1773 then
 		cw('bl',"La voce di Yuri trema mentre inizia a leggere la poesia.")
 	elseif cl == 1774 then
-		cw('bl',"Solo un momento fa, praticamente rifiutava di farlo.")
+		cw('bl',"Solo un momento fa si era praticamente rifiutata di farlo.")
 	elseif cl == 1775 then
-		cw('bl',"Perché sta improvvisamente mettendo così tanto impegno?")
+		cw('bl',"Perché all'improvviso si sta impegnando così tanto?")
 	elseif cl == 1776 then
 		updateYuri('2','l')
-		cw('bl',"Mentre Yuri passa le prime righe, la sua voce cambia.")
+		cw('bl',"Superati i primi versi, la sua voce cambia.")
 	elseif cl == 1777 then
-		cw('bl',"È quasi come quello che succede quando Yuri si assorbe nei suoi libri.")
+		cw('bl',"È quasi come quando Yuri viene assorbita dai suoi libri.")
 	elseif cl == 1778 then
-		cw('bl',"Le sue parole tremolanti si trasformano nelle sillabe taglienti di una donna fiera e sicura.")
+		cw('bl',"Le sue parole tremanti si trasformano nelle sillabe taglienti di una donna determinata e sicura di sé.")
 	elseif cl == 1779 then
-		cw('bl',"La poesia è piena di svolte e giri nella sua struttura che ella enuncia con tempismo perfetto.")
+		cw('bl',"La poesia è piena di cambi di ritmo nella struttura, che lei scandisce con tempismo perfetto.")
 	elseif cl == 1780 then
-		cw('bl',"Deve essere una rara occhiata nel fuoco vorticoso che Yuri tiene nascosto nella sua testa...!")
+		cw('bl',"Dev'essere un raro scorcio del fuoco vorticoso che Yuri tiene nascosto dentro di sé...!")
 	elseif cl == 1781 then
 		updateYuri('2','t')
-		cw('bl',"Improvvisamente, è finita.")
+		cw('bl',"All'improvviso ha finito.")
 	elseif cl == 1782 then
-		cw('bl',"Tutti sono sbalorditi.")
+		cw('bl',"Siamo tutti senza parole.")
 	elseif cl == 1783 then
-		cw('bl',"Yuri torna alla realtà e guarda intorno a sé, come se si fosse stupita anche lei.")
+		cw('bl',"Yuri torna in sé e si guarda intorno, come sorpresa anche di se stessa.")
 	elseif cl == 1784 then
 		updateYuri('3','o')
 		cw('y',"Io...")
 	elseif cl == 1785 then
-		cw('bl',"...È su di me salvare questa situazione.")
+		cw('bl',"...Tocca a me salvare la situazione.")
 	elseif cl == 1786 then
 		cw('bl',"Sono il primo a iniziare ad applaudare.")
 	elseif cl == 1787 then
-		cw('bl',"Tutti mi seguono dopo, e diamo a Yuri il riconoscimento che merita.")
+		cw('bl',"Gli altri mi seguono a ruota, e diamo a Yuri il riconoscimento che merita.")
 	elseif cl == 1788 then
-		cw('bl',"Non è che non volevamo applaudire per lei.")
+		cw('bl',"Non è che non volessimo applaudirla.")
 	elseif cl == 1789 then
-		cw('bl',"Ma siamo stati così colti di sorpresa che dobbiamo averlo dimenticato.")
+		cw('bl',"Ma eravamo così spiazzati da dimenticarcene.")
 	elseif cl == 1790 then
-		cw('bl',"Mentre applaudiamo, Yuri tiene la poesia al petto e corre indietro al suo posto.")
+		cw('bl',"Mentre applaudiamo, Yuri stringe la poesia al petto e torna di corsa al suo posto.")
 	elseif cl == 1791 then
 		hideYuri()
 		updateMonika('1','a',80)
-		cw('m',"Yuri, è stata davvero buona.")
+		cw('m',"Yuri, è stata davvero bella.")
 	elseif cl == 1792 then
-		cw('m',"Grazie per aver condiviso.")
+		cw('m',"Grazie per averla condivisa con noi.")
 	elseif cl == 1793 then
 		cw('y',"...")
 	elseif cl == 1794 then
-		cw('bl',"Sembra che Yuri sia fuori dal gioco...")
+		cw('bl',"Sembra che Yuri sia fuori combattimento...")
 	elseif cl == 1795 then
 		updateSayori('1','q',-40)
 		cw('s',"Okaay~")
 	elseif cl == 1796 then
-		cw('s',"Suppongo che io sia dopo, allora!")
+		cw('s',"Tocca a me, allora!")
 	elseif cl == 1797 then
-		cw('bl',"Sayori salta fuori dalla sua sedia e cammina allegramente verso il podio.")
+		cw('bl',"Sayori balza dalla sedia e va allegramente verso il podio.")
 	elseif cl == 1798 then
 		hideMonika()
 		updateSayori('1','x',80)
-		cw('s',"Questa si chiama...My Meadow.")
+		cw('s',"Questa si intitola... Il mio prato.")
 	elseif cl == 1799 then
 		cw('s',"Ah...")
 	elseif cl == 1800 then
@@ -946,7 +946,7 @@ function ch2script()
 		cw('s',"...Ahaha!")
 	elseif cl == 1801 then
 		updateSayori('4','s')
-		cw('s',"Scusa, ho ridacchiato...")
+		cw('s',"Scusate, mi è scappato da ridere...")
 	elseif cl == 1802 then
 		updateSayori('4','q')
 		cw('s',"Ehehe...")
@@ -954,83 +954,83 @@ function ch2script()
 		cw('mc',"Sayori...")
 	elseif cl == 1804 then
 		updateSayori('1','l')
-		cw('s',"È molto più difficile di quanto pensavo!")
+		cw('s',"È molto più difficile di quanto pensassi!")
 	elseif cl == 1805 then
-		cw('s',"Come l'avete fatto così facilmente?")
+		cw('s',"Come avete fatto voi, così facilmente?")
 	elseif cl == 1806 then
 		updateMonika('3','a',-40)
 		updateSayori('1','b')
 		cw('m',"Ah...")
 	elseif cl == 1807 then
-		cw('m',"Cerca di non pensare che stai recitando per altre persone.")
+		cw('m',"Prova a non pensare di recitare davanti ad altri.")
 	elseif cl == 1808 then
-		cw('m',"Immagina di recitarlo a te stesso, come davanti a uno specchio, o nella tua testa.")
+		cw('m',"Immagina di recitarla a te stessa, come davanti a uno specchio, o nella tua testa.")
 	elseif cl == 1809 then
-		cw('m',"È la tua poesia, quindi uscirà al meglio così.")
+		cw('m',"È la tua poesia, quindi riuscirà al meglio così.")
 	elseif cl == 1810 then
 		updateSayori('1','i')
-		cw('s',"Vedo, vedo...")
+		cw('s',"Capito, capito...")
 	elseif cl == 1811 then
 		cw('s',"Ok, allora...")
 	elseif cl == 1812 then
 		hideMonika()
 		updateSayori('1','c')
-		cw('bl',"Sayori inizia la sua poesia.")
+		cw('bl',"Sayori comincia a recitare la sua poesia.")
 	elseif cl == 1813 then
-		cw('bl',"In qualche modo, sembra che la sua voce morbida sia stata fatta come un perfetto match.")
+		cw('bl',"In qualche modo, la sua voce dolce sembra fatta apposta per lei.")
 	elseif cl == 1814 then
-		cw('bl',"La poesia non è allegra senza scopo come Sayori.")
+		cw('bl',"La poesia non è spensieratamente allegra come Sayori.")
 	elseif cl == 1815 then
-		cw('bl',"È serena e amara.")
+		cw('bl',"È serena e agrodolce.")
 	elseif cl == 1816 then
-		cw('bl',"Se l'avessi letta su carta, probabilmente non ci penserei molto...")
+		cw('bl',"Se la leggessi su carta, probabilmente non mi colpirebbe più di tanto...")
 	elseif cl == 1817 then
-		cw('bl',"Ma sentirla dalla voce di Sayori le dà quasi un nuovo significato.")
+		cw('bl',"Ma sentirla recitare da Sayori le dà quasi un significato tutto nuovo.")
 	elseif cl == 1818 then
-		cw('bl',"Forse è questo che Sayori intendeva quando ha detto che le piacciono le mie poesie.")
+		cw('bl',"Forse è questo che intendeva Sayori quando diceva di apprezzare le mie poesie.")
 	elseif cl == 1819 then
-		cw('bl',"È come se io potessi raggiungere più profondamente qualcuno che pensavo di conoscere a fondo.")
+		cw('bl',"È come entrare più a fondo in una persona che credevo di conoscere in tutto e per tutto.")
 	elseif cl == 1820 then
 		cw('bl',"Sayori finisce, e applaudiamo.")
 	elseif cl == 1821 then
 		updateSayori('3','q')
-		cw('s',"L'ho fatta~!")
+		cw('s',"Ce l'ho fatta~!")
 	elseif cl == 1822 then
-		cw('mc',"Bravo, Sayori.")
+		cw('mc',"Brava, Sayori.")
 	elseif cl == 1823 then
-		cw('s',"Ehehe, anche "..player.." l'ha gradita.")
+		cw('s',"Ehehe, è piaciuta anche a "..player..".")
 	elseif cl == 1824 then
 		cw('s',"Suppongo che sia un buon segno~")
 	elseif cl == 1825 then
-		cw('mc',"Cosa significa...?")
+		cw('mc',"Che vorrebbe dire...?")
 	elseif cl == 1826 then
 		updateMonika('2','b',-40)
-		cw('m',"È uscita bene, Sayori.")
+		cw('m',"È riuscita bene, Sayori.")
 	elseif cl == 1827 then
-		cw('m',"L'atmosfera della poesia ti sta bene davvero.")
+		cw('m',"L'atmosfera della poesia si adatta benissimo a te.")
 	elseif cl == 1828 then
-		cw('m',"Ma potrebbe essere che altre poesie non funzionino così bene con quel tipo di consegna...")
+		cw('m',"Ma forse altre poesie non renderebbero altrettanto con un'interpretazione così delicata...")
 	elseif cl == 1829 then
 		updateSayori('1','g')
-		cw('s',"Eh? Non capisco davvero...")
+		cw('s',"Eh? Non ho capito bene...")
 	elseif cl == 1830 then
 		updateMonika('1','a')
-		cw('m',"In altre parole, ho visto poesie tue dove quel tipo di consegna gentile non funzionerebbe così bene.")
+		cw('m',"In altre parole, ho visto tue poesie in cui un'interpretazione così delicata non funzionerebbe altrettanto bene.")
 	elseif cl == 1831 then
-		cw('m',"Potrebbero aver bisogno di un po' più di forza dietro di loro, a seconda di cosa stai leggendo...")
+		cw('m',"Potrebbero aver bisogno di un po' più di energia, a seconda della poesia...")
 	elseif cl == 1832 then
 		updateSayori('1','x')
-		cw('s',"Oh, so cosa intendi!")
+		cw('s',"Oh, capisco cosa intendi!")
 	elseif cl == 1833 then
-		cw('s',"È che...bene, ho stato praticando quel tipo di cosa...")
+		cw('s',"È che... beh, mi sono esercitata proprio in cose del genere...")
 	elseif cl == 1834 then
 		updateSayori('5a')
-		cw('s',"È solo imbarazzante farlo davanti a tutti...")
+		cw('s',"Solo che mi imbarazza farlo davanti a tutti...")
 	elseif cl == 1835 then
 		cw('s',"Ehehe...")
 	elseif cl == 1836 then
 		updateMonika('4','a')
-		cw('m',"Allora la prossima volta, ti farò scegliere una poesia che ti sfidi un po' di più.")
+		cw('m',"Allora la prossima volta ti farò scegliere una poesia che ti metta un po' più alla prova.")
 	elseif cl == 1837 then
 		cw('m',"Non abbiamo molto tempo prima del festival, lo sai?")
 	elseif cl == 1838 then
@@ -1038,57 +1038,57 @@ function ch2script()
 		cw('s',"Okaaaaay.")
 	elseif cl == 1839 then
 		updateMonika('1','a')
-		cw('m',"Ora, chi è dopo...?")
+		cw('m',"Ora, a chi tocca...?")
 	elseif cl == 1840 then
 		cw('m',"Natsuki?")
 	elseif cl == 1841 then
 		updateNatsuki('5','s',200)
 		cw('n',"Hmph.")
 	elseif cl == 1842 then
-		cw('n',"Non mi fate andare davanti a "..player..".")
+		cw('n',"Non fatemi andare prima di "..player..".")
 	elseif cl == 1843 then
-		cw('n',"Non è come se io potessi confrontarmi con voi, comunque...")
+		cw('n',"Tanto non potrei mai reggere il confronto con voi...")
 	elseif cl == 1844 then
-		cw('n',"Meglio lasciare che "..player.." abbassino gli standard di tutti un po' prima che io debba farlo.")
+		cw('n',"Tanto vale lasciare che "..player.." abbassi un po' le aspettative di tutti prima che tocchi a me.")
 	elseif cl == 1845 then
 		updateSayori('1','g')
 		cw('s',"Natsuki...")
 	elseif cl == 1846 then
 		cw('mc',"Va bene, va bene.")
 	elseif cl == 1847 then
-		cw('mc',"Posso farla finita.")
+		cw('mc',"Tanto vale togliermi il pensiero.")
 	elseif cl == 1848 then
-		cw('mc',"Ma non è come se avessi molta selezione di cosa leggere...")
+		cw('mc',"Anche se non ho molta scelta su cosa leggere...")
 	elseif cl == 1849 then
-		cw('mc',"Devo solo andare con quello che ho scritto per oggi.")
+		cw('mc',"Userò quella che ho scritto per oggi.")
 	elseif cl == 1850 then
-		cw('bl',"Mi alzo e passo davanti al podio.")
+		cw('bl',"Mi alzo e mi metto davanti al podio.")
 	elseif cl == 1851 then
 		updateNatsuki('2','c',220)
 		updateSayori('1','a',120)
 		updateMonika('1','a',30)
 		updateYuri('1','e',-60)
-		cw('bl',"Tutti hanno gli occhi su di me, facendomi sentire terribilmente a disagio.")
+		cw('bl',"Tutti mi guardano, e mi sento terribilmente a disagio.")
 	elseif cl == 1852 then
 		cw('bl',"Recito la mia poesia.")
 	elseif cl == 1853 then
-		cw('bl',"Visto che non sono esattamente sicuro della mia scrittura, è difficile mettere energia in essa.")
+		cw('bl',"Visto che non ho molta fiducia in ciò che scrivo, faccio fatica a metterci energia.")
 	elseif cl == 1854 then
-		cw('bl',"Nonostante ciò, una volta finita, ricevo applausi comunque.")
+		cw('bl',"Nonostante ciò, quando finisco ricevo comunque un applauso.")
 	elseif cl == 1855 then
-		cw('mc',"Scusate per non essere così brava come gli altri...")
+		cw('mc',"Scusate se non sono bravo come voi...")
 	elseif cl == 1856 then
 		updateMonika('1','a')
 		cw('m',"Non preoccuparti così tanto.")
 	elseif cl == 1857 then
-		cw('m',"Penso che sia meno sulle tue abilità, e più sulla tua mancanza di fiducia nella tua scrittura.")
+		cw('m',"Credo che riguardi meno le tue capacità e più la poca fiducia che hai in ciò che scrivi.")
 	elseif cl == 1858 then
 		cw('m',"È qualcosa che migliorerà col tempo, però.")
 	elseif cl == 1859 then
 		cw('mc',"Sì... Forse.")
 	elseif cl == 1860 then
 		updateMonika('1','j')
-		cw('m',"Bene, allora!")
+		cw('m',"Perfetto, allora!")
 	elseif cl == 1861 then
 		updateMonika('1','a')
 		cw('m',"Resta solo tu, Natsuki.")
@@ -1098,38 +1098,38 @@ function ch2script()
 	elseif cl == 1863 then
 		cw('n',"Vado.")
 	elseif cl == 1864 then
-		cw('bl',"Natsuki si alza dal suo posto con riluttanza e fa la sua strada verso il podio.")
+		cw('bl',"Natsuki si alza con riluttanza e si dirige verso il podio.")
 	elseif cl == 1865 then
 		hideMonika()
 		hideSayori()
 		hideYuri()
 		updateNatsuki('2','c',80)
-		cw('n',"La poesia si chiama...")
+		cw('n',"La poesia si intitola...")
 	elseif cl == 1866 then
 		updateNatsuki('2','q')
-		cw('n',"Si chiama...")
+		cw('n',"Si intitola...")
 	elseif cl == 1867 then
 		updateNatsuki('1','x')
-		cw('n',"P-Perché mi state guardando tutti?!")
+		cw('n',"P-Perché mi state guardando tutti quanti?!")
 	elseif cl == 1868 then
-		cw('m',"Perché stai presentando...")
+		cw('m',"Perché ti stai esibendo...")
 	elseif cl == 1869 then
 		updateNatsuki('2','x')
 		cw('n',"Hmph...")
 	elseif cl == 1870 then
 		updateNatsuki('2','h')
-		cw('n',"Comunque...la poesia si chiama Jump.")
+		cw('n',"Comunque... la poesia si intitola Salto.")
 	elseif cl == 1871 then
-		cw('bl',"Natsuki prende un respiro.")
+		cw('bl',"Natsuki fa un respiro.")
 	elseif cl == 1872 then
 		updateNatsuki('2','c')
-		cw('bl',"Una volta che inizia a recitare la poesia, il suo atteggiamento acido scompare un po'.")
+		cw('bl',"Appena comincia a recitare, la sua aria scontrosa svanisce un po'.")
 	elseif cl == 1873 then
-		cw('bl',"Mentre è ancora un po' poco entusiasta, la sua poesia ha un ritmo e una rima.")
+		cw('bl',"Anche se resta poco convinta, la poesia ha ritmo e rima.")
 	elseif cl == 1874 then
-		cw('bl',"È lo stile trademark di Natsuki, e funziona sorprendentemente bene quando viene parlato ad alta voce.")
+		cw('bl',"È lo stile inconfondibile di Natsuki, e rende benissimo recitato ad alta voce.")
 	elseif cl == 1875 then
-		cw('bl',"Le parole sembrano rimbalzare su e giù, come se diano vita alla poesia.")
+		cw('bl',"Le parole sembrano rimbalzare su e giù, come a dare vita alla poesia.")
 	elseif cl == 1876 then
 		updateNatsuki('2','s')
 		cw('bl',"Natsuki finisce, e tutti applaudono.")
@@ -1137,80 +1137,80 @@ function ch2script()
 		cw('bl',"Torna al suo posto sbuffando.")
 	elseif cl == 1878 then
 		updateMonika('2','a',-40)
-		cw('m',"Non è stata così male, vero?")
+		cw('m',"Non è andata così male, vero?")
 	elseif cl == 1879 then
 		updateNatsuki('5','w')
-		cw('n',"Facile da dire per te...")
+		cw('n',"Facile dirlo, per te...")
 	elseif cl == 1880 then
-		cw('n',"Meglio non mi fate fare di nuovo.")
+		cw('n',"Non fatemelo fare un'altra volta, chiaro?")
 	elseif cl == 1881 then
 		updateMonika('1','d')
-		cw('m',"Ah, bene...")
+		cw('m',"Ah, beh...")
 	elseif cl == 1882 then
-		cw('m',"Ti senti almeno preparata abbastanza da recitare una poesia davanti ad altre persone?")
+		cw('m',"Ti senti almeno abbastanza pronta a recitare una poesia davanti ad altre persone?")
 	elseif cl == 1883 then
 		updateNatsuki('2','c')
-		cw('n',"Voglio dire, farlo davanti ad altre persone sarà molto più facile!")
+		cw('n',"Cioè, davanti agli altri sarà molto più facile!")
 	elseif cl == 1884 then
-		cw('n',"Posso mettere qualunque faccia voglio per altre persone.")
+		cw('n',"Con gli altri posso fare la faccia che voglio.")
 	elseif cl == 1885 then
 		updateNatsuki('2','q')
-		cw('n',"Ma quando sono solo i miei amici...")
+		cw('n',"Ma quando si tratta dei miei amici...")
 	elseif cl == 1886 then
 		cw('n',"È solo...imbarazzante.")
 	elseif cl == 1887 then
 		updateSayori('1','b',200)
-		cw('s',"È una sorpresa, Natsuki...")
+		cw('s',"Che sorpresa, Natsuki...")
 	elseif cl == 1888 then
-		cw('s',"Penso che sarebbe il contrario per me.")
+		cw('s',"Per me sarebbe il contrario, credo.")
 	elseif cl == 1889 then
-		cw('n',"Bene, è così che va, quindi...")
+		cw('n',"Beh, è così e basta, quindi...")
 	elseif cl == 1890 then
 		updateMonika('1','a')
-		cw('m',"Bene, suppongo in quel caso...")
+		cw('m',"Beh, allora immagino che...")
 	elseif cl == 1891 then
-		cw('m',"Non avrai molto da preoccuparti per il festival.")
+		cw('m',"Non avrai granché di cui preoccuparti per il festival.")
 	elseif cl == 1892 then
 		updateNatsuki('2','b')
-		cw('m',"Detto questo, voglio ringraziare tutti per essere venuti.")
+		cw('m',"Detto questo, voglio ringraziarvi tutti per esservi messi in gioco.")
 	elseif cl == 1893 then
-		cw('m',"Potrebbe essere difficile, ma spero che ora abbiate un'idea di come sia.")
+		cw('m',"Sarà dura, ma spero che ora abbiate capito com'è.")
 	elseif cl == 1894 then
 		updateMonika('4','b')
-		cw('m',"Assicuratevi di scegliere una poesia e fare abbastanza pratica prima del festival, ok?")
+		cw('m',"Scegliete una poesia ed esercitatevi a sufficienza prima del festival, ok?")
 	elseif cl == 1895 then
-		cw('m',"Sto facendo volantini, quindi fatemi sapere in anticipo cosa reciterete.")
+		cw('m',"Preparerò i volantini, quindi ditemi in anticipo cosa reciterete.")
 	elseif cl == 1896 then
-		cw('mc',"Che vuoi...")
+		cw('mc',"Uffa...")
 	elseif cl == 1897 then
-		cw('mc',"Probabilmente dovrei trovare un'altra poesia da recitare invece.")
+		cw('mc',"Probabilmente dovrei cercarmi un'altra poesia da recitare.")
 	elseif cl == 1898 then
 		updateMonika('1','j')
 		cw('m',"Va bene anche così!")
 	elseif cl == 1899 then
 		updateMonika('1','a')
-		cw('m',"Non deve essere la tua.")
+		cw('m',"Non dev'essere per forza tua.")
 	elseif cl == 1900 then
-		cw('m',"Sono già piacevolmente sorpresa che tu stia mettendo tutto questo impegno per il club.")
+		cw('m',"Sono già piacevolmente sorpresa da quanto ti stai impegnando per il club.")
 	elseif cl == 1901 then
 		updateMonika('5a')
 		cw('m',"Mi fa davvero felice.")
 	elseif cl == 1902 then
-		cw('mc',"Ah... Sì, nessun problema...")
+		cw('mc',"Ah... figurati, nessun problema...")
 	elseif cl == 1903 then
 		audioUpdate('8')
 		hideSayori()
 		hideNatsuki()
 		updateMonika('4','b',80)
-		cw('m',"Ok, tutti!")
+		cw('m',"Bene, tutti quanti!")
 	elseif cl == 1904 then
-		cw('m',"Penso che sia tutto per oggi.")
+		cw('m',"Per oggi è tutto, direi.")
 	elseif cl == 1905 then
-		cw('m',"So che il festival sta arrivando, ma proviamo a scrivere poesie anche per domani.")
+		cw('m',"So che il festival è vicino, ma proviamo a scrivere poesie anche per domani.")
 	elseif cl == 1906 then
-		cw('m',"È stato funzionando davvero bene finora, quindi mi piacerebbe continuare.")
+		cw('m',"Sta funzionando davvero bene finora, quindi vorrei continuare così.")
 	elseif cl == 1907 then
-		cw('m',"Per il festival, finiremo di pianificare domani, e poi avremo il weekend per prepararci.")
+		cw('m',"Per il festival, domani finiremo i preparativi e poi avremo il weekend per prepararci.")
 	elseif cl == 1908 then
 		cw('m',"Lunedì è il grande giorno!")
 	elseif cl == 1909 then
@@ -1218,70 +1218,70 @@ function ch2script()
 		cw('s',"Non vedo l'ora~!")
 	elseif cl == 1910 then
 		updateYuri('4','b2',200)
-		cw('y',"Posso farla... posso farla...")
+		cw('y',"Ce la posso fare... ce la posso fare...")
 	elseif cl == 1911 then
-		cw('mc',"Bene--")
+		cw('mc',"Allora--")
 	elseif cl == 1912 then
 		hideSayori()
 		hideMonika()
 		hideYuri()
 		cw('bl',"Mi alzo.")
 	elseif cl == 1913 then
-		cw('bl',"Non c'è modo che potrò trovare la stessa entusiasmazione di Sayori e Monika, ma farò del mio meglio per superarlo.")
+		cw('bl',"Non riuscirò mai ad avere l'entusiasmo di Sayori e Monika, ma farò del mio meglio per cavarmela.")
 	elseif cl == 1914 then
 		cw('bl',"Se è per il bene del club...")
 	elseif cl == 1915 then
-		cw('bl',"E impressionare Monika...")
+		cw('bl',"E per fare colpo su Monika...")
 	elseif cl == 1916 then
 		cw('bl',"Allora dovrò fare del mio meglio.")
 	elseif cl == 1917 then
 		updateSayori('1','a',80)
-		cw('mc',"Pronta a andare, Sayori?")
+		cw('mc',"Pronta ad andare, Sayori?")
 	elseif cl == 1918 then
 		updateSayori('1','x')
 		cw('s',"Sì!")
 	elseif cl == 1919 then
 		updateNatsuki('2','d',200)
-		cw('n',"Guardate voi due, sempre andando a casa insieme così.")
+		cw('n',"Guardatevi, voi due: sempre a tornare a casa insieme.")
 	elseif cl == 1920 then
 		updateMonika('5a','',-40)
-		cw('m',"È un po' adorabile, non è così?")
+		cw('m',"È quasi tenero, vero?")
 	elseif cl == 1921 then
 		updateSayori('1','q')
 		cw('s',"Ehehe~")
 	elseif cl == 1922 then
-		cw('mc',"Che vuoi, ragazzi...")
+		cw('mc',"Ma dai, ragazze...")
 	elseif cl == 1923 then
 		scriptJump(1980)
 	elseif cl == 1980 then
-		cw('mc',"Non fateci un gran caso.")
+		cw('mc',"Non fatene una storia.")
 	elseif cl == 1981 then
 		updateNatsuki('2','d',220)
 		updateSayori('1','q',120)
 		updateMonika('5a','',30)
 		updateYuri('1','u',-60)
-		cw('y',"Deve essere un po' bello, però...")
+		cw('y',"Però dev'essere bello, in un certo senso...")
 	elseif cl == 1982 then
 		scriptJump(1924)
 	elseif cl == 1924 then
-		cw('mc',"Bene...")
+		cw('mc',"Beh...")
 	elseif cl == 1925 then
 		cw('mc',"Ah...")
 	elseif cl == 1926 then
-		cw('bl',"Come dovrei rispondere a quello?")
+		cw('bl',"Come dovrei rispondere a una cosa del genere?")
 	elseif cl == 1927 then
 		updateSayori('1','d')
 		cw('s',"Va bene, "..player..", non devi dirlo.")
 	elseif cl == 1928 then
-		cw('mc',"...Qualunque cosa. Andiamo già.")
+		cw('mc',"...Come vuoi. Andiamo, dai.")
 	elseif cl == 1929 then
 		bgUpdate('residential')
 		hideAll()
-		cw('bl',"Cammino a casa con Sayori un'altra volta.")
+		cw('bl',"Torno a casa con Sayori ancora una volta.")
 	elseif cl == 1930 then
-		cw('bl',"Anche se è passato solo pochi giorni, molte cose sono già cambiate.")
+		cw('bl',"Anche se sono passati solo pochi giorni, molte cose sono già cambiate.")
 	elseif cl == 1931 then
-		cw('bl',"Ma oggi, Sayori è un po' più silenziosa del solito sulla strada di casa.")
+		cw('bl',"Ma oggi, mentre torniamo a casa, Sayori è un po' più silenziosa del solito.")
 	elseif cl == 1932 then
 		cw('mc',"Ehi, Sayori...")
 	elseif cl == 1933 then
@@ -1289,41 +1289,41 @@ function ch2script()
 		cw('s',"...")
 	elseif cl == 1934 then
 		updateSayori('1','n')
-		cw('s',"...Scusa! Stavo distruggata!")
+		cw('s',"...Scusa! Ero sovrappensiero!")
 	elseif cl == 1935 then
-		cw('mc',"Ah, niente di strano...")
+		cw('mc',"Ah, ecco perché...")
 	elseif cl == 1936 then
 		updateSayori('1','d')
 		cw('s',"Ehm...")
 	elseif cl == 1937 then
-		cw('s',"Stavo...pensando a qualcosa di prima.")
+		cw('s',"Stavo... pensando a una cosa di prima.")
 	elseif cl == 1938 then
-		cw('s',"Mi piace come noi...")
+		cw('s',"Mi piace che possiamo...")
 	elseif cl == 1939 then
 		updateSayori('1','y')
-		cw('s',"I-Voglio dire...")
+		cw('s',"V-Voglio dire...")
 	elseif cl == 1940 then
-		cw('bl',"Sayori faticaccia con le sue parole.")
+		cw('bl',"Sayori incespica nelle parole.")
 	elseif cl == 1941 then
 		updateSayori('1','a')
-		cw('s',"Quindi...diciamo solo che un giorno, "..ch2_winner.." ha chiesto di andare a casa con te...")
+		cw('s',"Quindi... diciamo che un giorno "..ch2_winner.." ti chieda di tornare a casa con lei...")
 	elseif cl == 1942 then
-		cw('mc',"Che?!")
+		cw('mc',"Eh?!")
 	elseif cl == 1943 then
 		cw('s',"Cosa faresti?")
 	elseif cl == 1944 then
-		cw('mc',"Che tipo di domanda è...?")
+		cw('mc',"Ma che domanda è...?")
 	elseif cl == 1945 then
-		cw('mc',"Stai un po' mettendomi in una posizione difficile...")
+		cw('mc',"Mi stai mettendo in difficoltà, sai...")
 	elseif cl == 1946 then
 		updateSayori('1','y')
 		cw('s',"Ehehe...")
 	elseif cl == 1947 then
-		menutext = "Bene..."
+		menutext = "Beh..."
 		choices = {"Andrei a casa con "..ch2_winner..".","Continuerei ad andare a casa con Sayori."}
 		choice_enable()
 	elseif cl >= 1948 and cl < 1973 then
-		if choicepick == "I would walk home with "..ch2_winner.."." or choicepick == 'n' or choicepick == 'y' then
+		if choicepick == "Andrei a casa con "..ch2_winner.."." or choicepick == 'n' or choicepick == 'y' then
 			if ch2_winner == tr.names[2] or choicepick == 'n' then
 				choicepick = 'n'
 				ch2_end_natsuki()
@@ -1331,16 +1331,16 @@ function ch2script()
 				choicepick = 'y'
 				ch2_end_yuri()
 			end
-		elseif choicepick == "I would still walk home with Sayori." or choicepick == 's' then
+		elseif choicepick == "Continuerei ad andare a casa con Sayori." or choicepick == 's' then
 			choicepick = 's'
 			ch2_end_sayori()
 		end
 		choices = {''}
 		
 	elseif cl == 1973 then
-		cw('bl',"Poi di nuovo, il festival è solo a pochi giorni di distanza...")
+		cw('bl',"D'altra parte, mancano solo pochi giorni al festival...")
 	elseif cl == 1974 then
-		cw('bl',"Chi sa cosa succederà in quel tempo?")
+		cw('bl',"Chissà cosa succederà in questi giorni?")
 	elseif cl == 1975 then
 		fadeOut(1)
 	elseif cl >= 1976 and cl < 1980 then
@@ -1352,41 +1352,41 @@ function ch2_end_sayori()
 	if cl == 1948 then
 		cw('mc',"Sayori...")
 	elseif cl == 1949 then
-		cw('mc',"Pensi davvero che ti lascerei per "..ch2_winner.."?")
+		cw('mc',"Pensi davvero che ti abbandonerei per "..ch2_winner.."?")
 	elseif cl == 1950 then
 		updateSayori('1','e')
 		cw('s',"Eh?!")
 	elseif cl == 1951 then
-		cw('s',"B-Però...")
+		cw('s',"M-Ma...")
 	elseif cl == 1952 then
 		if ch2_winner == tr.names[2] then
-			cw('s',"È così carina e divertente da stare con lei...")
+			cw('s',"È così carina, ed è divertente stare con lei...")
 		else
 			cw('s',"È così bella e intelligente...")
 		end
 	elseif cl == 1953 then
-		cw('mc',"Che vuoi...")
+		cw('mc',"Ma dai...")
 	elseif cl == 1954 then
-		cw('mc',"La vedo già nel club ogni giorno.")
+		cw('mc',"La vedo già al club ogni giorno.")
 	elseif cl == 1955 then
-		cw('mc',"Comunque, ti piace sempre davvero andare a casa insieme...")
+		cw('mc',"E poi sembri sempre così contenta di tornare a casa insieme...")
 	elseif cl == 1956 then
-		cw('mc',"Non lo rovinerei solo per te.")
+		cw('mc',"Non te lo rovinerei così.")
 	elseif cl == 1957 then
 		updateSayori('1','y')
-		cw('s',"Sei così stupida, "..player.."...")
+		cw('s',"Sei proprio sciocco, "..player.."...")
 	elseif cl == 1958 then
-		cw('s',"Pensi troppo a me a volte.")
+		cw('s',"A volte ti preoccupi troppo per me.")
 	elseif cl == 1959 then
-		cw('s',ch2_winner.." lo meriterebbe se lo volesse, quindi...")
+		cw('s',ch2_winner.." se lo meriterebbe, se lo desiderasse, quindi...")
 	elseif cl == 1960 then
 		cw('mc',"Sayori, ho già deciso.")
 	elseif cl == 1961 then
-		cw('mc',"Non riesco proprio a capire a volte...")
+		cw('mc',"A volte proprio non ti capisco.")
 	elseif cl == 1962 then
 		cw('s',"Scusa...")
 	elseif cl == 1963 then
-		cw('mc',"Comunque, qual è il punto di speculare su qualcosa che non succederà mai?")
+		cw('mc',"E poi, che senso ha fare ipotesi su qualcosa che non succederà mai?")
 	elseif cl == 1964 then
 		updateSayori('1','k')
 		cw('s',"Hm...")
@@ -1394,9 +1394,9 @@ function ch2_end_sayori()
 		hideSayori()
 		cw('bl',"La conversazione si spegne.")
 	elseif cl == 1966 then
-		cw('bl',"È un po' una cosa strana che Sayori ci tenga così...")
+		cw('bl',"È strano che Sayori ci tenga così tanto...")
 	elseif cl == 1967 then
-		cw('bl',"Ma voglio rispettarla e mantenerla felice anche.")
+		cw('bl',"Ma voglio rispettarla, e voglio anche che sia felice.")
 	elseif cl == 1968 then
 		scriptJump(1973)
 	end
@@ -1406,14 +1406,14 @@ function ch2_end_natsuki()
 	if cl == 1948 then
 		cw('mc',"Andare a casa con Natsuki, eh...")
 	elseif cl == 1949 then
-		cw('bl',"Perché il pensiero di quello mi fa battere il cuore...?")
+		cw('bl',"Perché il solo pensiero mi fa battere il cuore...?")
 	elseif cl == 1950 then
 		cw('mc',"Voglio dire...")
 	elseif cl == 1951 then
-		cw('mc',"Penso che avrei paura di cosa mi farebbe se le dicessi di no...")
+		cw('mc',"Credo che avrei paura di cosa mi farebbe se rifiutassi...")
 	elseif cl == 1952 then
 		updateSayori('1','x')
-		cw('s',"Non è così carina e divertente da stare con lei?")
+		cw('s',"Non è così carina, ed è divertente stare con lei?")
 	elseif cl >= 1953 then
 		ch2_end_shared()
 	end
@@ -1423,11 +1423,11 @@ function ch2_end_yuri()
 	if cl == 1948 then
 		cw('mc',"Andare a casa con Yuri, eh...")
 	elseif cl == 1949 then
-		cw('bl',"Perché il pensiero di quello mi fa battere il cuore...?")
+		cw('bl',"Perché il solo pensiero mi fa battere il cuore...?")
 	elseif cl == 1950 then
 		cw('mc',"Voglio dire...")
 	elseif cl == 1951 then
-		cw('mc',"Visto quanto è difficile per lei socializzare, mi sentirei terribile se le dicessi di no, quindi...")
+		cw('mc',"Visto quanto le è difficile socializzare, mi sentirei in colpa a dirle di no, quindi...")
 	elseif cl == 1952 then
 		updateSayori('1','x')
 		cw('s',"Non è così bella e intelligente?")
@@ -1443,29 +1443,29 @@ function ch2_end_shared()
 		updateSayori('4','s')
 		cw('s',"Ahaha! L'hai ammesso!")
 	elseif cl == 1955 then
-		cw('mc',"Che vuoi...")
+		cw('mc',"Ma dai...")
 	elseif cl == 1956 then
-		cw('mc',"Non c'è nemmeno il punto di speculare su qualcosa che non succederà mai.")
+		cw('mc',"Non ha proprio senso fare ipotesi su qualcosa che non succederà mai.")
 	elseif cl == 1957 then
 		updateSayori('1','d')
-		cw('s',"Bene, forse...")
+		cw('s',"Beh, forse...")
 	elseif cl == 1958 then
-		cw('s',"Ma mi piace solo immaginarlo.")
+		cw('s',"Ma mi piace pensarci.")
 	elseif cl == 1959 then
 		updateSayori('1','y')
-		cw('s',"Non è per molto che non avrai bisogno di me, lo sai?")
+		cw('s',"Tra non molto non avrai più bisogno di me, sai?")
 	elseif cl == 1960 then
-		cw('mc',"Avere bisogno di te...?")
+		cw('mc',"Bisogno di te...?")
 	elseif cl == 1961 then
 		cw('mc',"Sayori...")
 	elseif cl == 1962 then
-		cw('mc',"Non riesco a capire come stai vedendo le cose nella tua testa in questo momento.")
+		cw('mc',"Non riesco a capire cosa ti passa per la testa in questo momento.")
 	elseif cl == 1963 then
 		cw('s',"Scusa...")
 	elseif cl == 1964 then
-		cw('mc',"Ognuno è diverso...")
+		cw('mc',"Siamo tutti diversi...")
 	elseif cl == 1965 then
-		cw('mc',"Nessuno nel club è una sostituzione per te.")
+		cw('mc',"Nessuno al club può prendere il tuo posto.")
 	elseif cl == 1966 then
 		updateSayori('1','k')
 		cw('s',"Hmm...")
@@ -1473,14 +1473,14 @@ function ch2_end_shared()
 		cw('s',"Se lo dici tu...")
 	elseif cl == 1968 then
 		hideSayori()
-		cw('bl',"La conversazione si spegne, e mi sento a disagio.")
+		cw('bl',"La conversazione si spegne, e resto con un senso di disagio.")
 	elseif cl == 1969 then
-		cw('bl',"Ma era un po' colpa sua per avermi intrappolato con una domanda così strana...")
+		cw('bl',"Ma è stata un po' lei a mettermi in trappola con quella domanda strana...")
 	elseif cl == 1970 then
-		cw('bl',"Non posso semplicemente mentirle.")
+		cw('bl',"Non posso mentirle così.")
 	elseif cl == 1971 then
-		cw('bl',"Ma se c'è qualcosa che la fa felice, mi piacerebbe togliergelo.")
+		cw('bl',"Ma se c'è qualcosa che la rende felice, odierei togliergliela.")
 	elseif cl == 1972 then
-		cw('bl',"È per questo che ho detto che non c'è il punto di speculare.")
+		cw('bl',"È per questo che ho detto che non ha senso fare ipotesi.")
 	end
 end

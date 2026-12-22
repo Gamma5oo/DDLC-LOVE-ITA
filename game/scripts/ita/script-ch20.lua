@@ -9,32 +9,32 @@ function ch20script()
 	if cl == 1 then
 	audioUpdate('2')
 	bgUpdate('residential')
-	bl "È un giorno scolastico ordinario, come ogni altro."
+	bl "È una normale giornata di scuola, come tante altre."
 	elseif cl == 2 then
 	bl "Le mattine sono di solito le peggiori, con tutte le coppie e i gruppi di amici che camminano verso la scuola insieme."
 	elseif cl == 3 then
-	bl "Intanto, io vado sempre a scuola da solo."
+	bl "Io, invece, sono sempre andato a scuola da solo."
 	elseif cl == 4 then
 	bl "Mi ripeto sempre che è ora di conoscere qualche ragazza o qualcosa del genere..."
 	elseif cl == 5 then
-	bl "Ma non ho alcuna motivazione per entrare in un club."
+	bl "Ma non ho nessuna voglia di entrare in un club."
 	elseif cl == 6 then
-	bl "Sono perfettamente contento di cavarmela con la mediocrità, passando il mio tempo libero con i giochi e gli anime."
+	bl "Mi va benissimo cavarmela nella media, passando il tempo libero tra videogiochi e anime."
 	elseif cl == 7 then
-	bl "C'è sempre il club di anime, ma non ci saranno ragazze lì in ogni caso..."
+	bl "C'è sempre il club di anime, ma tanto non ci sarebbe nessuna ragazza..."
 	elseif cl == 8 then
 	bgUpdate('class')
 	bl "La giornata scolastica è ordinaria come sempre, e finisce prima che me ne accorga."
 	elseif cl == 9 then
-	bl "Dopo aver riposto le mie cose, fissaccio il muro, cercando un briciolo di motivazione."
+	bl "Dopo aver messo via le mie cose, fisso il muro con sguardo vuoto, in cerca di un briciolo di motivazione."
 	elseif cl == 10 then
 	mc "Club..."
 	elseif cl == 11 then
-	bl "Non ci sono davvero nessuno che mi interessi."
+	bl "Non ce n'è davvero nessuno che mi interessi."
 	elseif cl == 12 then
-	bl "Peraltro, la maggior parte di loro sarebbe probabilmente troppo esigente per me per volerli gestire."
+	bl "Inoltre, la maggior parte sarebbe probabilmente troppo impegnativa perché io abbia voglia di starle dietro."
 	elseif cl == 13 then
-	bl "Immagino di non avere altra scelta che iniziare con il club di anime..."
+	bl "Immagino di non avere altra scelta se non iniziare con il club di anime..."
 	elseif cl == 14 then
 	cw('???',"..."..player.."?")
 	elseif cl == 15 then
@@ -45,62 +45,62 @@ function ch20script()
 	mc "...Monika?"
 	elseif cl == 17 then
 	updateMonika('1','b')
-	m "Che meraviglia, non mi aspettavo di vederti qui!"
+	m "Oddio, non mi aspettavo proprio di vederti qui!"
 	elseif cl == 18 then
 	updateMonika('5a')
 	m "È passato un po' di tempo, giusto?"
 	elseif cl == 19 then
 	mc "Ah..."
 	elseif cl == 20 then
-	mc "Sì, è passato."
+	mc "Sì, un bel po'."
 	elseif cl == 21 then
 	bl "Monika sorride dolcemente."
 	elseif cl == 22 then
-	bl "Ci conosciamo - beh, raramente abbiamo parlato, ma eravamo nella stessa classe l'anno scorso."
+	bl "Ci conosciamo - beh, ci siamo parlati raramente, ma l'anno scorso eravamo nella stessa classe."
 	elseif cl == 23 then
 	bl "Monika era probabilmente la ragazza più popolare della classe - intelligente, bella, atletica."
 	elseif cl == 24 then
 	bl "Praticamente, completamente fuori dalla mia portata."
 	elseif cl == 25 then
-	bl "Quindi, il fatto che mi sorrida così sinceramente fa sentire un po'..."
+	bl "Quindi, il fatto che mi sorrida così sinceramente mi fa sentire un po'..."
 	elseif cl == 26 then
-	mc "Cosa sei venuta a fare qui, in ogni caso?"
+	mc "Comunque, che ci fai qui?"
 	elseif cl == 27 then
 	updateMonika('1','a')
-	m "Ah, stavo cercando alcuni materiali da usare per il mio club."
+	m "Ah, stavo cercando del materiale da usare per il mio club."
 	elseif cl == 28 then
 	updateMonika('1','d')
 	m "Sai se c'è carta colorata qui dentro?"
 	elseif cl == 29 then
 	m "O pennarelli?"
 	elseif cl == 30 then
-	mc "Immagina che potresti controllare l'armadio."
+	mc "Potresti provare a guardare nell'armadio."
 	elseif cl == 31 then
 	mc "...Sei nel club di dibattito, giusto?"
 	elseif cl == 32 then
 	updateMonika('5a')
-	m "Ahaha, a proposito di quello..."
+	m "Ahaha, a proposito..."
 	elseif cl == 33 then
 	m "In realtà ho lasciato il club di dibattito."
 	elseif cl == 34 then
-	mc "Davvero? Hai lasciato?"
+	mc "Davvero? L'hai lasciato?"
 	elseif cl == 35 then
 	m "Sì..."
 	elseif cl == 36 then
 	updateMonika('2','e')
-	m "Per essere onesta, non posso sopportare tutta la politica attorno ai club principali."
+	m "A essere onesta, non sopporto tutta la politica che c'è intorno ai club più importanti."
 	elseif cl == 37 then
-	m "Sembra che sia solo litigare sul budget e sulla pubblicità e su come prepararsi per gli eventi..."
+	m "Non si fa altro che discutere di budget, pubblicità e di come prepararsi agli eventi..."
 	elseif cl == 38 then
-	m "Preferirei molto prendere qualcosa che mi piace personalmente e farne qualcosa di speciale."
+	m "Preferisco di gran lunga dedicarmi a qualcosa che mi piace davvero e farne qualcosa di speciale."
 	elseif cl == 39 then
-	mc "In tal caso, quale club hai deciso di unirti?"
+	mc "E a quale club hai deciso di iscriverti, allora?"
 	elseif cl == 40 then
 	updateMonika('1','b')
 	m "In realtà, ne sto fondando uno nuovo!"
 	elseif cl == 41 then
 	sfxplay('s_kill_glitch1s')
-	m "Un club di letteratura!"
+	m "Un Club di Letteratura!"
 	elseif cl == 42 then
 	mc "Letteratura...?"
 	elseif cl == 43 then
@@ -115,9 +115,9 @@ function ch20script()
 	elseif cl == 47 then
 	m "È un po' imbarazzante, ma siamo solo in tre finora."
 	elseif cl == 48 then
-	m "È davvero difficile trovare nuovi membri per qualcosa che suona così noioso..."
+	m "È davvero difficile trovare nuovi membri per qualcosa che sembra così noioso..."
 	elseif cl == 49 then
-	mc "Beh, posso capirlo..."
+	mc "Beh, lo capisco..."
 	elseif cl == 50 then
 	updateMonika('3','d')
 	m "Ma non è affatto noioso, lo sai!"
@@ -125,7 +125,7 @@ function ch20script()
 	m "La letteratura può essere qualsiasi cosa. Lettura, scrittura, poesia..."
 	elseif cl == 52 then
 	updateMonika('3','e')
-	m "Voglio dire, una delle mie membri tiene la sua collezione di manga nella sala del club..."
+	m "Voglio dire, una delle ragazze del club tiene persino la sua collezione di manga nella sala del club..."
 	elseif cl == 53 then
 	mc "Aspetta... davvero?"
 	elseif cl == 54 then
@@ -133,13 +133,13 @@ function ch20script()
 	m "Sì, è divertente, no?"
 	elseif cl == 55 then
 	updateMonika('2','e')
-	m "Insiste sempre sul fatto che il manga è anche letteratura."
+	m "Insiste sempre che anche i manga sono letteratura."
 	elseif cl == 56 then
 	m "Voglio dire, non ha torto, immagino..."
 	elseif cl == 57 then
 	m "E poi, un membro è un membro, giusto?"
 	elseif cl == 58 then
-	bl "...Monika ha detto \"lei\"?"
+	bl "...Monika ha detto «lei»?"
 	elseif cl == 59 then
 	updateMonika('1','a')
 	cw('m',"Ehi, "..player.."...")
@@ -153,44 +153,44 @@ function ch20script()
 	m "In tal caso..."
 	elseif cl == 64 then
 	updateMonika('5a')
-	m "C'è la possibilità che tu possa farmi un grande favore?"
+	m "Potresti farmi un grande favore?"
 	elseif cl == 65 then
-	m "Non ti chiederò di unirti, ma..."
+	m "Non ti chiederò di iscriverti, ma..."
 	elseif cl == 66 then
-	m "Se potessi almeno visitare il mio club, mi farebbe davvero piacere."
+	m "Se potessi almeno passare a vedere il mio club, mi faresti davvero felice."
 	elseif cl == 67 then
 	m "Per favore?"
 	elseif cl == 68 then
 	mc "Ehm..."
 	elseif cl == 69 then
-	bl "Beh, immagino di non avere alcuna ragione per rifiutare..."
+	bl "Beh, immagino di non avere nessun motivo per rifiutare..."
 	elseif cl == 70 then
-	bl "Poi, come potrei mai rifiutare qualcuno come Monika?"
+	bl "E poi, come potrei mai dire di no a una come Monika?"
 	elseif cl == 71 then
-	mc "Va bene, immagino che potrei darci un'occhiata."
+	mc "Va bene, penso di poter dare un'occhiata."
 	elseif cl == 72 then
 	updateMonika('1','k')
 	m "Aah, fantastico!"
 	elseif cl == 73 then
 	updateMonika('1','b')
-	cw('m',"Sei davvero dolce, "..player..", lo sai?"")
+	cw('m',"Sei davvero dolce, "..player..", lo sai?")
 	elseif cl == 74 then
-	mc "I-Non è niente, davvero..."
+	mc "N-non è niente, davvero..."
 	elseif cl == 75 then
 	updateMonika('1','a')
 	m "Andiamo, allora?"
 	elseif cl == 76 then
-	m "Cercò i materiali un'altra volta - tu sei più importante."
+	m "Cercherò il materiale un'altra volta - tu sei più importante."
 
 	elseif cl == 77 then
 	audioUpdate('0')
 	bgUpdate('corridor')
 	hideMonika()
-	bl "E così, oggi segna il giorno in cui ho vendato la mia anima a Monika e al suo sorriso irresistibile."
+	bl "E così, oggi è il giorno in cui ho venduto la mia anima a Monika e al suo sorriso irresistibile."
 	elseif cl == 78 then
-	bl "Seguo timidamente Monika per la scuola e su per le scale - una sezione della scuola che raramente visito, essendo generalmente usata per le classi di terzo anno e attività."
+	bl "Seguo Monika con timidezza per la scuola e su per le scale, in una parte dell'edificio che frequento di rado, usata soprattutto per le classi del terzo anno e le loro attività."
 	elseif cl == 79 then
-	bl "Monika, piena di energia, apre la porta dell'aula."
+	bl "Monika, piena di energia, spalanca la porta dell'aula."
 	
 	elseif cl == 80 then
 	if autoskip > 0 or m_chance > 0 then
@@ -208,59 +208,59 @@ function ch20script()
 	updateMonika('3','b',-40,0)
 	updateYuri('2','t',200)
 	sfxplay('glitch1s')
-	cw('Girl 1',"Eh?")
+	cw('Ragazza 1',"Eh?")
 	elseif cl == 82 then
-	cw('Girl 1',"Un... un ospite?"")
+	cw('Ragazza 1',"Un... un ospite?")
 	elseif cl == 83 then
 	updateNatsuki('4','c',80)
-	cw('Girl 2',"Davvero? Hai portato un ragazzo?"")
+	cw('Ragazza 2',"Davvero? Hai portato un ragazzo?")
 	elseif cl == 84 then
-	cw('Girl 2',"Un modo per uccidere l'atmosfera."")
+	cw('Ragazza 2',"Così rovini l'atmosfera.")
 	elseif cl == 85 then
 	updateMonika('3','m')
-	m "Non essere scema, Natsuki..."
+	m "Non essere cattiva, Natsuki..."
 	elseif cl == 86 then
 	updateMonika('3','b')
-	cw('m',"...Ma comunque, benvenuta al club, "..player.."!")
+	cw('m',"...Ma comunque, benvenuto al club, "..player.."!")
 	elseif cl == 87 then
 	updateMonika('3','a')
 	cw('mc',"...")
 	elseif cl == 88 then
-	bl "Tutte le parole mi sfuggono in questa situazione."
+	bl "Non trovo le parole in questa situazione."
 	elseif cl == 89 then
 	bl "Questo club..."
 	elseif cl == 90 then
 	bl "...è pieno di ragazze incredibilmente carine!!"
 	elseif cl == 91 then
 	updateNatsuki('5','c')
-	cw('Girl 2',"Allora, lasciami indovinare...")
+	cw('Ragazza 2',"Allora, fammi indovinare...")
 	elseif cl == 92 then
-	cw('Girl 2',"Sei il fidanzato di Monika, giusto?"")
+	cw('Ragazza 2',"Sei il fidanzato di Monika, giusto?")
 	elseif cl == 93 then
 	mc "Che--"
 	elseif cl == 94 then
 	mc "No, non lo sono!"
 	elseif cl == 95 then
 	updateYuri('2','l')
-	cw('Girl 1',"Natsuki...")
+	cw('Ragazza 1',"Natsuki...")
 	elseif cl == 96 then
-	bl "La ragazza con l'atteggiamento acido, il cui nome è apparentemente Natsuki, è una che non riconosco."
+	bl "La ragazza dall'aria scontrosa, che a quanto pare si chiama Natsuki, non la conosco."
 	elseif cl == 97 then
-	bl "La sua piccola statura mi fa pensare che sia probabilmente una prima anno."
+	bl "La sua statura minuta mi fa pensare che sia probabilmente una studentessa del primo anno."
 	elseif cl == 98 then
 	updateMonika('2','l')
 	m "A-Comunque, questa è Natsuki, energica come sempre..."
 	elseif cl == 99 then
 	updateMonika('2','b')
-	m "E questa è Yuri, la Vice Presidente!"
+	m "E questa è Yuri, la Vicepresidente!"
 	elseif cl == 100 then
 	updateMonika('2','a')
 	updateYuri('4','a2')
-	y "I-È bello incontrarti..."
+	y "P-piacere di conoscerti..."
 	elseif cl == 101 then
-	bl "Yuri, che appare comparativamente più matura e timida, sembra avere difficoltà a stare al passo con qualcuno come Natsuki."
+	bl "Yuri, che in confronto sembra più matura e timida, sembra fare fatica a stare al passo con una come Natsuki."
 	elseif cl == 102 then
-	mc "Sì... È bello incontrare entrambe."
+	mc "Sì... Piacere di conoscervi entrambe."
 	elseif cl == 103 then
 	updateMonika('1','a')
 	cw('m',"Allora, ho incontrato "..player.." in un'aula, e ha deciso di venire a vedere il club.")
@@ -270,7 +270,7 @@ function ch20script()
 	updateNatsuki('4','e')
 	n "Aspetta! Monika!"
 	elseif cl == 106 then
-	n "Non ti avevo detto di farmi sapere in anticipo prima di portare qualcuno di nuovo?"
+	n "Non ti avevo detto di avvisarmi prima di portare qualcuno di nuovo?"
 	elseif cl == 107 then
 	updateNatsuki('4','q')
 	n "Stavo per... beh, lo sai..."
@@ -278,50 +278,50 @@ function ch20script()
 	updateMonika('1','e')
 	m "Scusa, scusa!"
 	elseif cl == 109 then
-	m "Non l'ho dimenticato, ma ho semplicemente incontrato lui."
+	m "Non me n'ero dimenticata, ma mi è capitato di incontrarlo."
 	elseif cl == 110 then
 	updateYuri('1','a')
-	y "In tal caso, dovrei almeno fare un po' di tè, giusto?"
+	y "In quel caso, dovrei almeno preparare del tè, giusto?"
 	elseif cl == 111 then
 	updateMonika('1','b')
 	m "Sì, sarebbe fantastico!"
 	elseif cl == 112 then
-	cw('m',"Perché non vi sedete, "..player.."?")
+	cw('m',"Perché non vieni a sederti, "..player.."?")
 	elseif cl == 113 then
 	hideAll()
-	bl "Le ragazze hanno alcuni banchi disposti per formare un tavolo."
+	bl "Le ragazze hanno sistemato alcuni banchi a formare un tavolo."
 	elseif cl == 114 then
-	bl "Yuri cammina verso l'angolo della stanza e apre l'armadio."
+	bl "Yuri va nell'angolo della stanza e apre l'armadio."
 	elseif cl == 115 then
-	bl "Intanto, Monika e Natsuki si siedono di fronte l'altra."
+	bl "Intanto, Monika e Natsuki si siedono una di fronte all'altra."
 	elseif cl == 116 then
-	bl "Ancora sentendomi a disagio, prendo un posto accanto a Monika."
+	bl "Ancora a disagio, mi siedo accanto a Monika."
 	elseif cl == 117 then
 	updateMonika('1','a',80)
 	m "Allora, so che non avevi davvero in programma di venire qui..."
 	elseif cl == 118 then
-	m "Ma ci assicureremo che ti senta a casa, ok?"
+	m "Ma faremo in modo che tu ti senta come a casa tua, ok?"
 	elseif cl == 119 then
 	updateMonika('1','j')
-	m "Come presidente del Club di Letteratura, è mio dovere rendere il club divertente ed emozionante per tutti!"
+	m "Come Presidente del Club di Letteratura, è mio dovere rendere il club divertente ed emozionante per tutti!"
 	elseif cl == 120 then
 	mc "Sono sorpreso che non ci siano ancora più persone nel club."
 	elseif cl == 121 then
-	mc "Deve essere difficile iniziare un nuovo club."
+	mc "Dev'essere difficile fondare un nuovo club."
 	elseif cl == 122 then
 	updateMonika('3','b')
-	m "Potresti metterlo in quel modo."
+	m "Si può dire così."
 	elseif cl == 123 then
-	m "Non molte persone sono molto interessate a mettere fuori tutti gli sforzi per iniziare qualcosa di completamente nuovo..."
+	m "Non sono in molti a voler impegnarsi così tanto per creare qualcosa di completamente nuovo..."
 	elseif cl == 124 then
-	m "Soprattutto quando è qualcosa che non attira la tua attenzione, come la letteratura."
+	m "Soprattutto quando si tratta di qualcosa che non attira subito l'attenzione, come la letteratura."
 	elseif cl == 125 then
-	m "Bisogna lavorare sodo per convincere le persone che si sono divertenti e utili."
+	m "Bisogna impegnarsi molto per convincere la gente che quello che fai è divertente e ne vale la pena."
 	elseif cl == 126 then
 	m "Ma rende gli eventi scolastici, come il festival, ancora più importanti."
 	elseif cl == 127 then
 	updateMonika('2','k')
-	m "Sono fiduciosa che possiamo tutti davvero far crescere questo club prima di diplomarci!"
+	m "Sono fiduciosa che insieme possiamo davvero far crescere questo club prima di diplomarci!"
 	elseif cl == 128 then
 	m "Giusto, Natsuki?"
 	elseif cl == 129 then
@@ -329,31 +329,31 @@ function ch20script()
 	updateMonika('2','k',150)
 	n "Beh..."
 	elseif cl == 130 then
-	n "...Immagino."
+	n "...Suppongo di sì."
 	elseif cl == 131 then
-	bl "Natsuki acconsente riluttante."
+	bl "Natsuki annuisce a malincuore."
 	elseif cl == 132 then
 	bl "Ragazze così diverse, tutte interessate allo stesso obiettivo..."
 	elseif cl == 133 then
-	bl "Monika deve aver lavorato davvero duro solo per trovare queste due."
+	bl "Monika deve essersi impegnata davvero tanto solo per trovare queste due."
 	elseif cl == 134 then
-	bl "Yuri torna al tavolo, portando un servizio di tè."
+	bl "Yuri torna al tavolo portando un servizio da tè."
 	elseif cl == 135 then
-	bl "Colloca con cura una tazza di tè davanti a ciascuno di noi prima di posare il teiera in mezzo."
+	bl "Mette con cura una tazza davanti a ciascuno di noi, poi posa la teiera in mezzo."
 	elseif cl == 136 then
 	hideNatsuki()
 	hideMonika()
 	updateYuri('1','a',10)
-	mc "Tieni un intero servizio di tè in questa aula?"
+	mc "Tieni un intero servizio da tè in quest'aula?"
 	elseif cl == 137 then
-	y "Non preoccuparti, i insegnanti ci hanno dato il permesso."
+	y "Non preoccuparti, gli insegnanti ci hanno dato il permesso."
 	elseif cl == 138 then
-	y "Dopotutto, non aiuta una tazza calda di tè a godersi un buon libro?"
+	y "Dopotutto, una tazza di tè caldo non aiuta a godersi un buon libro?"
 	elseif cl == 139 then
-	mc "Ah... I-Immagino..."
+	mc "Ah... c-credo di sì..."
 	elseif cl == 140 then
 	updateMonika('4','a',150)
-	m "Ehehe, non lasciate che vi intimidiscano, Yuri sta solo cercando di impressionarti."
+	m "Ehehe, non farti intimidire: Yuri sta solo cercando di impressionarti."
 	elseif cl == 141 then
 	updateYuri('3','n')
 	y "Eh?! N-Non è..."
@@ -361,91 +361,91 @@ function ch20script()
 	bl "Offesa, Yuri distoglie lo sguardo."
 	elseif cl == 143 then
 	updateYuri('4','b2')
-	y "Intendevo dire che, lo sai..."
+	y "Volevo dire che, sai..."
 	elseif cl == 144 then
 	mc "Ti credo."
 	elseif cl == 145 then
-	mc "Beh, tè e lettura potrebbero non essere un passatempo per me, ma almeno godono il tè."
+	mc "Beh, tè e lettura non saranno il mio passatempo preferito, ma il tè almeno mi piace."
 	elseif cl == 146 then
 	updateYuri('2','u')
 	y "Sono felice..."
 	elseif cl == 147 then
-	bl "Yuri sorride debolmente a se stessa con sollievo."
+	bl "Yuri accenna un sorriso, sollevata."
 	elseif cl == 148 then
 	hideMonika()
 	updateYuri('1','a',80)
-	cw('y',"Allora, "..player..", che tipo di cose ti piace leggere?"")
+	cw('y',"Allora, "..player..", che cosa ti piace leggere?")
 	elseif cl == 149 then
 	mc "Beh... Ah..."
 	elseif cl == 150 then
-	bl "Considerando quanto poco ho letto negli ultimi anni, non ho davvero un buon modo per rispondere a quello."
+	bl "Considerando quanto poco ho letto negli ultimi anni, non so davvero come rispondere."
 	elseif cl == 151 then
 	mc "...Manga..."
 	elseif cl == 152 then
-	bl "Borbottavo piano a me stesso, mezzo scherzoso."
+	bl "Mormoro piano tra me e me, mezzo scherzando."
 	elseif cl == 153 then
 	updateNatsuki('1','c',-50)
-	bl "La testa di Natsuki si alza improvvisamente."
+	bl "Natsuki alza di scatto la testa."
 	elseif cl == 154 then
-	bl "Sembra che voglia dire qualcosa, ma resta silenziosa."
+	bl "Sembra voglia dire qualcosa, ma resta in silenzio."
 	elseif cl == 155 then
 	hideNatsuki()
 	updateYuri('3','u')
-	y "N-Non molto lettrice, immagino..."
+	y "N-non sei un gran lettore, immagino..."
 	elseif cl == 156 then
-	mc "...Beh, può cambiare..."
+	mc "...Beh, questo può cambiare..."
 	elseif cl == 157 then
 	bl "Cosa sto dicendo?"
 	elseif cl == 158 then
-	bl "Ho parlato senza pensare dopo aver visto il triste sorriso di Yuri."
+	bl "Ho parlato senza pensare, dopo aver visto il sorriso triste di Yuri."
 	elseif cl == 159 then
-	mc "Comunque, cosa ne dici tu, Yuri?"
+	mc "Comunque, e tu, Yuri?"
 	elseif cl == 160 then
 	updateYuri('1','l')
-	y "Beh, lasciami vedere..."
+	y "Beh, vediamo..."
 	elseif cl == 161 then
-	bl "Yuri traccia il bordo della sua tazza di tè con il dito."
+	bl "Yuri segue con un dito il bordo della sua tazza."
 	elseif cl == 162 then
 	updateYuri('1','a')
 	y "I miei preferiti sono di solito romanzi che costruiscono mondi fantasy profondi e complessi."
 	elseif cl == 163 then
-	y "Il livello di creatività e artigianato dietro di loro è ammazzante per me."
+	y "La creatività e la cura con cui sono costruiti mi lasciano senza parole."
 	elseif cl == 164 then
 	updateYuri('1','f')
-	y "E raccontare una buona storia in un mondo così estraneo è ugualmente impressionante."
+	y "E raccontare una bella storia in un mondo così diverso dal nostro è altrettanto impressionante."
 	elseif cl == 165 then
-	bl "Yuri continua, chiaramente appassionata della sua lettura."
+	bl "Yuri continua a parlare, con evidente passione per ciò che legge."
 	elseif cl == 166 then
-	bl "Sembra così riservata e timida dal momento in cui ho camminato dentro, ma è ovvio dal modo in cui i suoi occhi si illuminano che trova il suo comfort nel mondo dei libri, non delle persone."
+	bl "Da quando sono entrato sembrava così riservata e timida, ma dal modo in cui le si illuminano gli occhi è chiaro che si sente a suo agio nel mondo dei libri, non tra la gente."
 	elseif cl == 167 then
 	updateYuri('2','m')
-	y "Ma lo sai, mi piace molte cose."
+	y "Ma sai, mi piacciono molte cose."
 	elseif cl == 168 then
-	y "Le storie con elementi psicologici profondi di solito mi immergono anche."
+	y "Anche le storie con forti elementi psicologici mi coinvolgono molto."
 	elseif cl == 169 then
 	updateYuri('2','a')
-	y "Non è ammazzante come uno scrittore può così deliberatamente sfruttare la tua mancanza di immaginazione per buttarti completamente fuori dalla finestra?"
+	y "Non è incredibile come uno scrittore possa sfruttare di proposito i limiti della tua immaginazione per coglierti completamente di sorpresa?"
 	elseif cl == 170 then
-	y "Comunque, ho letto molto horror ultimamente..."
+	y "Comunque, ultimamente leggo molti horror..."
 	elseif cl == 171 then
 	mc "Ah, ho letto un libro horror una volta..."
 	elseif cl == 172 then
-	bl "Afferrano disperatamente qualcosa che posso relazionare al livello minimo."
+	bl "Mi aggrappo disperatamente a qualcosa a cui possa relazionarmi, anche solo un po'."
 	elseif cl == 173 then
-	bl "A questo ritmo, Yuri potrebbe tanto bene essere avere una conversazione con una roccia."
+	bl "Di questo passo, tanto varrebbe che Yuri parlasse con una roccia."
 	elseif cl == 174 then
 	updateMonika('1','j',200)
-	m "Ahaha. Lo avrei aspettato da te, Yuri."
+	m "Ahaha. Me lo aspettavo, da te, Yuri."
 	elseif cl == 175 then
 	updateMonika('1','a')
-	m "Si adatta alla tua personalità."
+	m "È in linea con il tuo carattere."
 	elseif cl == 176 then
 	updateYuri('1','a')
-	y "Oh, è così?"
+	y "Oh, davvero?"
 	elseif cl == 177 then
-	y "Davvero, se una storia mi fa pensare, o mi porta in un altro mondo, allora davvero non posso lasciarlo andare."
+	y "Davvero, se una storia mi fa pensare o mi porta in un altro mondo, non riesco proprio a smettere di leggerla."
 	elseif cl == 178 then
-	y "L'horror surreale è spesso molto riuscito nel cambiare il modo in cui guardi il mondo, anche solo per un breve momento."
+	y "L'horror surreale riesce spesso a cambiare il modo in cui guardi il mondo, anche solo per un breve momento."
 	elseif cl == 179 then
 	updateNatsuki('5','q',-40)
 	n "Ugh, odio l'horror..."
@@ -454,69 +454,69 @@ function ch20script()
 	y "Oh? Perché?"
 	elseif cl == 181 then
 	updateNatsuki('5','c')
-	n "Beh, io solo..."
+	n "Beh, io..."
 	elseif cl == 182 then
-	bl "Gli occhi di Natsuki si voltano verso di me per una frazione di secondo."
+	bl "Gli occhi di Natsuki guizzano verso di me per una frazione di secondo."
 	elseif cl == 183 then
 	updateNatsuki('5','q')
-	n "Mai niente."
+	n "Lascia perdere."
 	elseif cl == 184 then
 	updateMonika('1','a')
-	m "Giusto, di solito ti piace scrivere di cose carine, non è così, Natsuki?"
+	m "Giusto, di solito ti piace scrivere di cose carine, vero, Natsuki?"
 	elseif cl == 185 then
 	updateNatsuki('1','o')
 	n "C-Cosa?"
 	elseif cl == 186 then
-	n "Cosa ti fa pensare questo?"
+	n "Cosa te lo fa pensare?"
 	elseif cl == 187 then
 	updateMonika('3','b')
-	m "Hai lasciato un pezzo di carta dietro l'ultima riunione del club."
+	m "Hai lasciato un foglietto all'ultima riunione del club."
 	elseif cl == 188 then
-	m "Sembra che stavi lavorando su una poesia chiamata--"
+	m "Sembrava che stessi lavorando a una poesia intitolata--"
 	elseif cl == 189 then
 	updateNatsuki('1','p')
 	n "Non dirlo ad alta voce!!"
 	elseif cl == 190 then
-	n "E restitui quello indietro!"
+	n "E ridammelo!"
 	elseif cl == 191 then
 	updateMonika('1','j')
 	m "Va bene, va bene~"
 	elseif cl == 192 then
 	updateMonika('1','a')
-	mc "Natsuki, scrivi le tue poesie?"
+	mc "Natsuki, scrivi poesie anche tu?"
 	elseif cl == 193 then
 	updateNatsuki('1','c')
-	n "Eh? Beh, immagino a volte."
+	n "Eh? Beh, a volte, credo."
 	elseif cl == 194 then
-	n "Perché ti importa?"
+	n "E a te che importa?"
 	elseif cl == 195 then
-	mc "Penso che sia impressionante."
+	mc "Lo trovo notevole."
 	elseif cl == 196 then
-	mc "Perché non li condividi a volte?"
+	mc "Perché non le condividi, qualche volta?"
 	elseif cl == 197 then
 	updateNatsuki('5','q')
 	n "N-No!"
 	elseif cl == 198 then
 	bl "Natsuki distoglie lo sguardo."
 	elseif cl == 199 then
-	n "Non ti... piacere..."
+	n "Non ti... piacerebbero..."
 	elseif cl == 200 then
-	mc "Ah... non una scrittrice molto fiduciosa ancora?"
+	mc "Ah... non sei ancora molto sicura di te come scrittrice?"
 	elseif cl == 201 then
 	updateYuri('2','f')
 	y "Capisco come si sente Natsuki."
 	elseif cl == 202 then
-	y "Condividere quel livello di scrittura richiede più che solo fiducia."
+	y "Condividere una scrittura a quel livello richiede molto più della semplice sicurezza."
 	elseif cl == 203 then
 	updateYuri('2','k')
-	y "La forma più vera della scrittura è scrivere a se stessi."
+	y "La forma più autentica di scrittura è scrivere per se stessi."
 	elseif cl == 204 then
-	y "Bisogna essere disposti ad aprirsi ai tuoi lettori, esponendo le tue vulnerabilità e mostrando anche le profondità più profonde del tuo cuore."
+	y "Bisogna essere disposti ad aprirsi ai lettori, esponendo le proprie vulnerabilità e mostrando anche le parti più profonde del proprio cuore."
 	elseif cl == 205 then
 	updateMonika('2','a')
 	m "Hai esperienza di scrittura anche tu, Yuri?"
 	elseif cl == 206 then
-	m "Forse se condividi alcune delle tue opere, puoi dare un esempio e aiutare Natsuki a sentirsi abbastanza a suo agio da condividere le sue."
+	m "Forse, se condividi qualcosa di tuo, puoi dare l'esempio e aiutare Natsuki a sentirsi abbastanza a suo agio da condividere le sue."
 	elseif cl == 207 then
 	updateYuri('3','o')
 	y "..."
@@ -528,24 +528,24 @@ function ch20script()
 	updateMonika('5a')
 	m "Ehi, mi è venuta un'idea!"
 	elseif cl == 211 then
-	m "Cosa ne dici di questo?"
+	m "Che ne dite?"
 	elseif cl == 212 then
 	updateNatsuki('2','k')
 	updateYuri('3','e')
 	cw('ny',"...?")
 	elseif cl == 213 then
-	bl "Natsuki e Yuri guardano Monika con curiosità."
+	bl "Natsuki e Yuri guardano Monika perplesse."
 	elseif cl == 214 then
 	updateMonika('2','b')
-	m "Andiamo tutti a casa e scriviamo una poesia nostra!"
+	m "Andiamo tutti a casa e scriviamo una poesia ciascuno!"
 	elseif cl == 215 then
-	m "Poi, la prossima volta che ci incontreremo, la condivideremo tutti l'uno con l'altra."
+	m "Poi, la prossima volta che ci vedremo, le condivideremo tutti tra noi."
 	elseif cl == 216 then
-	m "In quel modo, tutti sono alla pari!"
+	m "Così saremo tutti alla pari!"
 	elseif cl == 217 then
 	updateMonika('2','a')
 	updateNatsuki('5','q')
-	n "U-Um..."
+	n "E-ehm..."
 	elseif cl == 218 then
 	updateYuri('3','v')
 	y "..."
@@ -553,7 +553,7 @@ function ch20script()
 	updateMonika('2','m')
 	m "Ah..."
 	elseif cl == 220 then
-	m "Voglio dire, pensavo fosse un'idea buona..."
+	m "Voglio dire, pensavo fosse una buona idea..."
 	elseif cl == 221 then
 	updateYuri('2','l')
 	y "Beh..."
@@ -561,17 +561,17 @@ function ch20script()
 	y "...Penso che tu abbia ragione, Monika."
 	elseif cl == 223 then
 	updateYuri('2','f')
-	y "Dovremmo probabilmente iniziare a trovare attività per tutti noi da partecipare insieme."
+	y "Dovremmo iniziare a trovare attività da fare tutti insieme."
 	elseif cl == 224 then
 	updateYuri('2','h')
-	y "Ho deciso di prendere la responsabilità di Vice Presidente, dopotutto..."
+	y "Ho accettato la responsabilità di Vicepresidente, dopotutto..."
 	elseif cl == 225 then
-	y "Devo fare del mio meglio per coltivare il club così come i suoi membri."
+	y "Devo fare del mio meglio per far crescere il club e i suoi membri."
 	elseif cl == 226 then
 	updateYuri('2','a')
-	y "Poi, ora che abbiamo un nuovo membro..."
+	y "E poi, ora che abbiamo un nuovo membro..."
 	elseif cl == 227 then
-	y "Sembra un buon passo da fare."
+	y "Mi sembra il passo giusto da fare."
 	elseif cl == 228 then
 	cw('y',"Sei d'accordo anche tu, "..player.."?")
 	elseif cl == 229 then
@@ -580,24 +580,24 @@ function ch20script()
 	updateMonika('1','d')
 	m "Eh? Che cosa?"
 	elseif cl == 231 then
-	bl "Ora che siamo arrivati al tema più importante, mi presento in modo diretto con quello che è stato nella mia mente per tutto il tempo."
+	bl "Ora che siamo arrivati al punto più importante, dico senza mezzi termini quello che mi passa per la testa da tutto il tempo."
 	elseif cl == 232 then
-	mc "Non ho mai detto che mi unirei a questo club!"
+	mc "Non ho mai detto che sarei entrato in questo club!"
 	elseif cl == 233 then
-	mc "Monika potrebbe avermi convinto a passare, ma non ho mai preso alcuna decisione."
+	mc "Monika sarà anche riuscita a convincermi a passare, ma non ho ancora preso nessuna decisione."
 	elseif cl == 234 then
 	scriptJump(300)
 	elseif cl == 300 then
-	mc "Ho ancora altri club da guardare, e... ehm..."
+	mc "Ho ancora altri club da vedere, e... ehm..."
 	elseif cl == 301 then
 	updateMonika('1','g')
 	updateNatsuki('4','g')
 	updateYuri('2','e')
-	bl "Perdo il filo del mio discorso."
+	bl "Perdo il filo dei pensieri."
 	elseif cl == 302 then
 	scriptJump(235)
 	elseif cl == 235 then
-	bl "Tutte e tre le ragazze mi guardano indietro con occhi deformati."
+	bl "Tutte e tre le ragazze mi guardano con occhi pieni di delusione."
 	elseif cl == 236 then
 	updateMonika('1','p')
 	m "M-Ma..."
@@ -610,31 +610,31 @@ function ch20script()
 	elseif cl == 239 then
 	mc "Eh...?"
 	elseif cl == 240 then
-	bl "Le ragazze si scambiano sguardi prima che Monika torni a me."
+	bl "Le ragazze si scambiano uno sguardo, poi Monika si rivolge di nuovo a me."
 	elseif cl == 241 then
 	updateMonika('1','m')
-	cw('m',"Immagino di dover dirti la verità, "..player..".")
+	cw('m',"Io... credo di doverti dire la verità, "..player..".")
 	elseif cl == 242 then
-	m "La cosa è..."
+	m "Il fatto è che..."
 	elseif cl == 243 then
 	updateMonika('1','p')
 	m "...Non abbiamo ancora abbastanza membri per formare un club ufficiale."
 	elseif cl == 244 then
 	m "Ne servono quattro..."
 	elseif cl == 245 then
-	m "E ho provato davvero, davvero duro a trovare nuovi membri."
+	m "E mi sono impegnata davvero, davvero tanto per trovare nuovi membri."
 	elseif cl == 246 then
 	m "E se non ne troviamo un altro prima del festival..."
 	elseif cl == 247 then
 	mc "..."
 	elseif cl == 248 then
-	bl "I-sono indifesa contro queste ragazze."
+	bl "Io... sono indifeso di fronte a queste ragazze."
 	elseif cl == 249 then
-	bl "Come posso prendere una decisione lucida quando è così?"
+	bl "Come posso prendere una decisione lucida in una situazione del genere?"
 	elseif cl == 250 then
-	bl "Mi sentirei terribile di far cadere tutti in questa situazione..."
+	bl "Mi sentirei in colpa a deludere tutti in questa situazione..."
 	elseif cl == 251 then
-	bl "E poi, il club stesso sembra abbastanza rilassato..."
+	bl "E poi, il club in sé sembra abbastanza tranquillo..."
 	elseif cl == 252 then
 	bl "Quindi, se scrivere poesie è il prezzo che devo pagare per passare ogni giorno con queste ragazze bellissime..."
 	elseif cl == 253 then
@@ -642,54 +642,54 @@ function ch20script()
 	elseif cl == 254 then
 	mc "Va bene, ho deciso, allora."
 	elseif cl == 255 then
-	mc "Mi unisco al Club di Letteratura."
+	mc "Entrerò nel Club di Letteratura."
 	elseif cl == 256 then
 	updateMonika('1','e')
 	updateYuri('3','f')
 	updateNatsuki('1','k')
 	bl "Una per una, gli occhi delle ragazze si illuminano."
 	elseif cl == 257 then
-	m "Che meraviglia, davvero?"
+	m "Oddio, davvero?"
 	elseif cl == 258 then
-	cw('m',"Lo pensi davvero, "..player.."?")
+	cw('m',"Dici davvero, "..player.."?")
 	elseif cl == 259 then
 	mc "Sì..."
 	elseif cl == 260 then
 	mc "Potrebbe essere divertente, no?"
 	elseif cl == 261 then
 	updateYuri('1','m')
-	y "Mi hai fatto davvero paura per un momento..."
+	y "Per un attimo mi hai davvero spaventata..."
 	elseif cl == 262 then
 	updateNatsuki('5','q')
-	n "Voglio dire, se davvero ti fossi solo andato via dopo tutto questo, sarei super arrabbiata."
+	n "Voglio dire, se te ne fossi andato così, dopo tutto questo, sarei incavolata nera."
 	elseif cl == 263 then
 	cw('m',player..", sono così felice...")
 	elseif cl == 264 then
 	updateMonika('1','k')
-	m "Possiamo diventare un club ufficiale ora!"
+	m "Ora possiamo diventare un club ufficiale!"
 	elseif cl == 265 then
 	updateMonika('1','e')
-	m "Grazie mille per questo. Sei davvero ammazzante."
+	m "Grazie mille per questo. Sei davvero incredibile."
 	elseif cl == 266 then
-	m "Farò tutto ciò che posso per darti un grande tempo, ok?"
+	m "Farò tutto quello che posso per farti passare dei bei momenti, ok?"
 	elseif cl == 267 then
-	mc "Ah... grazie, immagino."
+	mc "Ah... grazie, credo."
 	elseif cl == 268 then
 	hideYuri()
 	hideNatsuki()
 	updateMonika('3','b',80)
 	m "Va bene, tutti!"
 	elseif cl == 269 then
-	m "Penso che con questo possiamo ufficialmente finire la riunione di oggi con una nota positiva."
+	m "Penso che con questo possiamo chiudere ufficialmente la riunione di oggi in bellezza."
 	elseif cl == 270 then
-	m "Ricordate tutti l'assegnazione di stasera:"
+	m "Ricordatevi tutti il compito per stasera:"
 	elseif cl == 271 then
-	m "Scrivere una poesia da portare alla prossima riunione, così possiamo tutti condividerla!"
+	m "Scrivete una poesia da portare alla prossima riunione, così potremo condividerle tutti!"
 	elseif cl == 272 then
-	bl "Monika mi guarda un'altra volta."
+	bl "Monika mi lancia un altro sguardo."
 	elseif cl == 273 then
 	updateMonika('1','a')
-	cw('m',player..", aspetto di vedere come ti esprimi.")
+	cw('m',player..", non vedo l'ora di vedere come ti esprimi.")
 	elseif cl == 274 then
 	updateMonika('5a')
 	m "Ehehe~"
@@ -697,13 +697,13 @@ function ch20script()
 	mc "S-Sì..."
 	elseif cl == 276 then
 	hideMonika()
-	bl "Posso davvero impressionare la stella della classe Monika con le mie abilità di scrittura mediocri?"
+	bl "Posso davvero impressionare la star della classe, Monika, con le mie mediocri capacità di scrittura?"
 	elseif cl == 277 then
-	bl "Già sento l'ansia che si accumula dentro di me."
+	bl "Sento già l'ansia crescere dentro di me."
 	elseif cl == 278 then
-	bl "Intanto, le ragazze continuano a chiacchierare mentre Yuri ripulisce il servizio di tè."
+	bl "Intanto, le ragazze continuano a chiacchierare mentre Yuri mette via il servizio da tè."
 	elseif cl == 279 then
-	mc "Immagino che sarò in viaggio, allora..."
+	mc "Allora io vado..."
 	elseif cl == 280 then
 	updateMonika('5a','',80)
 	m "Va bene!"
@@ -715,9 +715,9 @@ function ch20script()
 	elseif cl == 283 then
 	bgUpdate('residential')
 	hideMonika()
-	bl "Con questo, lascio la sala del club e mi dirigo a casa."
+	bl "Detto questo, lascio la sala del club e mi dirigo a casa."
 	elseif cl == 284 then
-	bl "Per tutto il cammino, la mia mente vaga avanti e indietro tra le tre ragazze:"
+	bl "Per tutto il tragitto, la mia mente continua a tornare alle tre ragazze:"
 	elseif cl == 285 then
 	updateNatsuki('4','a',-40)
 	bl "Natsuki,"
@@ -726,18 +726,18 @@ function ch20script()
 	bl "Yuri,"
 	elseif cl == 287 then
 	updateMonika('1','a',200)
-	bl "e, naturalmente, Monika."
+	bl "e, ovviamente, Monika."
 	elseif cl == 288 then
-	bl "Sarò davvero felice di passare ogni giorno dopo la scuola in un club di letteratura?"
+	bl "Sarò davvero felice di passare ogni giorno dopo la scuola in un Club di Letteratura?"
 	elseif cl == 289 then
-	bl "Forse avrò l'opportunità di crescere più vicino a una di queste ragazze..."
+	bl "Forse avrò l'occasione di avvicinarmi a una di queste ragazze..."
 	elseif cl == 290 then
 	hideAll()
-	bl "Va bene!"
+	bl "Perfetto!"
 	elseif cl == 291 then
-	bl "Basterà sfruttare le mie circostanze, e sono sicuro che la buona fortuna mi troverà."
+	bl "Dovrò solo sfruttare al meglio la situazione, e sono sicuro che la fortuna mi sorriderà."
 	elseif cl == 292 then
-	bl "E immagino che inizi con lo scrivere una poesia stasno..."
+	bl "E immagino che si cominci scrivendo una poesia stasera..."
 	elseif cl == 293 then
 	fadeOut(4)
 	elseif cl == 294 then
@@ -750,7 +750,7 @@ function ch20script()
 	choices = {'Sì','No'}
 	choice_enable()
 	elseif cl == 296 then
-	if choicepick == 'Yes' then
+	if choicepick == 'Sì' then
 		changeState('poem_special',sp[1])
 	else
 		scriptJump(297)

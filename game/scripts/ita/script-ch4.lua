@@ -9,192 +9,192 @@ function ch4script()
 		audioUpdate('6',true)
 	elseif cl == 1 then
 		bgUpdate('residential')
-		cw('bl',"It's already Sunday.")
+		cw('bl',"È già domenica.")
 	elseif cl > 1 and cl < 10 then
 		if savevalue == 'n' then
 			if cl == 2 then
-				cw('bl',"I've been getting increasingly anxious about Natsuki's upcoming visit.")
+				cw('bl',"Sono sempre più in ansia per la visita di Natsuki, che sta per venire qui.")
 			elseif cl == 3 then
-				cw('bl',"I keep telling myself there's no reason to be nervous, but it doesn't help much.")
+				cw('bl',"Continuo a ripetermi che non c'è motivo di essere nervoso, ma non serve a molto.")
 			elseif cl == 4 then
-				cw('bl',"I wonder if she'll act any different when it's just the two of us?")
+				cw('bl',"Chissà se si comporterà diversamente quando saremo solo noi due?")
 			elseif cl == 5 then
-				cw('bl',"Meanwhile, she's been texting me a lot.")
+				cw('bl',"Intanto, mi ha scritto un sacco di messaggi.")
 			elseif cl == 6 then
-				cw('bl',"We sent each other one after exchanging numbers to double-check, but it turned into conversation.")
+				cw('bl',"Ce ne siamo mandato uno dopo esserci scambiati i numeri, per ricontrollare, ma poi è diventata una conversazione.")
 			elseif cl == 7 then
-				cw('bl',"She's almost a different personality on the phone, using tons of emoji and cute language.")
+				cw('bl',"Al telefono ha quasi un'altra personalità: usa un sacco di emoji e un linguaggio tutto carino.")
 			elseif cl == 8 then
-				cw('bl',"She also really likes complaining about things, but I kind of saw that one coming.")
+				cw('bl',"Le piace anche tantissimo lamentarsi delle cose, ma un po' me lo aspettavo.")
 			elseif cl == 9 then
-				cw('bl',"But putting Natsuki aside...")
+				cw('bl',"Ma lasciando da parte Natsuki...")
 			end
 		else
 			if cl == 2 then
-				cw('bl',"I've been getting increasingly anxious about Yuri's upcoming visit.")
+				cw('bl',"Sono sempre più in ansia per la visita di Yuri, che sta per venire qui.")
 			elseif cl == 3 then
-				cw('bl',"I keep telling myself there's no reason to be nervous, but it doesn't help much.")
+				cw('bl',"Continuo a ripetermi che non c'è motivo di essere nervoso, ma non serve a molto.")
 			elseif cl == 4 then
-				cw('bl',"Yuri is clearly an introvert and also an intimate person in general.")
+				cw('bl',"Yuri è chiaramente introversa, e in generale è anche una persona molto riservata e intima.")
 			elseif cl == 5 then
-				cw('bl',"There's no doubt that she'll open up a little bit when it's just the two of us.")
+				cw('bl',"Non c'è dubbio che si aprirà un po' quando saremo solo noi due.")
 			elseif cl == 6 then
-				cw('bl',"Meanwhile, we've even been texting occasionally.")
+				cw('bl',"Intanto, ci siamo anche scritti qualche volta.")
 			elseif cl == 7 then
-				cw('bl',"She was extremely apprehensive at first, but it wasn't long before I was already learning more about her.")
+				cw('bl',"All'inizio era estremamente apprensiva, ma non è passato molto prima che cominciassi a conoscerla meglio.")
 			elseif cl == 8 then
-				cw('bl',"But putting Yuri aside...")
+				cw('bl',"Ma lasciando da parte Yuri...")
 			elseif cl == 9 then
 				scriptJump(10)
 			end
 		end
 	elseif cl == 10 then
-		cw('bl',"I haven't heard a thing from Sayori since she left club early the other day.")
+		cw('bl',"Non ho più sentito Sayori da quando, l'altro giorno, è andata via prima dal club.")
 	elseif cl == 11 then
-		cw('bl',"It's not like we text each other all the time or anything...")
+		cw('bl',"Non è che ci scriviamo in continuazione, o cose del genere...")
 	elseif cl == 11 then
-		cw('bl',"But I've been worried about her in the back of my mind.")
+		cw('bl',"Ma in fondo alla mente sono stato in pensiero per lei.")
 	elseif cl == 12 then
-		cw('bl',"Between what Sayori said, and what Monika said...")
+		cw('bl',"Tra quello che ha detto Sayori e quello che ha detto Monika...")
 	elseif cl == 13 then
-		cw('bl',"Is it really okay for me to put Sayori's feelings aside when she might need me?")
+		cw('bl',"È davvero giusto mettere da parte i sentimenti di Sayori, quando potrebbe avere bisogno di me?")
 	elseif cl == 14 then
 		bgUpdate('house')
 		audioUpdate('0')
-		cw('bl',"I decide to visit Sayori before "..savename.." comes over.")
+		cw('bl',"Decido di andare a trovare Sayori prima che "..savename.." venga qui.")
 	elseif cl == 15 then
-		cw('bl',"Rather than asking, I simply tell her \"I'm coming over\", much like we've done in the past.")
+		cw('bl',"Invece di chiederglielo, le dico semplicemente «Sto venendo da te», proprio come abbiamo sempre fatto in passato.")
 	elseif cl == 16 then
-		cw('bl',"Once I reach Sayori's house, I knock on the door before entering it myself.")
+		cw('bl',"Una volta arrivato a casa di Sayori, busso alla porta ed entro da solo.")
 	elseif cl == 17 then
-		cw('bl',"Again, we used to play so often that we've made it a habit of simply entering each other's houses like we were family.")
+		cw('bl',"Di nuovo: giocavamo insieme così spesso che è diventata un'abitudine entrare l'uno a casa dell'altra come se fossimo di famiglia.")
 	elseif cl == 18 then
 		bgUpdate('black')
-		cw('bl',"The house is quiet.")
+		cw('bl',"La casa è silenziosa.")
 	elseif cl == 19 then
-		cw('bl',"Sayori isn't anywhere on the first floor, so I assume she's up in her room.")
+		cw('bl',"Sayori non è da nessuna parte al piano terra, quindi presumo che sia su, in camera sua.")
 	elseif cl == 20 then
-		cw('bl',"It's already strange of her not to run down and greet me.")
+		cw('bl',"È già strano che non corra giù a salutarmi.")
 	elseif cl == 21 then
-		cw('bl',"I head up to her bedroom, where I finally find her.")
+		cw('bl',"Salgo in camera sua, dove finalmente la trovo.")
 	elseif cl == 22 then
 		bgUpdate('sayori_bedroom')
 		audioUpdate('10')
 		cw('mc',"Sayori?")
 	elseif cl == 23 then
 		updateSayori('1b','a',80)
-		cw('s',"Hi "..player.."~")
+		cw('s',"Ciao "..player.."~")
 	elseif cl == 24 then
 		updateSayori('1b','y')
-		cw('bl',"I sit down in her room.")
+		cw('bl',"Mi siedo in camera sua.")
 	elseif cl == 25 then
-		cw('bl',"Sayori forces a smile, but it's easy to tell that she's different.")
+		cw('bl',"Sayori forza un sorriso, ma è facile capire che è diversa dal solito.")
 	elseif cl == 26 then
-		cw('bl',"There's a minute of silence between us.")
+		cw('bl',"C'è un minuto di silenzio tra noi.")
 	elseif cl == 27 then
-		cw('s',"You haven't come over like this in a long time, have you?")
+		cw('s',"Non venivi qui così da tanto tempo, vero?")
 	elseif cl == 28 then
-		cw('mc',"Ah... I guess you're right.")
+		cw('mc',"Ah... immagino di sì.")
 	elseif cl == 29 then
-		cw('mc',"It has been a long time.")
+		cw('mc',"È passato davvero tanto tempo.")
 	elseif cl == 30 then
-		cw('mc',"Not much has really changed, has it?")
+		cw('mc',"Non è cambiato granché, vero?")
 	elseif cl == 31 then
-		cw('bl',"Sayori's room is as messy as it's always been.")
+		cw('bl',"La camera di Sayori è in disordine come è sempre stata.")
 	elseif cl == 32 then
-		cw('bl',"I also recognize the same stuffed animals and wall decorations that she's had for years now.")
+		cw('bl',"Riconosco anche gli stessi peluche e le stesse decorazioni alle pareti che ha da anni, ormai.")
 	elseif cl == 33 then
 		updateSayori('2b','l')
 		cw('s',"Ehehe~")
 	elseif cl == 34 then
-		cw('s',"If you came over more often, it wouldn't be such a mess.")
+		cw('s',"Se venissi più spesso, non sarebbe un tale disastro.")
 	elseif cl == 35 then
-		cw('mc',"That's because I end up cleaning it for you...")
+		cw('mc',"È perché finisco per pulirla io per te...")
 	elseif cl == 36 then
 		updateSayori('1b','b')
-		cw('s',"How come you suddenly wanted to come over today?")
+		cw('s',"Come mai oggi hai voluto venire qui all'improvviso?")
 	elseif cl == 37 then
-		cw('s',"Aren't you supposed to see "..savename.." today?")
+		cw('s',"Oggi non dovevi vederti con "..savename.."?")
 	elseif cl == 38 then
-		cw('mc',"Yeah, but...")
+		cw('mc',"Sì, ma...")
 	elseif cl == 39 then
-		cw('mc',"...Wait, how did you know that?")
+		cw('mc',"...Aspetta, tu come lo sapevi?")
 	elseif cl == 40 then
-		cw('bl',"Sayori had already left by the time we decided that last meeting.")
+		cw('bl',"Sayori se n'era già andata quando lo abbiamo deciso, all'ultimo incontro.")
 	elseif cl == 41 then
 		updateSayori('1b','a')
-		cw('s',"Monika told me.")
+		cw('s',"Me l'ha detto Monika.")
 	elseif cl == 42 then
-		cw('s',"It's only natural for her to keep me informed about the festival preparations, right?")
+		cw('s',"È naturale che mi tenga informata sui preparativi per il festival, no?")
 	elseif cl == 43 then
-		cw('mc',"Ah, that's true...")
+		cw('mc',"Ah, è vero...")
 	elseif cl == 44 then
-		cw('mc',"But what about you?")
+		cw('mc',"Ma tu, invece?")
 	elseif cl == 45 then
-		cw('mc',"Aren't you going to be helping Monika today?")
+		cw('mc',"Oggi non dovevi aiutare Monika?")
 	elseif cl == 46 then
 		updateSayori('4b','b')
-		cw('s',"Of course!")
+		cw('s',"Certo!")
 	elseif cl == 47 then
-		cw('s',"But I'm just helping her online.")
+		cw('s',"Ma la sto aiutando solo online.")
 	elseif cl == 48 then
-		cw('s',"We didn't plan to meet up or anything.")
+		cw('s',"Non abbiamo organizzato di vederci, né niente del genere.")
 	elseif cl == 49 then
-		cw('mc',"Ah, so it's just me and "..savename..", then...")
+		cw('mc',"Ah, quindi siamo solo io e "..savename..", allora...")
 	elseif cl == 50 then
 		updateSayori('1b','a')
-		cw('s',"Yep~")
+		cw('s',"Sip~")
 	elseif cl == 51 then
-		cw('bl',"There's more silence between us.")
+		cw('bl',"C'è altro silenzio tra noi.")
 	elseif cl == 52 then
 		updateSayori('1b','k')
-		cw('bl',"Sayori stares in a random direction.")
+		cw('bl',"Sayori fissa un punto a caso.")
 	elseif cl == 53 then
-		cw('bl',"Everything about her behavior is really uncharacteristic.")
+		cw('bl',"Tutto, nel suo comportamento, è davvero insolito per lei.")
 	elseif cl == 54 then
-		cw('bl',"I finally get to the point.")
+		cw('bl',"Finalmente vado dritto al punto.")
 	elseif cl == 55 then
-		cw('mc',"I just...wanted to see how you were doing.")
+		cw('mc',"Volevo solo... vedere come stavi.")
 	elseif cl == 56 then
-		cw('mc',"After you left on Friday.")
+		cw('mc',"Dopo che venerdì te ne sei andata.")
 	elseif cl == 57 then
-		cw('mc',"When something's wrong, you can't hide it from me!")
+		cw('mc',"Quando c'è qualcosa che non va, non puoi nascondermelo!")
 	elseif cl == 58 then
-		cw('mc',"I know you too well.")
+		cw('mc',"Ti conosco troppo bene.")
 	elseif cl == 59 then
-		cw('mc',"So...")
+		cw('mc',"Quindi...")
 	elseif cl == 60 then
-		cw('bl',"Sayori smiles, shaking her head.")
+		cw('bl',"Sayori sorride, scuotendo la testa.")
 	elseif cl == 61 then
 		updateSayori('1b','d')
-		cw('s',"That's no good, "..player..".")
+		cw('s',"Non va bene, "..player..".")
 	elseif cl == 62 then
 		cw('mc',"Eh?")
 	elseif cl == 63 then
-		cw('s',"Why can't it just be like it's always been?")
+		cw('s',"Perché non può essere semplicemente come è sempre stato?")
 	elseif cl == 64 then
 		updateSayori('1b','y')
-		cw('s',"This is all my fault.")
+		cw('s',"È tutta colpa mia.")
 	elseif cl == 65 then
-		cw('s',"If I didn't get so weak and accidentally express my feelings...")
+		cw('s',"Se non fossi stata così debole da esprimere per sbaglio i miei sentimenti...")
 	elseif cl == 66 then
 		updateSayori('1b','k')
-		cw('s',"If I didn't make that stupid mistake...")
+		cw('s',"Se non avessi fatto quello stupido errore...")
 	elseif cl == 67 then
-		cw('s',"Then you wouldn't have been worried about me at all.")
+		cw('s',"Allora non saresti stato affatto in pensiero per me.")
 	elseif cl == 68 then
-		cw('s',"You wouldn't have come here.")
+		cw('s',"Non saresti venuto qui.")
 	elseif cl == 69 then
 		updateSayori('1b','d')
-		cw('s',"You wouldn't have even been thinking about me right now.")
+		cw('s',"Non staresti nemmeno pensando a me, in questo momento.")
 	elseif cl == 70 then
-		cw('s',"But this...is just my punishment, isn't it?")
+		cw('s',"Ma questa... è solo la mia punizione, vero?")
 	elseif cl == 71 then
-		cw('s',"I'm getting punished for being so selfish.")
+		cw('s',"Sto venendo punita per essere così egoista.")
 	elseif cl == 72 then
-		cw('s',"I think that's why the world decided to have you come over today.")
+		cw('s',"Penso che sia per questo che il mondo ha deciso di farti venire qui oggi.")
 	elseif cl == 73 then
-		cw('s',"It just wants to torture me.")
+		cw('s',"Vuole solo torturarmi.")
 	elseif cl == 74 then
 		updateSayori('4b','q')
 		cw('s',"Ehehe~")
@@ -202,199 +202,199 @@ function ch4script()
 		cw('mc',"Sayori!")
 	elseif cl == 76 then
 		updateSayori('4b','b')
-		cw('bl',"I grab Sayori by the shoulders.")
+		cw('bl',"Afferro Sayori per le spalle.")
 	elseif cl == 77 then
-		cw('mc',"What on Earth are you saying?!")
+		cw('mc',"Ma cosa diavolo stai dicendo?!")
 	elseif cl == 78 then
-		cw('mc',"Are you listening to yourself right now?")
+		cw('mc',"Ti stai ascoltando, in questo momento?")
 	elseif cl == 79 then
-		cw('mc',"I know something happened to you.")
+		cw('mc',"So che ti è successo qualcosa.")
 	elseif cl == 80 then
-		cw('mc',"There's no other explanation for you to be like this.")
+		cw('mc',"Non c'è altra spiegazione per vederti così.")
 	elseif cl == 81 then
-		cw('mc',"So tell me, already...!")
+		cw('mc',"Quindi dimmelo, una buona volta...!")
 	elseif cl == 82 then
-		cw('mc',"Until I know, I won't be able to stop thinking about it!")
+		cw('mc',"Finché non lo so, non riuscirò a smettere di pensarci!")
 	elseif cl == 83 then
 		updateSayori('4b','l')
 		cw('s',"Ah...")
 	elseif cl == 84 then
 		cw('s', "Ahaha...")
 	elseif cl == 85 then
-		cw('bl',"Sayori gives me an empty smile.")
+		cw('bl',"Sayori mi rivolge un sorriso vuoto.")
 	elseif cl == 86 then
 		updateSayori('4b','y')
-		cw('s',"You really put me in a trap, "..player..".")
+		cw('s',"Mi hai davvero messo in trappola, "..player..".")
 	elseif cl == 87 then
-		cw('s',"But...")
+		cw('s',"Ma...")
 	elseif cl == 88 then
 		updateSayori('1b','a')
-		cw('s',"You're wrong.")
+		cw('s',"Ti sbagli.")
 	elseif cl == 89 then
-		cw('s',"Nothing happened to me.")
+		cw('s',"Non mi è successo niente.")
 	elseif cl == 90 then
-		cw('s',"I've always been like this.")
+		cw('s',"Sono sempre stata così.")
 	elseif cl == 91 then
-		cw('s',"You're just seeing it for the first time.")
+		cw('s',"È solo che tu lo stai vedendo per la prima volta.")
 	elseif cl == 92 then
-		cw('mc',"Seeing what?")
+		cw('mc',"Vedendo cosa?")
 	elseif cl == 93 then
-		cw('mc',"What are you talking about, Sayori?")
+		cw('mc',"Di cosa stai parlando, Sayori?")
 	elseif cl == 94 then
 		updateSayori('1b','q')
 		cw('s',"Ehehe~")
 	elseif cl == 95 then
 		updateSayori('1b','a')
-		cw('s', "You're really just going to make me say it, aren't you, "..player.."?")
+		cw('s', "Hai proprio intenzione di farmelo dire, vero, "..player.."?")
 	elseif cl == 96 then
-		cw('s',"I guess I have no choice this time.")
+		cw('s',"Immagino di non avere scelta, stavolta.")
 	elseif cl == 97 then
 		updateSayori('1b','c')
-		cw('s',"The thing is...")
+		cw('s',"Il fatto è...")
 	elseif cl == 98 then
-		cw('s',"I've had really bad depression my whole life.")
+		cw('s',"Soffro di una depressione davvero grave da tutta la vita.")
 	elseif cl == 99 then
 		updateSayori('1b','b')
-		cw('s',"Did you know that?")
+		cw('s',"Lo sapevi?")
 	elseif cl == 100 then
-		cw('s',"Why do you think I'm late to school every day?")
+		cw('s',"Perché pensi che arrivi tardi a scuola ogni giorno?")
 	elseif cl == 101 then
-		cw('s',"Because most days, I can't even find a reason to get out of bed.")
+		cw('s',"Perché la maggior parte dei giorni non riesco nemmeno a trovare un motivo per alzarmi dal letto.")
 	elseif cl == 102 then
 		updateSayori('1b','y')
-		cw('s',"What reason is there to do anything when I fully know how worthless I am?")
+		cw('s',"Che motivo c'è di fare qualsiasi cosa, quando so benissimo quanto valgo poco?")
 	elseif cl == 103 then
-		cw('s', "Why go to school?")
+		cw('s', "Perché andare a scuola?")
 	elseif cl == 104 then
-		cw('s',"Why eat?")
+		cw('s',"Perché mangiare?")
 	elseif cl == 105 then
-		cw('s',"Why make friends?")
+		cw('s',"Perché farsi degli amici?")
 	elseif cl == 106 then
-		cw('s',"Why make other people put their energy and caring to waste by having them spend it on me?")
+		cw('s',"Perché far sprecare agli altri le loro energie e le loro attenzioni facendole spendere per me?")
 	elseif cl == 107 then
-		cw('s',"That's what it feels like.")
+		cw('s',"Ecco come mi sento.")
 	elseif cl == 108 then
-		cw('s',"And that's why I just want to make everyone happy...")
+		cw('s',"Ed è per questo che voglio solo rendere felici tutti...")
 	elseif cl == 109 then
-		cw('s',"Without anyone worrying about me.")
+		cw('s',"Senza che nessuno si preoccupi per me.")
 	elseif cl == 110 then
 		cw('mc',"...")
 	elseif cl == 111 then
-		cw('bl',"I'm in shock.")
+		cw('bl',"Sono sotto shock.")
 	elseif cl == 112 then
-		cw('bl',"I can't even figure out how to respond.")
+		cw('bl',"Non riesco nemmeno a capire come rispondere.")
 	elseif cl == 113 then
-		cw('bl',"How is it possible that Sayori kept this from me the entire time that I've known her?")
+		cw('bl',"Come è possibile che Sayori me lo abbia nascosto per tutto il tempo che la conosco?")
 	elseif cl == 114 then
-		cw('bl',"Did she really want so badly for me to just not think about her?")
+		cw('bl',"Voleva davvero così tanto che io semplicemente non pensassi a lei?")
 	elseif cl == 115 then
-		cw('mc',"...Why, Sayori?")
+		cw('mc',"...Perché, Sayori?")
 	elseif cl == 116 then
 		updateSayori('1b','g')
 		cw('s', "Eh...?")
 	elseif cl == 117 then
-		cw('mc',"Why is it that you've never told me about this?")
+		cw('mc',"Perché non me ne hai mai parlato?")
 	elseif cl == 118 then
-		cw('mc',"It almost feels like I've been betrayed as your close friend.")
+		cw('mc',"Sembra quasi che tu mi abbia tradito, come tuo amico stretto.")
 	elseif cl == 119 then
-		cw('mc',"Because if I knew, I would have done everything I could to support you!")
+		cw('mc',"Perché se lo avessi saputo, avrei fatto tutto il possibile per sostenerti!")
 	elseif cl == 120 then
-		cw('mc',"Even if there's only so much that I could do...")
+		cw('mc',"Anche se c'è un limite a quello che avrei potuto fare...")
 	elseif cl == 121 then
-		cw('mc',"I would have tried a little bit harder to make every day a little better for you.")
+		cw('mc',"Avrei provato un po' di più a rendere ogni giorno un po' migliore per te.")
 	elseif cl == 122 then
-		cw('mc',"That's why I'm your friend!")
+		cw('mc',"È per questo che sono tuo amico!")
 	elseif cl == 123 then
-		cw('mc',"All you had to do was tell me!")
+		cw('mc',"Dovevi solo dirmelo!")
 	elseif cl == 124 then
 		updateSayori('1b','k')
-		cw('s',"You don't understand at all, "..player..".")
+		cw('s',"Non capisci proprio niente, "..player..".")
 	elseif cl == 125 then
-		cw('s',"Why do you think I didn't tell you?")
+		cw('s',"Perché pensi che non te l'abbia detto?")
 	elseif cl == 126 then
 		updateSayori('1b','d')
-		cw('s',"Because if I told you, then you would have to waste effort caring about me instead of doing important things.")
+		cw('s',"Perché se te lo avessi detto, avresti dovuto sprecare energie a preoccuparti per me invece di fare cose importanti.")
 	elseif cl == 127 then
-		cw('s',"I don't want to be cared about.")
+		cw('s',"Non voglio che gli altri si preoccupino per me.")
 	elseif cl == 128 then
-		cw('s',"It's bittersweet, when people try to care about me.")
+		cw('s',"È agrodolce, quando le persone cercano di prendersi cura di me.")
 	elseif cl == 129 then
 		updateSayori('1b','a')
-		cw('s',"It feels nice sometimes.")
+		cw('s',"A volte è una bella sensazione.")
 	elseif cl == 130 then
-		cw('s',"But it also feels like a bat being swung against my head.")
+		cw('s',"Ma è anche come una mazza che mi viene sbattuta in testa.")
 	elseif cl == 131 then
 		updateSayori('4b','q')
 		cw('s',"Ahaha~")
 	elseif cl == 132 then
 		updateSayori('4b','a')
-		cw('s',"That's why I wanted so badly for you to make friends with everyone else...")
+		cw('s',"È per questo che volevo così tanto che facessi amicizia con tutti gli altri...")
 	elseif cl == 133 then
-		cw('s',"Helping everyone be happy together is the best thing for me.")
+		cw('s',"Aiutare tutti a essere felici insieme è la cosa migliore per me.")
 	elseif cl == 134 then
 		updateSayori('1b','b')
-		cw('s',"But then, I discovered something else, too.")
+		cw('s',"Ma poi ho scoperto anche un'altra cosa.")
 	elseif cl == 135 then
-		cw('s',"Seeing you make friends and get closer with everyone in the club...")
+		cw('s',"Vederti fare amicizia e avvicinarti a tutti nel club...")
 	elseif cl == 136 then
 		updateSayori('1b','k')
-		cw('s',"It feels like a spear going through my heart.")
+		cw('s',"È come una lancia che mi trafigge il cuore.")
 	elseif cl == 137 then
-		cw('s',"So, that's why.")
+		cw('s',"Ecco perché.")
 	elseif cl == 138 then
-		cw('s', "That's why I decided the world just wants to torture me.")
+		cw('s', "Ecco perché ho deciso che il mondo vuole solo torturarmi.")
 	elseif cl == 139 then
 		updateSayori('1b','y')
-		cw('s',"Every path leads to nothing but hurt.")
+		cw('s',"Ogni strada porta solo a soffrire.")
 	elseif cl == 140 then
 		cw('s',"Ahaha~")
 	elseif cl == 141 then
-		cw('mc',"You're right that I don't understand...")
+		cw('mc',"Hai ragione, non capisco...")
 	elseif cl == 142 then
-		cw('mc',"I don't understand your feelings at all, Sayori.")
+		cw('mc',"Non capisco affatto i tuoi sentimenti, Sayori.")
 	elseif cl == 143 then
-		cw('mc',"But I don't need to understand.")
+		cw('mc',"Ma non ho bisogno di capire.")
 	elseif cl == 144 then
-		cw('mc',"Whatever it takes for me to help you stop hurting...")
+		cw('mc',"Qualunque cosa serva per aiutarti a smettere di soffrire...")
 	elseif cl == 145 then
-		cw('mc',"That's what I'll do.")
+		cw('mc',"È quello che farò.")
 	elseif cl == 146 then
 		updateSayori('1b','d')
 		cw('s',"No, "..player..".")
 	elseif cl == 147 then
-		cw('s',"There's nothing.")
+		cw('s',"Non c'è niente.")
 	elseif cl == 148 then
-		cw('s',"Nothing at all.")
+		cw('s',"Proprio niente.")
 	elseif cl == 149 then
-		cw('s',"The only thing that could have helped is if everything could be like it always was.")
+		cw('s',"L'unica cosa che avrebbe potuto aiutare è se tutto potesse essere come è sempre stato.")
 	elseif cl == 150 then
 		updateSayori('1b','k')
-		cw('s',"But I was selfish.")
+		cw('s',"Ma sono stata egoista.")
 	elseif cl == 151 then
-		cw('s',"I finally showed you what a horrible person I am.")
+		cw('s',"Finalmente ti ho mostrato che persona orribile sono.")
 	elseif cl == 152 then
-		cw('bl',"Tears streak down Sayori's face.")
+		cw('bl',"Le lacrime rigano il viso di Sayori.")
 	elseif cl == 153 then
 		updateSayori('1b','v')
-		cw('s',"I made you join the literature club because I was selfish.")
+		cw('s',"Ti ho fatto entrare nel Club di Letteratura perché sono stata egoista.")
 	elseif cl == 154 then
-		cw('s',"And I was punished by my heart hurting in a way that I couldn't understand.")
+		cw('s',"E sono stata punita con il cuore che mi faceva male in un modo che non riuscivo a capire.")
 	elseif cl == 155 then
-		cw('s',"And now you came here and I made you hurt, too.")
+		cw('s',"E ora sei venuto qui e ho fatto soffrire anche te.")
 	elseif cl == 156 then
 		updateSayori('1b','t')
-		cw('s',"I'm just weak and selfish.")
+		cw('s',"Sono solo debole ed egoista.")
 	elseif cl == 157 then
-		cw('s',"That's all I am.")
+		cw('s',"Ecco tutto quello che sono.")
 	elseif cl == 158 then
-		cw('s',"And that's why I'm going to accept these punishments.")
+		cw('s',"Ed è per questo che accetterò queste punizioni.")
 	elseif cl == 159 then
 		updateSayori('1b','v')
-		cw('s',"Because I deserve every last one...!")
+		cw('s',"Perché me le merito tutte, fino all'ultima...!")
 	elseif cl == 160 then
-		cw('bl',"Without thinking, I once again grab Sayori's shoulders.")
+		cw('bl',"Senza pensare, afferro di nuovo Sayori per le spalle.")
 	elseif cl == 161 then
-		cw('bl',"This time, I pull her into a tight embrace.")
+		cw('bl',"Stavolta la stringo in un abbraccio forte.")
 	elseif cl == 162 then
 		bgUpdate('black')
 		hideAll()
@@ -404,174 +404,174 @@ function ch4script()
 	elseif cl == 164 then
 		cw('mc',"Sayori.")
 	elseif cl == 165 then
-		cw('mc',"I don't care if you feel selfish.")
+		cw('mc',"Non mi importa se ti senti egoista.")
 	elseif cl == 166 then
-		cw('mc',"I'm really happy that you convinced me to join the club.")
+		cw('mc',"Sono davvero felice che tu mi abbia convinto a entrare nel club.")
 	elseif cl == 167 then
-		cw('mc',"Seeing you every day makes it worthwhile enough.")
+		cw('mc',"Vederti ogni giorno rende già tutto degno di essere vissuto.")
 	elseif cl == 168 then
-		cw('mc',"If I make friends with everyone else, then that's just a bonus.")
+		cw('mc',"Se faccio amicizia con tutti gli altri, è solo un bonus.")
 	elseif cl == 169 then
-		cw('mc',"But please never underestimate how much I care about you.")
+		cw('mc',"Ma per favore, non sottovalutare mai quanto ci tengo a te.")
 	elseif cl == 170 then
-		cw('mc', "I wouldn't have it any other way.")
+		cw('mc', "Non vorrei che fosse in nessun altro modo.")
 	elseif cl == 171 then
 		cw('s',player.."...")
 	elseif cl == 172 then
-		cw('bl',"Sayori isn't hugging me back.")
+		cw('bl',"Sayori non ricambia l'abbraccio.")
 	elseif cl == 173 then
-		cw('bl',"Despite my arms being wrapped around her, Sayori's arms remain at her sides.")
+		cw('bl',"Nonostante le mie braccia siano avvolte intorno a lei, le braccia di Sayori restano lungo i fianchi.")
 	elseif cl == 174 then
-		cw('bl',"She starts sobbing next to my ear.")
+		cw('bl',"Comincia a singhiozzare vicino al mio orecchio.")
 	elseif cl == 175 then
 		cw('s',"No...")
 	elseif cl == 176 then
-		cw('s',"Don't do this...to me...")
+		cw('s',"Non farmi questo...")
 	elseif cl == 177 then
-		cw('s',"Please don't do this...")
+		cw('s',"Per favore, non farlo...")
 	elseif cl == 178 then
 		cw('s',player.."...")
 	elseif cl == 179 then
-		cw('s',"I...")
+		cw('s',"Io...")
 	elseif cl == 180 then
-		cw('bl',"Sayori barely manages to speak between her sobs.")
+		cw('bl',"Sayori riesce a malapena a parlare tra i singhiozzi.")
 	elseif cl == 181 then
-		cw('bl',"I don't know if I'm doing the right thing.")
+		cw('bl',"Non so se sto facendo la cosa giusta.")
 	elseif cl == 182 then
-		cw('bl',"But all I want is for her to know that I care.")
+		cw('bl',"Ma tutto quello che voglio è che sappia che ci tengo a lei.")
 	elseif cl == 183 then
-		cw('mc',"If you have it in you to call yourself selfish, then you have to let me be selfish too.")
+		cw('mc',"Se riesci a definirti egoista, allora devi lasciare che lo sia anch'io.")
 	elseif cl == 184 then
-		cw('mc',"No matter what it takes, I'll figure out what needs to change.")
+		cw('mc',"Qualunque cosa serva, capirò cosa deve cambiare.")
 	elseif cl == 185 then
-		cw('mc',"I'll make these feelings go away.")
+		cw('mc',"Farò sparire questi sentimenti.")
 	elseif cl == 186 then
-		cw('mc',"And if there's anything that you need me to do...")
+		cw('mc',"E se c'è qualcosa che hai bisogno che io faccia...")
 	elseif cl == 187 then
-		cw('mc',"Then you'd better tell me.")
+		cw('mc',"Allora farai meglio a dirmelo.")
 	elseif cl == 188 then
-		cw('mc',"I'll get mad if you don't.")
+		cw('mc',"Mi arrabbierò se non lo fai.")
 	elseif cl == 189 then
 		cw('s',"...")
 	elseif cl == 190 then
-		cw('s',"I...don't know...")
+		cw('s',"Io... non lo so...")
 	elseif cl == 191 then
-		cw('s',"I don't know...")
+		cw('s',"Non lo so...")
 	elseif cl == 192 then
-		cw('s',"I don't know.")
+		cw('s',"Non lo so.")
 	elseif cl == 193 then
-		cw('bl',"Gently, Sayori finally puts her arms around me in return.")
+		cw('bl',"Dolcemente, Sayori finalmente mi mette le braccia intorno a sua volta.")
 	elseif cl == 194 then
-		cw('s',"I don't know anything.")
+		cw('s',"Non so niente.")
 	elseif cl == 195 then
-		cw('s',"It's all really scary...")
+		cw('s',"È tutto davvero spaventoso...")
 	elseif cl == 196 then
-		cw('s',"I don't understand any of my feelings, "..player.."...")
+		cw('s',"Non capisco nessuno dei miei sentimenti, "..player.."...")
 	elseif cl == 197 then
-		cw('s',"The only time I'm not feeling nothing is when I'm feeling pain.")
+		cw('s',"L'unico momento in cui non sento il nulla è quando sento dolore.")
 	elseif cl == 198 then
-		cw('s',"But...")
+		cw('s',"Ma...")
 	elseif cl == 199 then
-		cw('s',"Your hugs are so warm...")
+		cw('s',"I tuoi abbracci sono così caldi...")
 	elseif cl == 200 then
-		cw('s',"...And that's really scary, too.")
+		cw('s',"...E anche questo è davvero spaventoso.")
 	elseif cl == 201 then
 		bgUpdate('sayori_bedroom')
 		updateSayori('1b','v',80)
-		cw('bl',"Sayori lets me go.")
+		cw('bl',"Sayori mi lascia andare.")
 	elseif cl == 202 then
-		cw('bl',"As she does so, I let her go as well.")
+		cw('bl',"Quando lo fa, la lascio andare anch'io.")
 	elseif cl == 203 then
-		cw('mc',"The festival is tomorrow.")
+		cw('mc',"Il festival è domani.")
 	elseif cl == 204 then
 		updateSayori('1b','k')
-		cw('s',"Yeah...")
+		cw('s',"Sì...")
 	elseif cl == 205 then
-		cw('mc', "It's going to be fun, right?")
+		cw('mc', "Sarà divertente, vero?")
 	elseif cl == 206 then
-		cw('s',"Yeah.")
+		cw('s',"Sì.")
 	elseif cl == 207 then
-		cw('mc',"How would you like for me to spend it all with you?")
+		cw('mc',"Che ne dici se lo passassi tutto con te?")
 	elseif cl == 208 then
 		updateSayori('1b','h')
 		cw('s',"U-Um...")
 	elseif cl == 209 then
 		cw('s',"Ah--")
 	elseif cl == 210 then
-		cw('mc',"It's what I want.")
+		cw('mc',"È quello che voglio.")
 	elseif cl == 211 then
-		cw('mc',"I promise.")
+		cw('mc',"Te lo prometto.")
 	elseif cl == 212 then
 		updateSayori('1b','k')
-		cw('s',"I...")
+		cw('s',"Io...")
 	elseif cl == 213 then
-		cw('s',"I think that would be nice, then...")
+		cw('s',"Penso che sarebbe bello, allora...")
 	elseif cl == 214 then
-		cw('mc',"Yeah.")
+		cw('mc',"Sì.")
 	elseif cl == 215 then
-		cw('bl',"Sayori wipes her eyes.")
+		cw('bl',"Sayori si asciuga gli occhi.")
 	elseif cl == 216 then
-		cw('bl',"If I could spend the whole day here, I would.")
+		cw('bl',"Se potessi passare tutta la giornata qui, lo farei.")
 	elseif cl == 217 then
-		cw('mc',"Of all days, this has to be the one where I have other plans...")
+		cw('mc',"Di tutti i giorni, doveva proprio essere questo quello in cui ho altri piani...")
 	elseif cl == 218 then
-		cw('mc',"Maybe I should cancel--")
+		cw('mc',"Forse dovrei annullare--")
 	elseif cl == 219 then
 		updateSayori('1b','h')
-		cw('s',"No, don't--!")
+		cw('s',"No, non farlo--!")
 	elseif cl == 220 then
 		updateSayori('1b','g')
-		cw('s',"Please don't...")
+		cw('s',"Per favore, non farlo...")
 	elseif cl == 221 then
-		cw('s',"If you did that...then I really wouldn't forgive you.")
+		cw('s',"Se lo facessi... allora non ti perdonerei davvero.")
 	elseif cl == 222 then
-		cw('mc',"But...")
+		cw('mc',"Ma...")
 	elseif cl == 223 then
-		cw('mc',"It's almost time for "..savename.." to meet me at my house...")
+		cw('mc',"È quasi ora che "..savename.." mi raggiunga a casa mia...")
 	elseif cl == 224 then
-		cw('mc',"At the very least, do you want to come along and help out?")
+		cw('mc',"Almeno, vuoi venire anche tu e dare una mano?")
 	elseif cl == 225 then
-		cw('mc',"It would be fun.")
+		cw('mc',"Sarebbe divertente.")
 	elseif cl == 226 then
-		cw('bl',"To my surprise, Sayori shakes her head.")
+		cw('bl',"Con mia sorpresa, Sayori scuote la testa.")
 	elseif cl == 227 then
 		updateSayori('1b','d')
-		cw('s',"I'm sorry.")
+		cw('s',"Mi dispiace.")
 	elseif cl == 228 then
-		cw('s',"I don't know if that would be very good for me today.")
+		cw('s',"Non so se oggi mi farebbe molto bene.")
 	elseif cl == 229 then
-		cw('s',"You understand, right?")
+		cw('s',"Capisci, vero?")
 	elseif cl == 230 then
 		cw('mc',"Ah...")
 	elseif cl == 231 then
-		cw('mc', "It's...kind of hard for me to fully understand.")
+		cw('mc', "È... un po' difficile per me capirlo fino in fondo.")
 	elseif cl == 232 then
-		cw('mc',"But I'm trying my hardest.")
+		cw('mc',"Ma ci sto provando con tutte le mie forze.")
 	elseif cl == 233 then
-		cw('s',"It's okay.")
+		cw('s',"Va bene.")
 	elseif cl == 234 then
-		cw('s',"Don't worry too much about it.")
+		cw('s',"Non preoccuparti troppo.")
 	elseif cl == 235 then
 		updateSayori('4b','a')
-		cw('s',"I'll see you tomorrow, okay?")
+		cw('s',"Ci vediamo domani, okay?")
 	elseif cl == 236 then
-		cw('mc',"...Alright.")
+		cw('mc',"...D'accordo.")
 	elseif cl == 237 then
-		cw('mc',"I look forward to it.")
+		cw('mc',"Non vedo l'ora.")
 	elseif cl == 238 then
 		bgUpdate('residential')
 		hideAll()
-		cw('bl',"I say goodbye to Sayori and exit her house.")
+		cw('bl',"Dico addio a Sayori ed esco da casa sua.")
 	elseif cl == 239 then
-		cw('bl',"On the way home, I find myself still feeling uneasy.")
+		cw('bl',"Sulla strada di casa, mi ritrovo ancora a sentirmi inquieto.")
 	elseif cl == 240 then
-		cw('bl',"But it's hard for me to keep thinking about it when "..savename.." is about to come over, too...")
+		cw('bl',"Ma è difficile continuare a pensarci quando anche "..savename.." sta per venire da me...")
 	elseif cl == 241 then
-		cw('bl',"I think Sayori is right.")
+		cw('bl',"Penso che Sayori abbia ragione.")
 	elseif cl == 242 then
-		cw('bl',"I shouldn't be worrying too much, and we're definitely going to have a great time tomorrow.")
+		cw('bl',"Non dovrei preoccuparmi troppo, e domani ci divertiremo di sicuro tantissimo.")
 	elseif cl == 243 then
-		cw('bl',"I should just focus on what's ahead of me!")
+		cw('bl',"Dovrei concentrarmi solo su quello che ho davanti!")
 	elseif cl >= 244 then
 		if savevalue == 'n' then
 			ch4_exclusive_natsuki()
@@ -585,102 +585,102 @@ function ch4_exclusive_natsuki()
 	if cl == 244 then
 		audioUpdate('6')
 		bgUpdate('house')
-		cw('bl', "I spend only a few minutes back at home anxiously awaiting Natsuki's arrival.")
+		cw('bl', "Passo solo pochi minuti a casa, aspettando in ansia l'arrivo di Natsuki.")
 	elseif cl == 245 then
-		cw('bl',"Before I know it, she texts me to let me know she's outside the front door.")
+		cw('bl',"Prima che me ne accorga, mi scrive per farmi sapere che è fuori dalla porta d'ingresso.")
 	elseif cl == 246 then
-		cw('bl',"Without delay, I open the front door to let her in.")
+		cw('bl',"Senza indugio, apro la porta per farla entrare.")
 	elseif cl == 247 then
 		updateNatsuki('2b','j',80)
 		cw('mc',"...")
 	elseif cl == 248 then
-		cw('n',"'Sup?")
+		cw('n',"'Che c'è?")
 	elseif cl == 249 then
-		cw('mc',"...Hey.")
+		cw('mc',"...Ciao.")
 	elseif cl == 250 then
-		cw('bl',"I don't know what I was expecting, but seeing Natsuki in something other than her school uniform totally threw me off.")
+		cw('bl',"Non so cosa mi aspettassi, ma vedere Natsuki con qualcosa di diverso dalla divisa scolastica mi ha totalmente spiazzato.")
 	elseif cl == 251 then
-		cw('bl',"Seeing her in such cute clothes makes the uniform seem totally unfitting in comparison.")
+		cw('bl',"Vederla con dei vestiti così carini fa sembrare la divisa totalmente inadatta, al confronto.")
 	elseif cl == 252 then
 		updateNatsuki('4b','c')
-		cw('n',"Jeez, don't make it feel so awkward already!")
+		cw('n',"Oddio, non rendere subito tutto così imbarazzante!")
 	elseif cl == 253 then
-		cw('n',"It's gonna be a long afternoon, so don't be weird just because you're not used to seeing me outside of school.")
+		cw('n',"Sarà un lungo pomeriggio, quindi non fare lo strano solo perché non sei abituato a vedermi fuori da scuola.")
 	elseif cl == 254 then
-		cw('n',"Anyway, I'm coming in.")
+		cw('n',"Comunque, entro.")
 	elseif cl == 255 then
 		bgUpdate('kitchen')
 		updateNatsuki('1b','j')
-		cw('mc',"I see you brought a lot of stuff...")
+		cw('mc',"Vedo che hai portato un sacco di roba...")
 	elseif cl == 256 then
-		cw('bl',"Natsuki is carrying a large bag that is probably full of baking supplies.")
+		cw('bl',"Natsuki sta portando una grande borsa, probabilmente piena di attrezzi per cucinare dolci.")
 	elseif cl == 257 then
 		updateNatsuki('2b','j')
-		cw('n',"Well, I didn't want to come all this way to find out that your kitchen isn't equipped for the job.")
+		cw('n',"Beh, non volevo venire fin qui per scoprire che la tua cucina non è attrezzata per il lavoro.")
 	elseif cl == 258 then
-		cw('n',"You bought everything I asked you to, right?")
+		cw('n',"Hai comprato tutto quello che ti ho chiesto, vero?")
 	elseif cl == 259 then
-		cw('mc',"Yeah, I did.")
+		cw('mc',"Sì, l'ho fatto.")
 	elseif cl == 260 then
-		cw('bl',"Yesterday, Natsuki asked me to buy a bunch of ingredients if I didn't already have them at home.")
+		cw('bl',"Ieri Natsuki mi ha chiesto di comprare un sacco di ingredienti, se non li avevo già in casa.")
 	elseif cl == 261 then
 		updateNatsuki('2b','l')
-		cw('n',"Good!")
+		cw('n',"Bene!")
 	elseif cl == 262 then
-		cw('n',"Glad I could count on you to do your part.")
+		cw('n',"Sono contenta di aver potuto contare su di te per fare la tua parte.")
 	elseif cl == 263 then
-		cw('mc',"Well...of course.")
+		cw('mc',"Beh... certo.")
 	elseif cl == 264 then
-		cw('bl',"I'm surprised to hear Natsuki suddenly say that, rather than something snarky like she usually does.")
+		cw('bl',"Sono sorpreso di sentire Natsuki dire una cosa del genere all'improvviso, invece di una delle sue solite battutine pungenti.")
 	elseif cl == 265 then
-		cw('bl',"Could it be that she is a little different outside of school after all?")
+		cw('bl',"Potrebbe essere che fuori da scuola sia davvero un po' diversa?")
 	elseif cl == 266 then
-		cw('mc',"Anyway, let's go to the kitchen...")
+		cw('mc',"Comunque, andiamo in cucina...")
 	elseif cl == 267 then
 		updateNatsuki('2b','y')
-		cw('n',"What, you're not even gonna offer to take this heavy bag from me?")
+		cw('n',"Cosa, non ti offri nemmeno di prendermi questa borsa pesante?")
 	elseif cl == 268 then
-		cw('n',"Where's your hospitality, "..player.."?")
+		cw('n',"Dov'è la tua ospitalità, "..player.."?")
 	elseif cl == 269 then
-		cw('mc',"Come on...")
+		cw('mc',"Dai...")
 	elseif cl == 270 then
-		cw('mc',"Since when did I need to be a gentleman?")
+		cw('mc',"Da quando devo fare il gentiluomo?")
 	elseif cl == 271 then
-		cw('bl',"I grab the bag Natsuki holds out to me.")
+		cw('bl',"Prendo la borsa che Natsuki mi porge.")
 	elseif cl == 272 then
 		cw('mc',"Ghk--")
 	elseif cl == 273 then
-		cw('mc',"This is ridiculously heavy--!")
+		cw('mc',"È assurdamente pesante--!")
 	elseif cl == 274 then
 		updateNatsuki('4b','z')
 		cw('n',"Ahaha!")
 	elseif cl == 275 then
-		cw('n',"I carried that all the way here.")
+		cw('n',"L'ho portata fin qui io.")
 	elseif cl == 276 then
 		updateNatsuki('4b','l')
-		cw('n',"Are you impressed?")
+		cw('n',"Sei impressionato?")
 	elseif cl == 277 then
-		cw('mc',"I see now...")
+		cw('mc',"Ora capisco...")
 	elseif cl == 278 then
-		cw('mc',"Yeah, I am impressed, Natsuki.")
+		cw('mc',"Sì, sono impressionato, Natsuki.")
 	elseif cl == 279 then
-		cw('mc',"It seems like I always underestimate you.")
+		cw('mc',"Sembra che ti sottovaluti sempre.")
 	elseif cl == 280 then
 		updateNatsuki('4b','y')
 		cw('n',"Ehehe~")
 	elseif cl == 281 then
-		cw('n',"It's because I'm so small, isn't it?")
+		cw('n',"È perché sono così piccola, vero?")
 	elseif cl == 282 then
 		updateNatsuki('4b','a')
-		cw('n',"You jerk.")
+		cw('n',"Stronzo.")
 	elseif cl == 283 then
-		cw('bl',"Natsuki hits a fist into my chest.")
+		cw('bl',"Natsuki mi dà un pugno sul petto.")
 	elseif cl == 284 then
-		cw('mc',"Hey, hey.")
+		cw('mc',"Ehi, ehi.")
 	elseif cl == 285 then
-		cw('mc',"Your size has nothing to do with it.")
+		cw('mc',"La tua statura non c'entra niente.")
 	elseif cl == 286 then
-		cw('mc',"Do you really hate being small that much?")
+		cw('mc',"Odii davvero così tanto essere piccola?")
 	elseif cl == 287 then
 		updateNatsuki('1b','k')
 		cw('n',"Eh?")
@@ -688,282 +688,282 @@ function ch4_exclusive_natsuki()
 		cw('n',"Um...")
 	elseif cl == 289 then
 		updateNatsuki('1b','c')
-		cw('n',"It's not like I hate it...")
+		cw('n',"Non è che lo odi...")
 	elseif cl == 290 then
-		cw('n',"I mean, sometimes I like proving people wrong when they only think I'm worth my size.")
+		cw('n',"Voglio dire, a volte mi piace dimostrare che la gente si sbaglia, quando pensa che valgo solo quanto la mia statura.")
 	elseif cl == 291 then
 		updateNatsuki('1b','a')
-		cw('n',"It's fun when I get to be small and also better than other people.")
+		cw('n',"È divertente quando riesco a essere piccola e anche migliore degli altri.")
 	elseif cl == 292 then
-		cw('n',"But...")
+		cw('n',"Ma...")
 	elseif cl == 293 then
 		updateNatsuki('5b','w')
-		cw('n',"...Jeez, never mind!")
+		cw('n',"...Oddio, lascia perdere!")
 	elseif cl == 294 then
-		cw('n', "What are you making me say?")
+		cw('n', "Cosa mi stai facendo dire?")
 	elseif cl == 295 then
 		updateNatsuki('5b','q')
-		cw('n',"Don't think you can make me talk about weird things just because we're not at school!")
+		cw('n',"Non pensare di potermi far parlare di cose strane solo perché non siamo a scuola!")
 	elseif cl == 296 then
-		cw('n',"Are we getting started, or what? There's a lot of stuff I gotta teach you.")
+		cw('n',"Cominciamo, o no? Ci sono un sacco di cose che devo insegnarti.")
 	elseif cl == 297 then
 		cw('mc',"Ahaha.")
 	elseif cl == 298 then
 		updateNatsuki('5b','n')
-		cw('n',"What??")
+		cw('n',"Cosa??")
 	elseif cl == 299 then
-		cw('mc',"That's a little bit more like you.")
+		cw('mc',"Questo è un po' più da te.")
 	elseif cl == 300 then
-		cw('mc',"You're more fun when you just speak your mind like that.")
+		cw('mc',"Sei più divertente quando dici semplicemente quello che pensi, così.")
 	elseif cl == 301 then
 		updateNatsuki('1b','m')
-		cw('n',"H-Hey!")
+		cw('n',"E-Ehi!")
 	elseif cl == 302 then
-		cw('n',"Now you are treating me like a kid!")
+		cw('n',"Ora mi stai trattando come una bambina!")
 	elseif cl == 303 then
-		cw('n',"I was just trying to be a little nicer to you, you know.")
+		cw('n',"Stavo solo cercando di essere un po' più gentile con te, sai.")
 	elseif cl == 304 then
 		updateNatsuki('1b','r')
-		cw('n',"And just because I don't have a mature and sexy figure like Yuri doesn't mean you should treat me like--")
+		cw('n',"E solo perché non ho un fisico maturo e sexy come Yuri non significa che dovresti trattarmi come--")
 	elseif cl == 305 then
 		updateNatsuki('1b','o')
 		cw('n',"A-Ah--")
 	elseif cl == 306 then
-		cw('bl',"Natsuki catches her words, and her face turns red.")
+		cw('bl',"Natsuki si blocca a metà frase e il suo viso diventa rosso.")
 	elseif cl == 307 then
 		cw('mc', "Natsuki...")
 	elseif cl == 308 then
 		updateNatsuki('1b','p')
-		cw('n', "Forget it!")
+		cw('n', "Dimenticalo!")
 	elseif cl == 309 then
-		cw('n',"I didn't say anything!")
+		cw('n',"Non ho detto niente!")
 	elseif cl == 310 then
-		cw('mc',"I should apologize.")
+		cw('mc',"Dovrei scusarmi.")
 	elseif cl == 311 then
 		updateNatsuki('1b','h')
 		cw('n',"Eh?")
 	elseif cl == 312 then
-		cw('mc',"I appreciate that you were trying to be nicer.")
+		cw('mc',"Apprezzo che tu stessi cercando di essere più gentile.")
 	elseif cl == 313 then
-		cw('mc',"I should have been a little more considerate, too.")
+		cw('mc',"Anch'io avrei dovuto essere un po' più premuroso.")
 	elseif cl == 314 then
-		cw('mc',"But also...")
+		cw('mc',"Ma anche...")
 	elseif cl == 315 then
-		cw('mc',"If that's what you're thinking, then you should know that there are tons of guys who are into body types like yours.")
+		cw('mc',"Se è questo che stai pensando, dovresti sapere che ci sono un sacco di ragazzi a cui piacciono i fisici come il tuo.")
 	elseif cl == 316 then
 		updateNatsuki('1b','q')
 		cw('n',"Ah...")
 	elseif cl == 317 then
-		cw('n',"How would...you know that, anyway?")
+		cw('n',"Come faresti... a saperlo, comunque?")
 	elseif cl == 318 then
-		cw('mc',"Just trust me on this one.")
+		cw('mc',"Fidati di me, su questo.")
 	elseif cl == 319 then
 		cw('n', "...")
 	elseif cl == 320 then
 		updateNatsuki('5b','x')
-		cw('n',"...Gross.")
+		cw('n',"...Che schifo.")
 	elseif cl == 321 then
-		cw('mc',"Hey!")
+		cw('mc',"Ehi!")
 	elseif cl == 322 then
-		cw('mc',"Was that to me?")
+		cw('mc',"Era rivolto a me?")
 	elseif cl == 323 then
 		updateNatsuki('5b','w')
-		cw('n',"Who else?")
+		cw('n',"E a chi altro?")
 	elseif cl == 324 then
-		cw('mc',"Man...")
+		cw('mc',"Accidenti...")
 	elseif cl == 325 then
-		cw('mc',"Let's just get started already.")
+		cw('mc',"Cominciamo e basta, dai.")
 	elseif cl == 326 then
 		updateNatsuki('2b','l')
 		cw('n', "Ahaha!")
 	elseif cl == 327 then
-		cw('n',"You get all sour when a girl calls you gross.")
+		cw('n',"Diventi tutto acido quando una ragazza ti dice che fai schifo.")
 	elseif cl == 328 then
 		updateNatsuki('2b','d')
-		cw('n',"I finally found your weakness, "..player..".")
+		cw('n',"Finalmente ho trovato il tuo punto debole, "..player..".")
 	elseif cl == 329 then
-		cw('bl',"Natsuki smiles deviously.")
+		cw('bl',"Natsuki sorride in modo diabolico.")
 	elseif cl == 330 then
-		cw('mc',"Please spare me...")
+		cw('mc',"Per favore, risparmiami...")
 	elseif cl == 331 then
-		cw('bl',"Well, if Natsuki decides to dish out more insults like that, there's no way I'm not fighting back.")
+		cw('bl',"Beh, se Natsuki decide di rifilarmi altri insulti del genere, non c'è verso che io non reagisca.")
 	elseif cl == 332 then
-		cw('bl',"But she's satisfied enough for now, finally starting to pull things out of her bag so we can get started.")
+		cw('bl',"Ma per ora è abbastanza soddisfatta, e finalmente comincia a tirare fuori le cose dalla borsa per poter iniziare.")
 	elseif cl == 333 then
 		event_initstart('wipe')
 	elseif cl == 334 then
 		scriptJump(901)
 	elseif cl == 901 then
-		cw('bl',"Before long, the whole kitchen is a mess.")
+		cw('bl',"In poco tempo, tutta la cucina è un disastro.")
 	elseif cl == 902 then
-		cw('bl',"Spoons, dirty bowls, flour, spilled fluid, and plastic bags are strewn about every countertop.")
+		cw('bl',"Cucchiai, ciotole sporche, farina, liquidi versati e sacchetti di plastica sono sparsi su ogni piano di lavoro.")
 	elseif cl == 903 then
-		cw('bl',"The mixer isn't big enough to make all the batter at once, so we've had to do it several times.")
+		cw('bl',"Il mixer non è abbastanza grande per fare tutto l'impasto in una volta, quindi abbiamo dovuto farlo diverse volte.")
 	elseif cl == 904 then
-		cw('bl',"Meanwhile, Natsuki is babysitting all of my movements to make sure I don't mess up her precious baking.")
+		cw('bl',"Intanto, Natsuki sta facendo da babysitter a ogni mio movimento per assicurarsi che non rovini i suoi preziosi dolci.")
 	elseif cl == 905 then
 		updateNatsuki('2b','k',80)
-		cw('n',player..", where did you put the food coloring?")
+		cw('n',player..", dove hai messo il colorante alimentare?")
 	elseif cl == 906 then
 		scriptJump(335)
 	elseif cl == 335 then
-		cw('n',"The batter's going in the oven soon, so I need to fill the trays.")
+		cw('n',"L'impasto andrà presto in forno, quindi devo riempire le teglie.")
 	elseif cl == 336 then
-		cw('mc',"I think it's still in the bag next to the table.")
+		cw('mc',"Penso che sia ancora nella borsa vicino al tavolo.")
 	elseif cl == 337 then
-		cw('mc',"What are you using it for?")
+		cw('mc',"Per cosa lo usi?")
 	elseif cl == 338 then
 		updateNatsuki('4b','l')
-		cw('n', "To color the batter, of course!")
+		cw('n', "Per colorare l'impasto, ovviamente!")
 	elseif cl == 339 then
 		updateNatsuki('4b','j')
-		cw('n',"I'm making each tray a different color.")
+		cw('n',"Sto facendo ogni teglia di un colore diverso.")
 	elseif cl == 340 then
-		cw('n',"That way, even if the flavors aren't different, everyone can still pick their favorite.")
+		cw('n',"In questo modo, anche se i gusti non sono diversi, ognuno potrà comunque scegliere il suo preferito.")
 	elseif cl == 341 then
-		cw('mc',"Ah, that's a cute idea.")
+		cw('mc',"Ah, è un'idea carina.")
 	elseif cl == 342 then
-		cw('mc',"Are we doing anything like that with the icing?")
+		cw('mc',"Facciamo qualcosa del genere anche con la glassa?")
 	elseif cl == 343 then
 		updateNatsuki('4b','k')
-		cw('n',"Do you want to?")
+		cw('n',"Vuoi farlo?")
 	elseif cl == 344 then
 		cw('mc',"Ah...")
 	elseif cl == 345 then
-		cw('mc',"You're asking me?")
+		cw('mc',"Lo stai chiedendo a me?")
 	elseif cl == 346 then
-		cw('mc',"I don't really have a preference, so...")
+		cw('mc',"Non ho davvero una preferenza, quindi...")
 	elseif cl == 347 then
 		updateNatsuki('1b','m')
-		cw('n', "Come on...")
+		cw('n', "Dai...")
 	elseif cl == 348 then
-		cw('n',"You're not putting any heart into this at all!")
+		cw('n',"Non ci stai mettendo proprio il cuore!")
 	elseif cl == 349 then
-		cw('n',"Can't you at least try to have fun?")
+		cw('n',"Non puoi almeno cercare di divertirti?")
 	elseif cl == 350 then
-		cw('mc',"I'm having fun...")
+		cw('mc',"Mi sto divertendo...")
 	elseif cl == 351 then
-		cw('bl',"I'm not really sure what Natsuki is trying to get out of me.")
+		cw('bl',"Non sono davvero sicuro di cosa Natsuki stia cercando di ottenere da me.")
 	elseif cl == 352 then
-		cw('bl',"Meanwhile, I see her separate the batter into smaller bowls and put a few drops of food coloring into each.")
+		cw('bl',"Intanto, la vedo dividere l'impasto in ciotole più piccole e mettere qualche goccia di colorante alimentare in ciascuna.")
 	elseif cl == 353 then
-		cw('mc',"Ah, that does look pretty cool.")
+		cw('mc',"Ah, in effetti è davvero bello da vedere.")
 	elseif cl == 354 then
 		updateNatsuki('2b','j')
-		cw('n', "See?")
+		cw('n', "Vedi?")
 	elseif cl == 355 then
-		cw('n',"It's not like baking is just about following instructions.")
+		cw('n',"Non è che cucinare dolci significhi solo seguire le istruzioni.")
 	elseif cl == 356 then
-		cw('n',"The presentation is where you get to be creative and have the most fun.")
+		cw('n',"È nella presentazione che puoi essere creativo e divertirti di più.")
 	elseif cl == 357 then
-		cw('n',"It's a million times more worth it in the end if just looking at it makes everyone's eyes lighten up.")
+		cw('n',"Vale un milione di volte di più, alla fine, se solo guardarlo fa brillare gli occhi di tutti.")
 	elseif cl == 358 then
-		cw('mc',"Like the ones you made on my first day, huh?")
+		cw('mc',"Come quelli che hai fatto il mio primo giorno, eh?")
 	elseif cl == 359 then
-		cw('bl',"I recall Natsuki proudly presenting her cat-shaped cupcakes, and Sayori and Monika's delighted expressions.")
+		cw('bl',"Ricordo Natsuki che presentava orgogliosa i suoi cupcake a forma di gatto, e le espressioni deliziate di Sayori e Monika.")
 	elseif cl == 360 then
-		cw('bl',"I wonder if I can make Natsuki proud like that, too.")
+		cw('bl',"Chissà se anch'io riesco a rendere Natsuki orgogliosa in quel modo.")
 	elseif cl == 361 then
-		cw('mc',"Yeah...")
+		cw('mc',"Sì...")
 	elseif cl == 362 then
-		cw('mc',"Maybe I will use the food coloring, then.")
+		cw('mc',"Forse userò il colorante alimentare, allora.")
 	elseif cl == 363 then
-		cw('n',"Sounds like you're starting to understand.")
+		cw('n',"Sembra che tu stia cominciando a capire.")
 	elseif cl == 364 then
-		cw('n',"Just make sure you completely finish mixing the icing before you mess with the food coloring.")
+		cw('n',"Assicurati solo di finire completamente di mescolare la glassa prima di pasticciare con il colorante alimentare.")
 	elseif cl == 365 then
-		cw('mc',"Yeah, it's getting there.")
+		cw('mc',"Sì, ci sto arrivando.")
 	elseif cl == 366 then
-		cw('bl',"We were using the electric mixer for the batter, so I got stuck with a whisk and a huge bowl for the icing.")
+		cw('bl',"Stavamo usando il mixer elettrico per l'impasto, quindi a me sono toccati una frusta e una ciotola enorme per la glassa.")
 	elseif cl == 367 then
 		updateNatsuki('4b','c')
 		cw('n',"Eh?")
 	elseif cl == 368 then
-		cw('n',"The icing's still all lumpy!")
+		cw('n',"La glassa è ancora tutta piena di grumi!")
 	elseif cl == 369 then
-		cw('n',"Are you even trying?")
+		cw('n',"Ci stai almeno provando?")
 	elseif cl == 370 then
-		cw('mc',"Well, yeah...")
+		cw('mc',"Beh, sì...")
 	elseif cl == 371 then
-		cw('mc',"It'll just take a little longer.")
+		cw('mc',"Ci vorrà solo un po' più di tempo.")
 	elseif cl == 372 then
 		updateNatsuki('4b','g')
-		cw('n',"Jeez, I'll be here all night if you do it like that.")
+		cw('n',"Oddio, resterò qui tutta la notte se lo fai così.")
 	elseif cl == 373 then
-		cw('n',"Here, look.")
+		cw('n',"Ecco, guarda.")
 	elseif cl == 374 then
-		cw('bl',"Natsuki grabs the whisk from me and uses her other hand to tilt the bowl back.")
+		cw('bl',"Natsuki mi prende la frusta e usa l'altra mano per inclinare la ciotola all'indietro.")
 	elseif cl == 375 then
 		updateNatsuki('4b','e')
-		cw('n',"You really need to...beat...the crap out of it!")
+		cw('n',"Devi davvero... sbatterla... come si deve!")
 	elseif cl == 376 then
-		cw('bl',"After a few seconds, the consistency of the icing has already improved.")
+		cw('bl',"Dopo pochi secondi, la consistenza della glassa è già migliorata.")
 	elseif cl == 377 then
 		updateNatsuki('4b','a')
-		cw('n',"See?")
+		cw('n',"Vedi?")
 	elseif cl == 378 then
-		cw('bl',"As if to emphasize, Natsuki sticks a finger in the icing and pops it in her mouth.")
+		cw('bl',"Come per sottolinearlo, Natsuki infila un dito nella glassa e se lo mette in bocca.")
 	elseif cl == 379 then
-		cw('bl',"I reluctantly start to do the same.")
+		cw('bl',"Riluttante, comincio a fare lo stesso.")
 	elseif cl == 380 then
 		updateNatsuki('1b','h')
-		cw('n',"Hey!")
+		cw('n',"Ehi!")
 	elseif cl == 381 then
-		cw('bl',"Natsuki suddenly grabs my wrist.")
+		cw('bl',"Natsuki mi afferra all'improvviso il polso.")
 	elseif cl == 382 then
 		updateNatsuki('4b','h')
-		cw('n',"I don't want your gross fingers in my icing.")
+		cw('n',"Non voglio le tue dita schifose nella mia glassa.")
 	elseif cl == 383 then
-		cw('mc',"Your icing, eh?")
+		cw('mc',"La tua glassa, eh?")
 	elseif cl == 384 then
-		cw('mc',"Are you forgetting who did all the work?")
+		cw('mc',"Ti stai dimenticando chi ha fatto tutto il lavoro?")
 	elseif cl == 385 then
-		cw('bl',"I start to fight back, trying to inch my finger toward the bowl.")
+		cw('bl',"Comincio a reagire, cercando di avvicinare il dito alla ciotola.")
 	elseif cl == 386 then
 		updateNatsuki('4b','y')
-		cw('n',"Don't make me beat the crap out of you next!")
+		cw('n',"Non farmi picchiare te, adesso!")
 	elseif cl == 387 then
-		cw('mc',"I'd like to see you try!")
+		cw('mc',"Vorrei proprio vederti provare!")
 	elseif cl == 388 then
-		cw('bl',"I push harder, just enough for my finger to reach the icing.")
+		cw('bl',"Spingo più forte, quel tanto che basta perché il mio dito raggiunga la glassa.")
 	elseif cl == 389 then
-		cw('bl',"I triumphantly scoop some with my finger just as Natsuki tugs with all her might.")
+		cw('bl',"Trionfante, ne raccolgo un po' con il dito proprio mentre Natsuki tira con tutte le sue forze.")
 	elseif cl == 390 then
 		cw('mc',"Ah--!")
 	elseif cl == 391 then
-		cw('bl',"The force of Natsuki pulling me causes me to stumble, making her stumble in turn.")
+		cw('bl',"La forza con cui Natsuki mi tira mi fa inciampare, facendo inciampare anche lei a sua volta.")
 	elseif cl == 392 then
 		updateNatsuki('1b','x')
-		cw('n',"Gross!")
+		cw('n',"Che schifo!")
 	elseif cl == 393 then
-		cw('n',"You got it on my face!")
+		cw('n',"Me l'hai messa in faccia!")
 	elseif cl == 394 then
-		cw('mc',"Whose fault is that?!")
+		cw('mc',"Di chi è la colpa?!")
 	elseif cl == 395 then
-		cw('bl',"There's a big glob of icing on Natsuki's cheek.")
+		cw('bl',"C'è un grosso grumo di glassa sulla guancia di Natsuki.")
 	elseif cl == 396 then
 		updateNatsuki('1b','w')
 		cw('n',"Nnn--")
 	elseif cl == 397 then
-		cw('bl',"She tries to reach it with her tongue, but it's too far away.")
+		cw('bl',"Cerca di raggiungerla con la lingua, ma è troppo lontana.")
 	elseif cl == 398 then
 		updateNatsuki('1b','r')
-		cw('n',"Jeez...")
+		cw('n',"Oddio...")
 	elseif cl == 399 then
-		cw('n',"You know what?")
+		cw('n',"Sai cosa?")
 	elseif cl == 400 then
 		updateNatsuki('4b','d')
-		cw('n',"Take this!")
+		cw('n',"Prendi questa!")
 	elseif cl == 401 then
-		cw('bl',"Natsuki instead wipes it off with her finger before shoving her finger toward my own face.")
+		cw('bl',"Natsuki invece la toglie con il dito, prima di spingere il dito verso la mia faccia.")
 	elseif cl == 402 then
-		cw('mc',"You wish--!")
+		cw('mc',"Magari--!")
 	elseif cl == 403 then
-		cw('bl',"I'm faster.")
+		cw('bl',"Sono più veloce.")
 	elseif cl == 404 then
-		cw('bl',"I grab her wrist with my hand before it reaches my face.")
+		cw('bl',"Le afferro il polso con la mano prima che raggiunga la mia faccia.")
 	elseif cl == 405 then
-		cw('bl',"Natsuki tries to use her other hand to fight back, but I grab that one as well.")
+		cw('bl',"Natsuki cerca di usare l'altra mano per reagire, ma afferro anche quella.")
 	elseif cl == 406 then
 		hideAll()
 		persistent.clear[5] = 1
@@ -972,407 +972,407 @@ function ch4_exclusive_natsuki()
 		end
 		bgUpdate('cg/n_cg3_cake')
 		cgUpdate('n_cg3_exp1')
-		cw('n',"Ahahaha! Stop!")
+		cw('n',"Ahahaha! Smettila!")
 	elseif cl == 407 then
-		cw('mc',"Not until you apologize for calling me gross!")
+		cw('mc',"Non finché non ti scusi per avermi detto che faccio schifo!")
 	elseif cl == 408 then
-		cw('n',"Fine, fine!")
+		cw('n',"Va bene, va bene!")
 	elseif cl == 409 then
-		cw('n',"I'm sorry for calling you gross.")
+		cw('n',"Scusa se ti ho detto che fai schifo.")
 	elseif cl == 410 then
-		cw('n',"You know I don't mean it.")
+		cw('n',"Sai che non lo penso davvero.")
 	elseif cl == 411 then
-		cw('n',"It's just fun seeing you react to it.")
+		cw('n',"È solo divertente vedere come reagisci.")
 	elseif cl == 412 then
-		cw('n',"...You do that to me all the time, you know!")
+		cw('n',"...Tu me lo fai in continuazione, sai!")
 	elseif cl == 413 then
-		cw('n',"Saying dumb things just to get a reaction out of me.")
+		cw('n',"Dici cose stupide solo per farmi reagire.")
 	elseif cl == 414 then
-		cw('n',"You really shouldn't tease girls like that.")
+		cw('n',"Non dovresti davvero prendere in giro le ragazze in quel modo.")
 	elseif cl == 415 then
-		cw('mc',"Is that so?")
+		cw('mc',"Ah, davvero?")
 	elseif cl == 416 then
-		cw('mc',"In that case, I probably shouldn't do this, either...")
+		cw('mc',"In quel caso, probabilmente non dovrei fare nemmeno questo...")
 	elseif cl == 417 then
 		bgUpdate('cg/n_cg3_base')
-		cw('bl',"I take Natsuki's finger and put it in my mouth, licking off the icing.")
+		cw('bl',"Prendo il dito di Natsuki e me lo metto in bocca, leccando via la glassa.")
 	elseif cl == 418 then
 		cgUpdate('n_cg3_exp2')
-		cw('n',"W-W-What--?")
+		cw('n',"C-C-Cosa--?")
 	elseif cl == 419 then
-		cw('n',"D-Did you seriously just--")
+		cw('n',"H-Hai davvero appena--")
 	elseif cl == 420 then
 		cw('n',"A-Ah--")
 	elseif cl == 421 then
-		cw('bl',"Natsuki is so surprised that she can't even figure out how to get mad at me.")
+		cw('bl',"Natsuki è così sorpresa che non riesce nemmeno a capire come arrabbiarsi con me.")
 	elseif cl == 422 then
-		cw('bl',"Her face is entirely red.")
+		cw('bl',"Il suo viso è completamente rosso.")
 	elseif cl == 423 then
 		cgHide()
 		cw('n',player.."...")
 	elseif cl == 424 then
-		cw('n', "You really shouldn't do that kind of thing to girls...unless you really like them...")
+		cw('n', "Non dovresti davvero fare quel genere di cose alle ragazze... a meno che tu non le ami davvero...")
 	elseif cl == 425 then
-		cw('n',"You know that...right?")
+		cw('n',"Lo sai... vero?")
 	elseif cl == 426 then
 		cw('mc',"...")
 	elseif cl == 427 then
-		cw('bl',"What kind of question is she asking me, just like that?")
+		cw('bl',"Che razza di domanda mi sta facendo, così dal nulla?")
 	elseif cl == 428 then
-		cw('bl',"How did the mood turn to this so quickly?")
+		cw('bl',"Come ha fatto l'atmosfera a diventare questa così in fretta?")
 	elseif cl == 429 then
-		cw('mc',"I...")
+		cw('mc',"Io...")
 	elseif cl == 430 then
-		cw('bl',"Natsuki gazes at me in silence.")
+		cw('bl',"Natsuki mi guarda in silenzio.")
 	elseif cl == 431 then
-		cw('bl',"I notice her shallow breaths.")
+		cw('bl',"Noto il suo respiro affannoso.")
 	elseif cl == 432 then
-		cw('bl',"Why am I starting to feel dizzy...?")
+		cw('bl',"Perché sto cominciando a sentirmi stordito...?")
 	elseif cl == 433 then
 		cw('n',"Eh?!")
 	elseif cl == 434 then
 		bgUpdate('kitchen')
-		cw('bl',"Out of nowhere, the fire alarm starts going off.")
+		cw('bl',"Dal nulla, l'allarme antincendio comincia a suonare.")
 	elseif cl == 435 then
-		cw('bl',"Natsuki rushes over to the oven.")
+		cw('bl',"Natsuki corre verso il forno.")
 	elseif cl == 436 then
-		cw('mc',"Is something burning?")
+		cw('mc',"Sta bruciando qualcosa?")
 	elseif cl == 437 then
-		cw('mc',"I thought you didn't put the cupcakes in yet.")
+		cw('mc',"Pensavo che non avessi ancora messo dentro i cupcake.")
 	elseif cl == 438 then
 		updateNatsuki('1b','w',80)
-		cw('n',"*Cough*")
+		cw('n',"*Tosse*")
 	elseif cl == 439 then
-		cw('n',"No wonder...")
+		cw('n',"Non c'è da stupirsi...")
 	elseif cl == 440 then
 		updateNatsuki('1b','b')
-		cw('n',"You left a dirty tray in here, dummy!")
+		cw('n',"Hai lasciato una teglia sporca qui dentro, stupido!")
 	elseif cl == 441 then
-		cw('n',"How could you make a mistake like that?")
+		cw('n',"Come hai potuto fare un errore del genere?")
 	elseif cl == 442 then
-		cw('mc',"You should have checked before turning the oven on!")
+		cw('mc',"Avresti dovuto controllare prima di accendere il forno!")
 	elseif cl == 443 then
 		updateNatsuki('1b','s')
-		cw('n',"Don't blame me for your mistakes!")
+		cw('n',"Non dare la colpa a me per i tuoi errori!")
 	elseif cl == 444 then
-		cw('n',"Jeez...")
+		cw('n',"Oddio...")
 	elseif cl == 445 then
-		cw('bl',"Natsuki uses an oven mitt to grab the blackened tray out of the oven.")
+		cw('bl',"Natsuki usa un guanto da forno per tirare fuori dal forno la teglia annerita.")
 	elseif cl == 446 then
-		cw('bl',"She sets it on top of the stove.")
+		cw('bl',"La mette sopra i fornelli.")
 	elseif cl == 447 then
-		cw('bl',"In another moment, the fire alarm stops.")
+		cw('bl',"Un attimo dopo, l'allarme antincendio smette.")
 	elseif cl == 448 then
 		updateNatsuki('1b','q')
-		cw('n',"Anyway...")
+		cw('n',"Comunque...")
 	elseif cl == 449 then
-		cw('n',"I'm...putting them in the oven now.")
+		cw('n',"Io... li metto in forno adesso.")
 	elseif cl == 450 then
-		cw('mc',"Yeah...")
+		cw('mc',"Sì...")
 	elseif cl == 451 then
-		cw('bl',"The tension from the moment before still lingers over our heads.")
+		cw('bl',"La tensione del momento precedente aleggia ancora sopra le nostre teste.")
 	elseif cl == 452 then
-		cw('bl',"But the moment has already been lost.")
+		cw('bl',"Ma il momento è già andato perduto.")
 	elseif cl == 453 then
-		cw('bl',"I watch as Natsuki slides the cupcake trays into the oven.")
+		cw('bl',"Guardo Natsuki far scivolare le teglie di cupcake nel forno.")
 	elseif cl == 454 then
-		cw('bl',"Then, I reluctantly pick up the whisk and continue with the icing, like nothing ever happened.")
+		cw('bl',"Poi, riluttante, prendo la frusta e continuo con la glassa, come se non fosse successo niente.")
 	elseif cl == 455 then
 		event_initstart('wipe')
 		
 	elseif cl == 456 then
 		updateNatsuki('4b','z')
-		cw('n',"Ahh, that smells so good!")
+		cw('n',"Ahh, che buon profumo!")
 	elseif cl == 457 then
-		cw('bl',"The cupcakes are ready to be pulled out of the oven.")
+		cw('bl',"I cupcake sono pronti per essere tirati fuori dal forno.")
 	elseif cl == 458 then
-		cw('bl',"As soon as Natsuki opens the oven door, a blast of sweet-smelling warm air fills the room.")
+		cw('bl',"Appena Natsuki apre lo sportello del forno, una ventata d'aria calda dal profumo dolce riempie la stanza.")
 	elseif cl == 459 then
 		updateNatsuki('4b','l')
-		cw('n',"Look at how cute they all look!")
+		cw('n',"Guarda quanto sono carini tutti quanti!")
 	elseif cl == 460 then
-		cw('bl',"She proudly shows off the different-colored cupcakes in each of the trays.")
+		cw('bl',"Mostra orgogliosa i cupcake di colori diversi in ciascuna teglia.")
 	elseif cl == 461 then
-		cw('mc',"They'll look even better once we add the icing.")
+		cw('mc',"Saranno ancora più belli una volta aggiunta la glassa.")
 	elseif cl == 462 then
 		updateNatsuki('2b','a')
-		cw('n',"Not like you need to tell me that!")
+		cw('n',"Non che tu debba dirmelo!")
 	elseif cl == 463 then
-		cw('n',"I brought decorating stuff, so I hope you can get creative.")
+		cw('n',"Ho portato roba per decorare, quindi spero che tu riesca a essere creativo.")
 	elseif cl == 464 then
-		cw('n',"Here, scoop the icing into these bags.")
+		cw('n',"Ecco, metti la glassa in queste sacche.")
 	elseif cl == 465 then
-		cw('bl',"Natsuki hands me some plastic bags.")
+		cw('bl',"Natsuki mi porge delle sacche di plastica.")
 	elseif cl == 466 then
 		updateNatsuki('2b','j')
-		cw('n',"I have these nozzles that will make it look nice and fluffy.")
+		cw('n',"Ho questi beccucci che la faranno sembrare bella e soffice.")
 	elseif cl == 467 then
-		cw('n',"This one can even make flowers!")
+		cw('n',"Questo può persino fare dei fiori!")
 	elseif cl == 468 then
-		cw('n',"We probably won't be using it this time, though.")
+		cw('n',"Probabilmente stavolta non lo useremo, però.")
 	elseif cl == 469 then
-		cw('mc',"What's this one for?")
+		cw('mc',"Questo a cosa serve?")
 	elseif cl == 470 then
-		cw('bl',"I pick up one of the nozzles that has a much thinner tip than the others.")
+		cw('bl',"Prendo uno dei beccucci, che ha una punta molto più sottile degli altri.")
 	elseif cl == 471 then
 		updateNatsuki('4b','k')
-		cw('n',"That one's really thin, so you can use it to make stripes or other patterns.")
+		cw('n',"Quello è davvero sottile, quindi puoi usarlo per fare strisce o altri motivi.")
 	elseif cl == 472 then
-		cw('n',"But you can also use it to write stuff on a cake.")
+		cw('n',"Ma puoi anche usarlo per scrivere cose su una torta.")
 	elseif cl == 473 then
-		cw('n',"Like, 'happy birthday!' or whatever.")
+		cw('n',"Tipo «buon compleanno!» o cose del genere.")
 	elseif cl == 474 then
-		cw('mc',"Huh, I see...")
+		cw('mc',"Huh, capisco...")
 	elseif cl == 475 then
-		cw('mc',"That gives me an idea, actually.")
+		cw('mc',"Questo mi dà un'idea, in realtà.")
 	elseif cl == 476 then
 		cw('n',"Eh?")
 	elseif cl == 477 then
-		cw('mc',"Well, it's a literature event, right?")
+		cw('mc',"Beh, è un evento di letteratura, giusto?")
 	elseif cl == 478 then
-		cw('mc',"We could make it more literature-themed by writing a different word on each of the cupcakes.")
+		cw('mc',"Potremmo renderlo più a tema letterario scrivendo una parola diversa su ciascuno dei cupcake.")
 	elseif cl == 479 then
-		cw('mc',"It would be fun to see people choose their cupcake based on a word they like.")
+		cw('mc',"Sarebbe divertente vedere le persone scegliere il loro cupcake in base a una parola che gli piace.")
 	elseif cl == 480 then
 		updateNatsuki('1b','q')
 		cw('n',"Uu...")
 	elseif cl == 481 then
 		cw('mc',"Hm?")
 	elseif cl == 482 then
-		cw('n',"I was kind of expecting you to say something really stupid...")
+		cw('n',"Mi aspettavo un po' che dicessi qualcosa di davvero stupido...")
 	elseif cl == 483 then
 		updateNatsuki('1b','s')
-		cw('n',"But that's actually...a really cute idea, so...")
+		cw('n',"Ma in realtà è... un'idea davvero carina, quindi...")
 	elseif cl == 484 then
 		cw('mc',"Ahaha.")
 	elseif cl == 485 then
-		cw('mc',"Maybe I'm getting it from you.")
+		cw('mc',"Forse lo sto imparando da te.")
 	elseif cl == 486 then
 		updateNatsuki('5b','h')
-		cw('n',"W-What's that supposed to mean?")
+		cw('n',"C-Cosa vorrebbe dire?")
 	elseif cl == 487 then
-		cw('n',"I'm not cute!")
+		cw('n',"Non sono carina!")
 	elseif cl == 488 then
-		cw('mc',"Come on...")
+		cw('mc',"Dai...")
 	elseif cl == 489 then
-		cw('mc',"We're not at school, nobody's judging.")
+		cw('mc',"Non siamo a scuola, nessuno sta giudicando.")
 	elseif cl == 490 then
-		cw('mc',"You can't dress and act like this and not expect me to think you're cute.")
+		cw('mc',"Non puoi vestirti e comportarti così e aspettarti che io non pensi che sei carina.")
 	elseif cl == 491 then
 		updateNatsuki('5b','s')
-		cw('n',"W-Well...")
+		cw('n',"B-Beh...")
 	elseif cl == 492 then
-		cw('bl',"Natsuki's voice trails off.")
+		cw('bl',"La voce di Natsuki si spegne.")
 	elseif cl == 493 then
-		cw('n',"Same with you...")
+		cw('n',"Lo stesso vale per te...")
 	elseif cl == 494 then
 		cw('mc',"Eh?")
 	elseif cl == 495 then
-		cw('mc',"Did you say something?")
+		cw('mc',"Hai detto qualcosa?")
 	elseif cl == 496 then
 		updateNatsuki('1b','w')
-		cw('n',"N-No, nothing!")
+		cw('n',"N-No, niente!")
 	elseif cl == 497 then
-		cw('n',"Let's just do the icing!")
+		cw('n',"Facciamo la glassa e basta!")
 	elseif cl == 498 then
-		cw('bl',"Natsuki picks up the pace and fastens a nozzle onto each of the bags.")
+		cw('bl',"Natsuki accelera il ritmo e fissa un beccuccio a ciascuna delle sacche.")
 	elseif cl == 499 then
 		updateNatsuki('1b','h')
-		cw('n',"There's a lot to do, so we shouldn't be wasting time!")
+		cw('n',"C'è molto da fare, quindi non dovremmo perdere tempo!")
 	elseif cl == 500 then
-		cw('n',"Here, I'll show you how to do it.")
+		cw('n',"Ecco, ti mostro come si fa.")
 	elseif cl == 501 then
-		cw('bl',"Without giving me a chance to think about before, Natsuki quickly moves on.")
+		cw('bl',"Senza darmi la possibilità di pensare a prima, Natsuki va rapidamente avanti.")
 	elseif cl == 502 then
-		cw('bl',"She shows me how to apply the icing, and then we each get to work.")
+		cw('bl',"Mi mostra come applicare la glassa, e poi ci mettiamo al lavoro entrambi.")
 	elseif cl == 503 then
 		event_initstart('wipe')
 
 	elseif cl == 504 then
-		cw('bl',"When we're finally finished, Natsuki puts them all side by side to admire our work.")
+		cw('bl',"Quando finalmente abbiamo finito, Natsuki li mette tutti uno accanto all'altro per ammirare il nostro lavoro.")
 	elseif cl == 505 then
 		updateNatsuki('4b','l',80)
-		cw('n',"Look at how pretty they are together!")
+		cw('n',"Guarda quanto sono belli insieme!")
 	elseif cl == 506 then
-		cw('mc', "Yeah, they are, aren't they?")
+		cw('mc', "Sì, lo sono, vero?")
 	elseif cl == 507 then
 		updateNatsuki('1b','m')
-		cw('n',"Uu... I wish I could have one now!")
+		cw('n',"Uu... vorrei poterne mangiare uno adesso!")
 	elseif cl == 508 then
-		cw('mc',"Well, there's no reason you can't, right?")
+		cw('mc',"Beh, non c'è motivo per cui tu non possa, giusto?")
 	elseif cl == 509 then
-		cw('mc',"I don't see any harm in that.")
+		cw('mc',"Non vedo che male ci sia.")
 	elseif cl == 510 then
 		updateNatsuki('1b','c')
-		cw('n',"Well, yeah, but...")
+		cw('n',"Beh, sì, ma...")
 	elseif cl == 511 then
-		cw('n',"My dad's making dinner tonight, so I really need to save my appetite.")
+		cw('n',"Mio padre prepara la cena stasera, quindi devo davvero conservare l'appetito.")
 	elseif cl == 512 then
 		cw('mc',"Ahaha.")
 	elseif cl == 513 then
-		cw('mc', "Sayori's the exact opposite in that regard.")
+		cw('mc', "Sayori è l'esatto opposto, in quel senso.")
 	elseif cl == 514 then
-		cw('mc',"If she was here, we'd probably be down ten cupcakes already.")
+		cw('mc',"Se fosse qui, probabilmente saremmo già a meno dieci cupcake.")
 	elseif cl == 515 then
-		cw('mc',"And she would still eat dinner.")
+		cw('mc',"E mangerebbe comunque la cena.")
 	elseif cl == 516 then
 		updateNatsuki('4b','g')
-		cw('n',"Come on, that's just unhealthy!")
+		cw('n',"Dai, è semplicemente malsano!")
 	elseif cl == 517 then
 		updateNatsuki('4b','s')
-		cw('n',"Besides, when my dad cooks, I need to eat as much of it as I can...")
+		cw('n',"Inoltre, quando cucina mio padre, devo mangiarne il più possibile...")
 	elseif cl == 518 then
 		updateNatsuki('4b','q')
-		cw('n', "...Well, anyway!")
+		cw('n', "...Beh, comunque!")
 	elseif cl == 519 then
 		updateNatsuki('4b','c')
-		cw('n',"I was hoping we would have time for manga, but I need to be home for dinner...")
+		cw('n',"Speravo che avremmo avuto tempo per i manga, ma devo essere a casa per cena...")
 	elseif cl == 520 then
-		cw('mc',"Ah, already?")
+		cw('mc',"Ah, già?")
 	elseif cl == 521 then
-		cw('mc',"That's a shame.")
+		cw('mc',"Che peccato.")
 	elseif cl == 522 then
 		updateNatsuki('1b','g')
-		cw('n',"It's your fault for working so slowly!")
+		cw('n',"È colpa tua, che hai lavorato così lentamente!")
 	elseif cl == 523 then
-		cw('n',"You should have thought about that.")
+		cw('n',"Avresti dovuto pensarci.")
 	elseif cl == 524 then
-		cw('n',"It's not like you'll always have this chance.")
+		cw('n',"Non è che avrai sempre questa occasione.")
 	elseif cl == 525 then
-		cw('mc',"Man...")
+		cw('mc',"Accidenti...")
 	elseif cl == 526 then
-		cw('bl',"As usual, Natsuki places the blame on me.")
+		cw('bl',"Come al solito, Natsuki dà la colpa a me.")
 	elseif cl == 527 then
 		updateNatsuki('2b','k')
-		cw('n',"You can bring the cupcakes tomorrow, right?")
+		cw('n',"Puoi portare tu i cupcake domani, vero?")
 	elseif cl == 528 then
-		cw('n',"If you and Sayori each carry some, then you can probably do it in one trip.")
+		cw('n',"Se tu e Sayori ne portate alcuni a testa, probabilmente potete farlo in un viaggio solo.")
 	elseif cl == 529 then
-		cw('mc',"Yeah, I can do that.")
+		cw('mc',"Sì, posso farlo.")
 	elseif cl == 530 then
-		cw('mc',"And don't worry, I won't let her eat any.")
+		cw('mc',"E non preoccuparti, non le lascerò mangiarne nessuno.")
 	elseif cl == 531 then
 		updateNatsuki('2b','a')
 		cw('n',"Ahaha.")
 	elseif cl == 532 then
-		cw('n',"I wish she would listen to me the way she listens to you.")
+		cw('n',"Vorrei che ascoltasse me come ascolta te.")
 	elseif cl == 533 then
 		cw('mc',"Ah...")
 	elseif cl == 534 then
-		cw('mc',"Yeah.")
+		cw('mc',"Sì.")
 	elseif cl == 535 then
 		hideNatsuki()
-		cw('bl',"I again think back to the conversation I had with Sayori earlier today.")
+		cw('bl',"Ripenso di nuovo alla conversazione che ho avuto con Sayori prima, oggi.")
 	elseif cl == 536 then
-		cw('bl',"I felt so helpless.")
+		cw('bl',"Mi sono sentito così impotente.")
 	elseif cl == 537 then
-		cw('bl',"Sayori always does listen to me, but at that point it felt like she couldn't listen to me at all.")
+		cw('bl',"Sayori mi ascolta sempre, ma a quel punto sembrava che non riuscisse ad ascoltarmi affatto.")
 	elseif cl == 538 then
 		updateNatsuki('4b','l',80)
-		cw('n',"Okay, I'm all packed up.")
+		cw('n',"Okay, ho impacchettato tutto.")
 	elseif cl == 539 then
-		cw('n',"Good work today!")
+		cw('n',"Bel lavoro, oggi!")
 	elseif cl == 540 then
-		cw('mc',"You too.")
+		cw('mc',"Anche tu.")
 	elseif cl == 541 then
-		cw('mc',"I'll walk you out...I guess.")
+		cw('mc',"Ti accompagno fuori... immagino.")
 	elseif cl == 542 then
 		event_initstart('wipe','house')
 		
 	elseif cl == 543 then
-		cw('bl',"Just like that, Natsuki is already about to leave.")
+		cw('bl',"Così, Natsuki sta già per andarsene.")
 	elseif cl == 544 then
-		cw('bl',"It feels like the afternoon went by in a flash.")
+		cw('bl',"Sembra che il pomeriggio sia passato in un lampo.")
 	elseif cl == 545 then
-		cw('bl',"More than that...")
+		cw('bl',"Ancora di più...")
 	elseif cl == 546 then
-		cw('bl',"Did I even take the opportunity to get closer to her, like I wanted?")
+		cw('bl',"Ho anche solo colto l'occasione per avvicinarmi a lei, come volevo?")
 	elseif cl == 547 then
 		updateNatsuki('1b','h',80)
-		cw('n',"Well...")
+		cw('n',"Beh...")
 	elseif cl == 548 then
-		cw('n',"I guess I'll be off, then...")
+		cw('n',"Immagino che me ne andrò, allora...")
 	elseif cl == 549 then
 		updateNatsuki('1b','q')
-		cw('n',"Thanks for all the help and everything...")
+		cw('n',"Grazie per tutto l'aiuto e tutto il resto...")
 	elseif cl == 550 then
-		cw('n',"I'll see you tomorrow.")
+		cw('n',"Ci vediamo domani.")
 	elseif cl == 551 then
-		cw('mc',"Wait, Natsuki.")
+		cw('mc',"Aspetta, Natsuki.")
 	elseif cl == 552 then
 		updateNatsuki('1b','h')
 		cw('n',"Eh?")
 	elseif cl == 553 then
-		cw('mc',"What you said before...about not always having this chance.")
+		cw('mc',"Quello che hai detto prima... sul non avere sempre questa occasione.")
 	elseif cl == 554 then
-		cw('mc', "It doesn't have to be that way at all!")
+		cw('mc', "Non deve essere affatto così!")
 	elseif cl == 555 then
-		cw('mc',"I had fun today.")
+		cw('mc',"Oggi mi sono divertito.")
 	elseif cl == 556 then
-		cw('mc',"You showed me how fun baking can be, like you wanted.")
+		cw('mc',"Mi hai mostrato quanto può essere divertente cucinare dolci, come volevi.")
 	elseif cl == 557 then
-		cw('mc',"But aside from that...")
+		cw('mc',"Ma a parte questo...")
 	elseif cl == 558 then
-		cw('mc',"You can come over anytime, okay?")
+		cw('mc',"Puoi venire qui quando vuoi, okay?")
 	elseif cl == 559 then
-		cw('mc',"I think that if possible, I'd like to spend more time like this.")
+		cw('mc',"Penso che, se possibile, mi piacerebbe passare più tempo così.")
 	elseif cl == 560 then
-		cw('mc',"If you want to read manga, or go out somewhere--")
+		cw('mc',"Se vuoi leggere manga, o uscire da qualche parte--")
 	elseif cl == 561 then
 		updateNatsuki('1b','m')
 		cw('n',"Um--")
 	elseif cl == 562 then
-		cw('n',"Do you...really mean that?")
+		cw('n',"Lo pensi... davvero?")
 	elseif cl == 563 then
-		cw('bl',"Natsuki looks at me tensely, like she's trying to hide her expression.")
+		cw('bl',"Natsuki mi guarda tesa, come se stesse cercando di nascondere la sua espressione.")
 	elseif cl == 564 then
-		cw('mc',"Yeah.")
+		cw('mc',"Sì.")
 	elseif cl == 565 then
-		cw('mc',"I want to spend more time with you.")
+		cw('mc',"Voglio passare più tempo con te.")
 	elseif cl == 566 then
 		updateNatsuki('1b','q')
 		cw('n',player.."...")
 	elseif cl == 567 then
-		cw('n',"I thought you only cared about getting this done...")
+		cw('n',"Pensavo che ti importasse solo di finire questo lavoro...")
 	elseif cl == 568 then
 		updateNatsuki('1b','r')
 		cw('n',"Uu...")
 	elseif cl == 569 then
 		updateNatsuki('1b','n')
-		cw('n',"I'm sorry I had to leave so early today.")
+		cw('n',"Mi dispiace di dover andare via così presto oggi.")
 	elseif cl == 570 then
-		cw('n',"I really didn't want to!")
+		cw('n',"Non volevo davvero!")
 	elseif cl == 571 then
-		cw('n',"I would really...stay here longer if I could.")
+		cw('n',"Vorrei davvero... restare qui più a lungo, se potessi.")
 	elseif cl == 572 then
-		cw('n',"I feel the same way as you, so...")
+		cw('n',"Provo le stesse cose che provi tu, quindi...")
 	elseif cl == 573 then
 		audioUpdate('0')
 		updateNatsuki('f_1b','f_i')
-		cw('bl',"Natsuki suddenly gets closer to me.")
+		cw('bl',"Natsuki all'improvviso si avvicina a me.")
 	elseif cl == 574 then
-		cw('mc',"Wait, Natsuki--")
+		cw('mc',"Aspetta, Natsuki--")
 	elseif cl == 575 then
-		cw('bl',"Standing inches from me, Natsuki looks up at me.")
+		cw('bl',"In piedi a pochi centimetri da me, Natsuki mi guarda dal basso.")
 	elseif cl == 576 then
-		cw('bl',"I feel her fingers gently clutch at the sides of my shirt, as if holding onto me.")
+		cw('bl',"Sento le sue dita aggrapparsi dolcemente ai lati della mia camicia, come se si tenesse a me.")
 	elseif cl == 577 then
-		cw('bl',"Her rose-colored cheeks and matching eyes fill my vision, along with her slightly-parted lips.")
+		cw('bl',"Le sue guance color rosa e gli occhi dello stesso colore riempiono la mia vista, insieme alle sue labbra leggermente socchiuse.")
 	elseif cl == 578 then
-		cw('bl',"What is happening...?")
+		cw('bl',"Cosa sta succedendo...?")
 	elseif cl == 579 then
-		cw('bl',"My head starts to go dizzy as I feel her soft breaths against me.")
+		cw('bl',"La testa comincia a girarmi mentre sento il suo respiro leggero contro di me.")
 	elseif cl == 580 then
 		updateNatsuki('f_1b','f_h')
-		cw('n',"I've felt it...")
+		cw('n',"L'ho sentito...")
 	elseif cl == 581 then
-		cw('n',"For a while now...")
+		cw('n',"Da un po' di tempo, ormai...")
 	elseif cl == 582 then
 		updateNatsuki('f_1b','f_o')
 		cw('n', "--!!")
 	elseif cl == 583 then
 		updateNatsuki('1b','o')
-		cw('bl',"Natsuki suddenly jumps back.")
+		cw('bl',"Natsuki all'improvviso salta indietro.")
 	elseif cl == 584 then
 		cw('n',"S-Sayori?!")
 	elseif cl == 585 then
@@ -1382,47 +1382,47 @@ function ch4_exclusive_natsuki()
 		updateSayori('1b','l',10)
 		cw('s',"Ah...")
 	elseif cl == 587 then
-		cw('s',"H-Hi, "..player.."...")
+		cw('s',"C-Ciao, "..player.."...")
 	elseif cl == 588 then
 		cw('mc',"Sayori--!")
 	elseif cl == 589 then
-		cw('mc',"Just now, we weren't--")
+		cw('mc',"Proprio ora, noi non stavamo--")
 	elseif cl == 590 then
 		updateSayori('1b','q')
 		cw('s',"Ehehe~")
 	elseif cl == 591 then
-		cw('s',"It's okay, "..player..".")
+		cw('s',"Va bene, "..player..".")
 	elseif cl == 592 then
 		updateSayori('1b','a')
-		cw('s',"I just stopped by to say hi~")
+		cw('s',"Sono solo passata a salutare~")
 	elseif cl == 593 then
 		updateNatsuki('5b','q')
 		cw('n',"A-Ah...")
 	elseif cl == 594 then
-		cw('n',"Well...")
+		cw('n',"Beh...")
 	elseif cl == 595 then
 		updateNatsuki('5b','w')
-		cw('n',"Y-You should have come a little earlier!")
+		cw('n',"D-Dovevi venire un po' prima!")
 	elseif cl == 596 then
-		cw('n',"I'm already on my way out, so...")
+		cw('n',"Sto già andando via, quindi...")
 	elseif cl == 597 then
 		updateSayori('1b','h')
-		cw('s',"Aw, really?")
+		cw('s',"Aw, davvero?")
 	elseif cl == 598 then
-		cw('s',"That's too bad...")
+		cw('s',"Che peccato...")
 	elseif cl == 599 then
 		updateNatsuki('2b','q')
-		cw('n',"Yeah, well...")
+		cw('n',"Sì, beh...")
 	elseif cl == 600 then
-		cw('n',"I'll still see you at the festival tomorrow, so it's fine.")
+		cw('n',"Ti vedrò comunque al festival domani, quindi va bene.")
 	elseif cl == 601 then
 		updateNatsuki('2b','b')
-		cw('n',"Just don't eat any cupcakes before then!")
+		cw('n',"Solo non mangiare nessun cupcake prima di allora!")
 	elseif cl == 602 then
-		cw('n',"Anyway, later!")
+		cw('n',"Comunque, a dopo!")
 	elseif cl == 603 then
 		hideNatsuki()
-		cw('bl',"Clearly flustered, Natsuki hurries off, and Sayori waves goodbye.")
+		cw('bl',"Chiaramente agitata, Natsuki si allontana in fretta, e Sayori la saluta con la mano.")
 	elseif cl >= 604 and cl < 901 then
 		ch4_end()
 	end
@@ -1432,1006 +1432,1006 @@ function ch4_exclusive_yuri()
 	if cl == 244 then
 		audioUpdate('6')
 		bgUpdate('house')
-		cw('bl',"As I approach my house, I see something that makes me feel a moment of panic.")
+		cw('bl',"Mentre mi avvicino a casa mia, vedo qualcosa che mi fa provare un momento di panico.")
 	elseif cl == 245 then
 		cw('mc',"Yuri--?")
 	elseif cl == 246 then
 		updateYuri('2b','q',80)
 		cw('y',"Ah...")
 	elseif cl == 247 then
-		cw('y',"Thank goodness...")
+		cw('y',"Meno male...")
 	elseif cl == 248 then
-		cw('mc',"You're a little early...")
+		cw('mc',"Sei un po' in anticipo...")
 	elseif cl == 249 then
-		cw('mc',"I'm sorry I wasn't home yet!")
+		cw('mc',"Mi dispiace di non essere ancora stato a casa!")
 	elseif cl == 250 then
-		cw('mc',"Were you waiting for a long time?")
+		cw('mc',"Hai aspettato a lungo?")
 	elseif cl == 251 then
 		updateYuri('1b','f')
-		cw('y',"No, I just got here.")
+		cw('y',"No, sono appena arrivata.")
 	elseif cl == 252 then
 		updateYuri('1b','h')
-		cw('y',"But I started to get really nervous when nobody answered the doorbell...")
+		cw('y',"Ma ho cominciato a diventare davvero nervosa quando nessuno rispondeva al campanello...")
 	elseif cl == 253 then
-		cw('mc',"You always could have texted me.")
+		cw('mc',"Potevi sempre scrivermi un messaggio.")
 	elseif cl == 254 then
-		cw('mc',"If I had known, I would have reassured you and hurried more on my way home.")
+		cw('mc',"Se lo avessi saputo, ti avrei rassicurata e mi sarei sbrigato di più sulla strada di casa.")
 	elseif cl == 255 then
 		updateYuri('2b','v')
-		cw('y',"Ah...I suppose that's true...")
+		cw('y',"Ah... immagino che sia vero...")
 	elseif cl == 256 then
-		cw('y',"I didn't think of that...for some reason.")
+		cw('y',"Non ci ho pensato... per qualche motivo.")
 	elseif cl == 257 then
-		cw('bl',"It should be common sense to do that, but I decide to ignore it.")
+		cw('bl',"Dovrebbe essere buon senso farlo, ma decido di ignorarlo.")
 	elseif cl == 258 then
-		cw('mc',"Anyway...let's go inside.")
+		cw('mc',"Comunque... andiamo dentro.")
 	elseif cl == 259 then
-		cw('mc',"I see you brought a lot of stuff with you.")
+		cw('mc',"Vedo che hai portato un sacco di roba con te.")
 	elseif cl == 260 then
 		updateYuri('1b','a')
-		cw('y',"That's right.")
+		cw('y',"Esatto.")
 	elseif cl == 261 then
-		cw('y',"And did you manage to find everything I asked you to buy as well?")
+		cw('y',"E sei riuscito a trovare anche tutto quello che ti ho chiesto di comprare?")
 	elseif cl == 262 then
-		cw('mc',"Yeah, pretty much.")
+		cw('mc',"Sì, più o meno.")
 	elseif cl == 263 then
-		cw('mc',"At least, I hope I got everything right.")
+		cw('mc',"Almeno, spero di aver preso tutto giusto.")
 	elseif cl == 264 then
-		cw('y',"I'm sure it will be fine.")
+		cw('y',"Sono sicura che andrà bene.")
 	elseif cl == 265 then
 		bgUpdate('bedroom')
 		hideAll()
-		cw('bl',"I take Yuri to my room.")
+		cw('bl',"Porto Yuri in camera mia.")
 	elseif cl == 266 then
-		cw('bl', "The first thing she does is glance around curiously, which makes me feel anxious.")
+		cw('bl', "La prima cosa che fa è guardarsi intorno con curiosità, il che mi fa sentire in ansia.")
 	elseif cl == 267 then
 		updateYuri('2b','m',80)
-		cw('y',"It's so clean...")
+		cw('y',"È così pulita...")
 	elseif cl == 268 then
 		cw('mc',"Ahaha...")
 	elseif cl == 269 then
-		cw('mc',"I cleaned it before you came over, so...")
+		cw('mc',"L'ho pulita prima che tu venissi, quindi...")
 	elseif cl == 270 then
 		updateYuri('2b','a')
-		cw('y',"That's very considerate of you to do.")
+		cw('y',"È molto premuroso da parte tua.")
 	elseif cl == 271 then
 		cw('mc',"Ah, no...")
 	elseif cl == 272 then
-		cw('mc',"I would be really embarrassed for my room to be a mess while you were here.")
+		cw('mc',"Sarei davvero imbarazzato se la mia camera fosse in disordine mentre sei qui.")
 	elseif cl == 273 then
 		updateYuri('1b','a')
 		cw('y',"Hmm...")
 	elseif cl == 274 then
-		cw('y',"Well, I do enjoy cleaning...")
+		cw('y',"Beh, a me piace pulire...")
 	elseif cl == 275 then
-		cw('y',"I would have gladly helped you clean.")
+		cw('y',"Ti avrei aiutato volentieri a pulire.")
 	elseif cl == 276 then
 		cw('mc', "Ah--")
 	elseif cl == 277 then
-		cw('mc',"That would be even more embarrassing!")
+		cw('mc',"Sarebbe ancora più imbarazzante!")
 	elseif cl == 278 then
 		updateYuri('1b','e')
-		cw('mc',"Wait, don't look in there--!")
+		cw('mc',"Aspetta, non guardare lì dentro--!")
 	elseif cl == 279 then
-		cw('bl',"I snatch Yuri's wrist, which was in the process of opening a desk drawer of mine.")
+		cw('bl',"Afferro il polso di Yuri, che stava per aprire un cassetto della mia scrivania.")
 	elseif cl == 280 then
 		updateYuri('3b','n')
 		cw('y',"A-Ah...")
 	elseif cl == 281 then
-		cw('y',"I'm sorry...!")
+		cw('y',"Mi dispiace...!")
 	elseif cl == 282 then
 		updateYuri('4b','b2')
-		cw('y',"I wasn't thinking for some reason...")
+		cw('y',"Non stavo pensando, per qualche motivo...")
 	elseif cl == 283 then
-		cw('y',"I was just spacing out!")
+		cw('y',"Ero solo sovrappensiero!")
 	elseif cl == 284 then
-		cw('mc',"It's fine, it's fine...")
+		cw('mc',"Va bene, va bene...")
 	elseif cl == 285 then
-		cw('bl',"I let go of Yuri's wrist.")
+		cw('bl',"Lascio andare il polso di Yuri.")
 	elseif cl == 286 then
 		updateYuri('1b','l')
-		cw('bl',"She puts both of her hands firmly in her lap, as if making sure she's keeping track of them.")
+		cw('bl',"Lei mette entrambe le mani saldamente in grembo, come per assicurarsi di tenerle sotto controllo.")
 	elseif cl == 287 then
-		cw('mc',"So, um...")
+		cw('mc',"Quindi, um...")
 	elseif cl == 288 then
-		cw('mc',"Should we...get started?")
+		cw('mc',"Dovremmo... iniziare?")
 	elseif cl == 289 then
 		updateYuri('2b','u')
 		cw('y',"Ah...")
 	elseif cl == 290 then
-		cw('y',"Yes...")
+		cw('y',"Sì...")
 	elseif cl == 291 then
 		updateYuri('2b','f')
-		cw('y',"Um, I have a few things planned that you can help with...")
+		cw('y',"Um, ho in programma alcune cose con cui puoi aiutarmi...")
 	elseif cl == 292 then
-		cw('y',"Decorations and other atmospheric enhancements.")
+		cw('y',"Decorazioni e altri miglioramenti dell'atmosfera.")
 	elseif cl == 293 then
-		cw('mc',"Atmospheric enhancements...?")
+		cw('mc',"Miglioramenti dell'atmosfera...?")
 	elseif cl == 294 then
 		updateYuri('1b','a')
-		cw('y',"You know...")
+		cw('y',"Sai...")
 	elseif cl == 295 then
-		cw('y',"Mood lighting, aromatherapy candles...")
+		cw('y',"Illuminazione d'atmosfera, candele per aromaterapia...")
 	elseif cl == 296 then
 		cw('mc',"Oh, wow.")
 	elseif cl == 297 then
-		cw('mc',"I didn't know you planned on taking it that far.")
+		cw('mc',"Non sapevo che avessi in programma di spingerti così in là.")
 	elseif cl == 298 then
 		updateYuri('1b','c')
-		cw('y',"Of course.")
+		cw('y',"Certo.")
 	elseif cl == 299 then
-		cw('y',"I want to help take our guests to a faraway place.")
+		cw('y',"Voglio aiutare a portare i nostri ospiti in un luogo lontano.")
 	elseif cl == 300 then
 		updateYuri('1b','a')
-		cw('y',"Although many will stop by just out of curiosity...")
+		cw('y',"Anche se molti si fermeranno solo per curiosità...")
 	elseif cl == 301 then
 		updateYuri('1b','j')
-		cw('y',"And for...cupcakes, I guess...")
+		cw('y',"E per... i cupcake, immagino...")
 	elseif cl == 302 then
 		updateYuri('1b','a')
-		cw('y',"I'm determined to provide an experience that will leave them wanting more.")
+		cw('y',"Sono determinata a offrire un'esperienza che li lasci con la voglia di averne ancora.")
 	elseif cl == 303 then
-		cw('mc',"That's great.")
+		cw('mc',"È fantastico.")
 	elseif cl == 304 then
-		cw('mc',"It's easy to forget that you're a pretty intense person.")
+		cw('mc',"È facile dimenticare che sei una persona piuttosto intensa.")
 	elseif cl == 305 then
 		updateYuri('1b','t')
 		cw('y',"Ah--")
 	elseif cl == 306 then
 		updateYuri('2b','t')
-		cw('y',"Intense...?")
+		cw('y',"Intensa...?")
 	elseif cl == 307 then
-		cw('mc',"I guess that's the best way to put it.")
+		cw('mc',"Immagino che sia il modo migliore per dirlo.")
 	elseif cl == 308 then
-		cw('y',"Is that...a bad thing?")
+		cw('y',"È... una cosa negativa?")
 	elseif cl == 309 then
-		cw('mc',"No, not at all.")
+		cw('mc',"No, affatto.")
 	elseif cl == 310 then
-		cw('mc',"It's something that I like about you, actually.")
+		cw('mc',"È qualcosa che mi piace di te, in realtà.")
 	elseif cl == 311 then
 		updateYuri('3b','u')
-		cw('y',"I-Is that so...?")
+		cw('y',"È-È così...?")
 	elseif cl == 312 then
-		cw('y',"That makes me feel relieved...")
+		cw('y',"Questo mi fa sentire sollevata...")
 	elseif cl == 313 then
-		cw('y',"And kind of happy...")
+		cw('y',"E un po' felice...")
 	elseif cl == 314 then
-		cw('mc',"Yeah, no need to be so anxious.")
+		cw('mc',"Sì, non c'è bisogno di essere così ansiosa.")
 	elseif cl == 315 then
-		cw('mc',"You can relax a little.")
+		cw('mc',"Puoi rilassarti un po'.")
 	elseif cl == 316 then
 		updateYuri('3b','l')
-		cw('y',"Relax...")
+		cw('y',"Rilassarmi...")
 	elseif cl == 317 then
 		updateYuri('1b','f')
-		cw('y',"I brought some things for relaxation.")
+		cw('y',"Ho portato alcune cose per il relax.")
 	elseif cl == 318 then
-		cw('y',"I was going to use them during the poetry event...")
+		cw('y',"Pensavo di usarle durante l'evento di poesia...")
 	elseif cl == 319 then
-		cw('mc',"Oh yeah? Like what?")
+		cw('mc',"Ah sì? Tipo cosa?")
 	elseif cl == 320 then
-		cw('y',"Let's see...")
+		cw('y',"Vediamo...")
 	elseif cl == 321 then
-		cw('bl',"Yuri rummages through her bag.")
+		cw('bl',"Yuri fruga nella sua borsa.")
 	elseif cl == 322 then
-		cw('bl',"She pulls out a few candles and a wooden cylinder-   shaped object.")
+		cw('bl',"Tira fuori alcune candele e un oggetto di legno a forma di cilindro.")
 	elseif cl == 323 then
-		cw('y',"I did some shopping on the way here, so I happen to have these in my bag.")
+		cw('y',"Ho fatto un po' di shopping sulla strada per venire qui, quindi mi capita di averle nella borsa.")
 	elseif cl == 324 then
-		cw('y',"I planned to cover the windows in black paper and use the candles to light the room.")
+		cw('y',"Avevo in programma di coprire le finestre con carta nera e usare le candele per illuminare la stanza.")
 	elseif cl == 325 then
 		updateYuri('1b','a')
-		cw('y',"I think that would be amazing, don't you?")
+		cw('y',"Penso che sarebbe fantastico, non credi?")
 	elseif cl == 326 then
-		cw('mc',"Yeah, that would be really neat.")
+		cw('mc',"Sì, sarebbe davvero bello.")
 	elseif cl == 327 then
-		cw('mc',"What's that wooden thing, though?")
+		cw('mc',"Cos'è quella cosa di legno, però?")
 	elseif cl == 328 then
 		updateYuri('1b','f')
-		cw('y',"Oh, this?")
+		cw('y',"Oh, questa?")
 	elseif cl == 329 then
-		cw('y',"It's a diffuser for essential oils.")
+		cw('y',"È un diffusore per oli essenziali.")
 	elseif cl == 330 then
-		cw('y',"How familiar are you with aromatherapy?")
+		cw('y',"Quanto conosci l'aromaterapia?")
 	elseif cl == 331 then
-		cw('mc',"Not familiar at all...")
+		cw('mc',"Per niente...")
 	elseif cl == 332 then
 		updateYuri('1b','a')
-		cw('y',"Ah, is that so?")
+		cw('y',"Ah, davvero?")
 	elseif cl == 333 then
-		cw('y',"It's one of my favorite contributors to a positive atmosphere.")
+		cw('y',"È uno dei miei contributi preferiti a un'atmosfera positiva.")
 	elseif cl == 334 then
-		cw('y',"Depending on the oils or herbs you choose, you can change the mood of the air itself.")
+		cw('y',"A seconda degli oli o delle erbe che scegli, puoi cambiare l'umore dell'aria stessa.")
 	elseif cl == 335 then
-		cw('y',"You can even feel it permeate through your body.")
+		cw('y',"Puoi persino sentirla permeare il tuo corpo.")
 	elseif cl == 336 then
 		updateYuri('3b','m')
-		cw('y',"Relaxation, positive energy, romance, reflection...")
+		cw('y',"Rilassamento, energia positiva, romanticismo, riflessione...")
 	elseif cl == 337 then
-		cw('y',"It's almost like magic.")
+		cw('y',"È quasi come magia.")
 	elseif cl == 338 then
 		updateYuri('3b','a')
-		cw('bl',"Yuri takes the cylinder and pushes a switch on the bottom.")
+		cw('bl',"Yuri prende il cilindro e preme un interruttore sul fondo.")
 	elseif cl == 339 then
-		cw('bl',"In just a moment, a thin ray of vapor begins to spout through a small hole on the top.")
+		cw('bl',"In un attimo, un sottile getto di vapore comincia a uscire da un piccolo foro in cima.")
 	elseif cl == 340 then
-		cw('mc', "Wow, that smells wonderful.")
+		cw('mc', "Wow, ha un profumo meraviglioso.")
 	elseif cl == 341 then
-		cw('mc',"What kind of mood is that one for?")
+		cw('mc',"Per che tipo di umore è quello?")
 	elseif cl == 342 then
 		updateYuri('1b','a')
-		cw('y',"This is a Jasmine essential oil.")
+		cw('y',"Questo è un olio essenziale di gelsomino.")
 	elseif cl == 343 then
-		cw('y',"It smells a little sweet and flowery, right?")
+		cw('y',"Profuma un po' di dolce e di fiori, vero?")
 	elseif cl == 344 then
-		cw('mc',"Yeah, that's a good way to describe it.")
+		cw('mc',"Sì, è un buon modo per descriverlo.")
 	elseif cl == 345 then
 		updateYuri('1b','b')
-		cw('y',"I chose Jasmine for the event because it provides more than relaxation.")
+		cw('y',"Ho scelto il gelsomino per l'evento perché offre più del semplice rilassamento.")
 	elseif cl == 346 then
-		cw('y',"Jasmine enhances your emotions and helps you feel them flow through your body.")
+		cw('y',"Il gelsomino intensifica le tue emozioni e ti aiuta a sentirle scorrere nel corpo.")
 	elseif cl == 347 then
 		updateYuri('1b','u')
-		cw('y',"You feel warmer, and your heart pounds more heavily.")
+		cw('y',"Ti senti più caldo, e il cuore ti batte più forte.")
 	elseif cl == 348 then
 		updateYuri('1b','a')
-		cw('y',"Don't you think that will be perfect for sharing our poems?")
+		cw('y',"Non pensi che sarà perfetto per condividere le nostre poesie?")
 	elseif cl == 349 then
-		cw('mc',"It does sound suitable...")
+		cw('mc',"Sembra adatto, in effetti...")
 	elseif cl == 350 then
-		cw('mc',"But you seem to know a lot about this, so I'll trust your opinion with anything.")
+		cw('mc',"Ma sembri saperne molto, quindi mi fiderò della tua opinione su qualsiasi cosa.")
 	elseif cl == 351 then
 		updateYuri('1b','c')
-		cw('bl',"Yuri smiles gently, clearly enjoying herself.")
+		cw('bl',"Yuri sorride dolcemente, chiaramente divertendosi.")
 	elseif cl == 352 then
-		cw('bl',"She again reaches into her bag and pulls out several spools of thin ribbon.")
+		cw('bl',"Infila di nuovo la mano nella borsa e tira fuori diversi rocchetti di nastro sottile.")
 	elseif cl == 353 then
 		updateYuri('1b','a')
-		cw('mc',"What are those for?")
+		cw('mc',"Quelli a cosa servono?")
 	elseif cl == 354 then
 		updateYuri('1b','f')
-		cw('y',"Well...")
+		cw('y',"Beh...")
 	elseif cl == 355 then
-		cw('y',"Did you purchase the origami paper I asked you to get?")
+		cw('y',"Hai comprato la carta per origami che ti ho chiesto di prendere?")
 	elseif cl == 356 then
-		cw('mc',"Yeah, I have it over here...")
+		cw('mc',"Sì, ce l'ho qui...")
 	elseif cl == 357 then
-		cw('y',"We won't be using the paper for folding origami.")
+		cw('y',"Non useremo la carta per piegare origami.")
 	elseif cl == 358 then
-		cw('y',"What I'd like to do is write a different word on each paper.")
+		cw('y',"Quello che vorrei fare è scrivere una parola diversa su ciascun foglio.")
 	elseif cl == 359 then
-		cw('y',"We'll need about a hundred of them.")
+		cw('y',"Ce ne serviranno circa un centinaio.")
 	elseif cl == 360 then
-		cw('mc',"Oh yeah?")
+		cw('mc',"Ah sì?")
 	elseif cl == 361 then
-		cw('mc',"What will those be used for?")
+		cw('mc',"A cosa serviranno?")
 	elseif cl == 362 then
 		updateYuri('2b','f')
-		cw('y',"Well, I'm going to cut pieces of ribbon to hang from the doorway of the classroom.")
+		cw('y',"Beh, taglierò dei pezzi di nastro da appendere alla porta dell'aula.")
 	elseif cl == 363 then
-		cw('y',"Then, we can fasten the paper onto the ribbons to create a doorway curtain.")
+		cw('y',"Poi potremo fissare i fogli ai nastri per creare una tenda per la porta.")
 	elseif cl == 364 then
 		updateYuri('2b','m')
-		cw('y',"Wouldn't that be beautiful?")
+		cw('y',"Non sarebbe bellissimo?")
 	elseif cl == 365 then
-		cw('y',"It would also catch the eye of those passing by the room...")
+		cw('y',"Attirerebbe anche l'attenzione di chi passa davanti alla stanza...")
 	elseif cl == 366 then
 		updateYuri('2b','a')
-		cw('y',"It may attract some to peek inside.")
+		cw('y',"Potrebbe invogliare qualcuno a sbirciare dentro.")
 	elseif cl == 367 then
-		cw('mc',"That's really creative!")
+		cw('mc',"È davvero creativo!")
 	elseif cl == 368 then
-		cw('mc',"I had no idea you'd be so good at this, Yuri.")
+		cw('mc',"Non avevo idea che fossi così brava in questo, Yuri.")
 	elseif cl == 369 then
 		updateYuri('4b','a2')
-		cw('y',"Is...that so?")
+		cw('y',"È... così?")
 	elseif cl == 370 then
-		cw('y',"Well, I suppose I do get a little intense...as you'd put it.")
+		cw('y',"Beh, immagino di diventare un po' intensa... come diresti tu.")
 	elseif cl == 371 then
 		updateYuri('3b','u')
 		cw('y',"Uhuhu.")
 	elseif cl == 372 then
-		cw('bl',"Yuri giggles with red cheeks.")
+		cw('bl',"Yuri ridacchia con le guance rosse.")
 	elseif cl == 373 then
-		cw('bl',"Is it just me, or is she more relaxed when it's just the two of us?")
+		cw('bl',"È una mia impressione, o è più rilassata quando siamo solo noi due?")
 	elseif cl == 374 then
-		cw('bl',"Or maybe it's the excitement she feels from sharing something that she enjoys.")
+		cw('bl',"O forse è l'entusiasmo che prova nel condividere qualcosa che le piace.")
 	elseif cl == 375 then
 		updateYuri('1b','a')
-		cw('y',"Here's a marker, "..player..".")
+		cw('y',"Ecco un pennarello, "..player..".")
 	elseif cl == 376 then
-		cw('y',"You can write any characters you want.")
+		cw('y',"Puoi scrivere i caratteri che vuoi.")
 	elseif cl == 377 then
-		cw('y',"I'll help you once I finish cutting the ribbons.")
+		cw('y',"Ti aiuterò una volta finito di tagliare i nastri.")
 	elseif cl == 378 then
-		cw('mc',"Ah, alright.")
+		cw('mc',"Ah, d'accordo.")
 	elseif cl == 379 then
-		cw('bl',"Sitting on the floor together, the two of us get to work.")
+		cw('bl',"Seduti insieme sul pavimento, ci mettiamo al lavoro.")
 	elseif cl == 380 then
-		cw('bl',"I carefully draw a different character on each paper, doing my best to manage my bad handwriting.")
+		cw('bl',"Disegno con cura un carattere diverso su ciascun foglio, facendo del mio meglio per gestire la mia brutta calligrafia.")
 	elseif cl == 381 then
-		cw('bl',"Yuri unravels a long strand of red ribbon to her desired length.")
+		cw('bl',"Yuri srotola un lungo filo di nastro rosso fino alla lunghezza desiderata.")
 	elseif cl == 382 then
-		cw('bl',"Then, she reaches into her bag once more and pulls out a pocket knife.")
+		cw('bl',"Poi infila di nuovo la mano nella borsa e tira fuori un coltellino tascabile.")
 	elseif cl == 383 then
 		cw('mc',"Eh...?")
 	elseif cl == 384 then
-		cw('bl',"The knife is strangely beautiful.")
+		cw('bl',"Il coltello è stranamente bellissimo.")
 	elseif cl == 385 then
-		cw('bl',"The silver handle has an intricate pattern of waves etched into it.")
+		cw('bl',"Il manico d'argento ha un intricato motivo a onde inciso sopra.")
 	elseif cl == 386 then
-		cw('bl',"The blade itself is gently tinted blue.")
+		cw('bl',"La lama stessa è delicatamente tinta di blu.")
 	elseif cl == 387 then
-		cw('mc',"That's no ordinary pocket knife...")
+		cw('mc',"Non è un normale coltellino tascabile...")
 	elseif cl == 388 then
-		cw('mc', "It looks really fancy.")
+		cw('mc', "Sembra davvero raffinato.")
 	elseif cl == 389 then
 		updateYuri('4b','b2')
 		cw('y',"A-Ah...")
 	elseif cl == 390 then
-		cw('y',"Well...")
+		cw('y',"Beh...")
 	elseif cl == 391 then
-		cw('bl',"Embarrassed, Yuri looks away.")
+		cw('bl',"Imbarazzata, Yuri distoglie lo sguardo.")
 	elseif cl == 392 then
-		cw('mc',"What is it?")
+		cw('mc',"Che c'è?")
 	elseif cl == 393 then
-		cw('y',"You're going to think it's weird...")
+		cw('y',"Penserai che sia strano...")
 	elseif cl == 394 then
-		cw('mc',"Yuri, whatever it is, I have no reason to judge.")
+		cw('mc',"Yuri, qualunque cosa sia, non ho motivo di giudicare.")
 	elseif cl == 395 then
-		cw('mc',"To each their own, you know?")
+		cw('mc',"Ognuno ha i suoi gusti, sai?")
 	elseif cl == 396 then
-		cw('y',"If you promise you won't be weirded out...")
+		cw('y',"Se prometti che non ti sembrerà strano...")
 	elseif cl == 397 then
-		cw('mc',"Yeah, I promise.")
+		cw('mc',"Sì, lo prometto.")
 	elseif cl == 398 then
 		updateYuri('2b','i')
-		cw('y',"Alright...")
+		cw('y',"D'accordo...")
 	elseif cl == 399 then
-		cw('y',"The thing is, I'm kind of into knives...")
+		cw('y',"Il fatto è che mi piacciono un po' i coltelli...")
 	elseif cl == 400 then
-		cw('y',"They're just...so pretty...")
+		cw('y',"Sono solo... così belli...")
 	elseif cl == 401 then
 		updateYuri('2b','v')
-		cw('y',"I-I can't help it!")
+		cw('y',"N-Non posso farci niente!")
 	elseif cl == 402 then
-		cw('y',"I don't know what it is...")
+		cw('y',"Non so cosa sia...")
 	elseif cl == 403 then
-		cw('y',"The combination of craftsmanship and feeling of danger, maybe...")
+		cw('y',"La combinazione di artigianalità e senso di pericolo, forse...")
 	elseif cl == 404 then
 		updateYuri('4b','b2')
-		cw('y',"Uu, what am I saying...?")
+		cw('y',"Uu, cosa sto dicendo...?")
 	elseif cl == 405 then
-		cw('y',"Please don't think I'm weird for this...")
+		cw('y',"Per favore, non pensare che io sia strana per questo...")
 	elseif cl == 406 then
 		cw('mc',"Ahaha.")
 	elseif cl == 407 then
-		cw('y',"You're laughing at me...")
+		cw('y',"Stai ridendo di me...")
 	elseif cl == 408 then
-		cw('mc',"No, I'm not laughing at you.")
+		cw('mc',"No, non sto ridendo di te.")
 	elseif cl == 409 then
-		cw('mc',"It's just funny how nervous you got about sharing.")
+		cw('mc',"È solo divertente quanto sei diventata nervosa nel raccontarmelo.")
 	elseif cl == 410 then
-		cw('mc',"It's...well, it's an interesting thing to be into, I guess.")
+		cw('mc',"È... beh, è una cosa interessante a cui appassionarsi, immagino.")
 	elseif cl == 412 then
-		cw('mc',"But I think it kind of suits you.")
+		cw('mc',"Ma penso che in qualche modo ti si addica.")
 	elseif cl == 413 then
 		updateYuri('2b','t')
-		cw('y',"Suits me...?")
+		cw('y',"Mi si addice...?")
 	elseif cl == 414 then
-		cw('mc',"Yeah... It's kind of intense. Ahaha.")
+		cw('mc',"Sì... è un po' intenso. Ahaha.")
 	elseif cl == 415 then
-		cw('mc',"Besides, it's a really cool-looking knife, I can't deny that.")
+		cw('mc',"Inoltre, è un coltello dall'aspetto davvero figo, non posso negarlo.")
 	elseif cl == 416 then
 		updateYuri('2b','u')
-		cw('y',"It is, isn't it...?")
+		cw('y',"Lo è, vero...?")
 	elseif cl == 417 then
-		cw('bl',"Yuri relaxes her expression once again.")
+		cw('bl',"Yuri rilassa di nuovo la sua espressione.")
 	elseif cl == 418 then
 		updateYuri('1b','a')
-		cw('y',"Would you like to hold it?")
+		cw('y',"Vorresti tenerlo in mano?")
 	elseif cl == 419 then
-		cw('mc',"Sure, I'll check it out.")
+		cw('mc',"Certo, gli do un'occhiata.")
 	elseif cl == 420 then
-		cw('bl',"Yuri carefully hands me the knife, with the handle facing me.")
+		cw('bl',"Yuri mi porge con cura il coltello, con il manico rivolto verso di me.")
 	elseif cl == 421 then
-		cw('bl',"I take it and turn it around in my hands.")
+		cw('bl',"Lo prendo e lo giro tra le mani.")
 	elseif cl == 422 then
-		cw('bl',"It feels heavy, and extremely solid.")
+		cw('bl',"Sembra pesante, ed estremamente solido.")
 	elseif cl == 423 then
-		cw('bl',"Where do you even get a knife like this...?")
+		cw('bl',"Dove si prende un coltello del genere...?")
 	elseif cl == 424 then
-		cw('bl',"Curious of its sharpness, I feel the point of the knife with my index finger.")
+		cw('bl',"Curioso della sua affilatura, sento la punta del coltello con l'indice.")
 	elseif cl == 425 then
-		cw('mc',"Ow--!")
+		cw('mc',"Ahia--!")
 	elseif cl == 426 then
 		updateYuri('3b','n')
 		cw('y',player.."--!!")
 	elseif cl == 427 then
-		cw('y',"Why did you do that?!")
+		cw('y',"Perché l'hai fatto?!")
 	elseif cl == 428 then
-		cw('mc',"I didn't expect it to be that sharp...!")
+		cw('mc',"Non mi aspettavo che fosse così affilato...!")
 	elseif cl == 429 then
-		cw('mc',"I barely touched it at all.")
+		cw('mc',"L'ho appena sfiorato.")
 	elseif cl == 430 then
-		cw('y',"I-It's my fault!")
+		cw('y',"È-È colpa mia!")
 	elseif cl == 431 then
 		updateYuri('3b','o')
-		cw('y',"I should have warned you...")
+		cw('y',"Avrei dovuto avvertirti...")
 	elseif cl == 432 then
-		cw('y',"This knife is extremely sharp...")
+		cw('y',"Questo coltello è estremamente affilato...")
 	elseif cl == 433 then
-		cw('y',"It can cut through skin like it's paper.")
+		cw('y',"Può tagliare la pelle come se fosse carta.")
 	elseif cl == 434 then
 		updateYuri('2b','v')
 		cw('y',"Oh no...")
 	elseif cl == 435 then
-		cw('bl',"A small drop of blood trickles down the side of my finger.")
+		cw('bl',"Una piccola goccia di sangue cola lungo il lato del mio dito.")
 	elseif cl == 436 then
-		cw('bl',"Yuri takes my hand and gives the wound a closer look.")
+		cw('bl',"Yuri mi prende la mano e guarda la ferita più da vicino.")
 	elseif cl == 437 then
 		updateYuri('2b','t')
 		cw('y',"Ah...")
 	elseif cl == 438 then
-		cw('bl',"She stares at it and noticeably fidgets.")
+		cw('bl',"La fissa e si agita visibilmente.")
 	elseif cl == 439 then
-		cw('mc',"If you're squeamish, I'll go wash it off now--")
+		cw('mc',"Se ti impressiona, vado a lavarlo ora--")
 	elseif cl == 440 then
 		cw('mc',"A-Ah!")
 	elseif cl == 441 then
-		cw('bl',"Without warning, Yuri puts my finger in her mouth and licks the wound.")
+		cw('bl',"Senza preavviso, Yuri mi mette il dito in bocca e lecca la ferita.")
 	elseif cl == 442 then
-		cw('bl',"I feel her tongue curl around my finger.")
+		cw('bl',"Sento la sua lingua avvolgersi intorno al mio dito.")
 	elseif cl == 443 then
-		cw('bl',"Startled, I instinctively pull my hand back.")
+		cw('bl',"Colto di sorpresa, ritiro istintivamente la mano.")
 	elseif cl == 444 then
 		cw('y',"O-Oh...")
 	elseif cl == 445 then
 		updateYuri('3b','o')
-		cw('y',"P-Please forgive me!")
+		cw('y',"P-Per favore, perdonami!")
 	elseif cl == 446 then
-		cw('y',"I wasn't thinking!")
+		cw('y',"Non stavo pensando!")
 	elseif cl == 447 then
 		updateYuri('4b','c2')
-		cw('y',"I...")
+		cw('y',"Io...")
 	elseif cl == 448 then
-		cw('bl',"Yuri lowers her head, her face burning up.")
+		cw('bl',"Yuri abbassa la testa, con il viso in fiamme.")
 	elseif cl == 449 then
 		cw('mc',"Yuri...")
 	elseif cl == 450 then
-		cw('y',"That's the most embarrassing thing I've ever done...")
+		cw('y',"È la cosa più imbarazzante che abbia mai fatto...")
 	elseif cl == 451 then
-		cw('y',"How could I do something like that??")
+		cw('y',"Come ho potuto fare una cosa del genere??")
 	elseif cl == 452 then
-		cw('y',"I'm sorry, I'm sorry...")
+		cw('y',"Mi dispiace, mi dispiace...")
 	elseif cl == 453 then
 		cw('mc',"Ah...")
 	elseif cl == 454 then
-		cw('bl',"Sure, it was a little weird, and it took me by surprise...")
+		cw('bl',"Certo, è stato un po' strano, e mi ha colto di sorpresa...")
 	elseif cl == 455 then
-		cw('bl',"But I guess she was just trying to help, right...?")
+		cw('bl',"Ma immagino che stesse solo cercando di aiutare, giusto...?")
 	elseif cl == 456 then
-		cw('mc',"Yuri, I think you're overreacting a little...")
+		cw('mc',"Yuri, penso che tu stia reagendo in modo un po' eccessivo...")
 	elseif cl == 457 then
 		cw('y',"Uuuh...")
 	elseif cl == 458 then
-		cw('bl',"She doesn't lift her head.")
+		cw('bl',"Non solleva la testa.")
 	elseif cl == 459 then
-		cw('bl',"What if she doesn't recover from this for the rest of the afternoon?")
+		cw('bl',"E se non si riprendesse da questo per il resto del pomeriggio?")
 	elseif cl == 460 then
-		cw('mc',"Alright, you know what...")
+		cw('mc',"D'accordo, sai cosa...")
 	elseif cl == 461 then
-		cw('bl',"This might be a stupid thing to do, but I do it anyway.")
+		cw('bl',"Potrebbe essere una cosa stupida da fare, ma la faccio comunque.")
 	elseif cl == 462 then
-		cw('bl',"I take Yuri's hand and lick her index finger in return.")
+		cw('bl',"Prendo la mano di Yuri e le lecco l'indice a mia volta.")
 	elseif cl == 463 then
 		updateYuri('3b','n')
 		cw('y',player.."--!!")
 	elseif cl == 464 then
-		cw('y',"D-Did you really just do that?")
+		cw('y',"H-Hai davvero appena fatto questo?")
 	elseif cl == 465 then
-		cw('mc',"N-Now we're even...")
+		cw('mc',"O-Ora siamo pari...")
 	elseif cl == 466 then
 		updateYuri('3b','v')
 		cw('y',"...")
 	elseif cl == 467 then
-		cw('bl',"Yuri just looks at me like I did something wrong.")
+		cw('bl',"Yuri mi guarda come se avessi fatto qualcosa di sbagliato.")
 	elseif cl == 468 then
 		cw('mc',"Ahaha...")
 	elseif cl == 469 then
-		cw('mc',"I knew that would be a bad idea...")
+		cw('mc',"Sapevo che sarebbe stata una cattiva idea...")
 	elseif cl == 470 then
-		cw('bl',"If not for the sweet aroma of the Jasmine oil, the air would be extremely heavy right now.")
+		cw('bl',"Se non fosse per il dolce aroma dell'olio di gelsomino, l'aria sarebbe estremamente pesante in questo momento.")
 	elseif cl == 471 then
 		updateYuri('1b','u')
-		cw('y',"You're so weird, "..player..".")
+		cw('y',"Sei così strano, "..player..".")
 	elseif cl == 472 then
-		cw('bl',"Yuri giggles shyly.")
+		cw('bl',"Yuri ridacchia timidamente.")
 	elseif cl == 473 then
 		cw('mc',"Eh...?")
 	elseif cl == 474 then
-		cw('bl',"Yuri calling me weird?")
+		cw('bl',"Yuri che dà dello strano a me?")
 	elseif cl == 475 then
-		cw('bl',"I have no response to that...")
+		cw('bl',"Non ho nessuna risposta a questo...")
 	elseif cl == 476 then
 		updateYuri('1b','f')
-		cw('y',"Where do you keep your bandages?")
+		cw('y',"Dove tieni i cerotti?")
 	elseif cl == 477 then
 		cw('mc',"Ah...")
 	elseif cl == 478 then
-		cw('mc',"I don't think I need one, actually.")
+		cw('mc',"Non penso di averne bisogno, in realtà.")
 	elseif cl == 479 then
-		cw('mc',"It was a tiny cut.")
+		cw('mc',"Era un taglietto minuscolo.")
 	elseif cl == 480 then
-		cw('mc',"Look, it already stopped bleeding.")
+		cw('mc',"Guarda, ha già smesso di sanguinare.")
 	elseif cl == 481 then
 		updateYuri('1b','a')
-		cw('y',"I see...")
+		cw('y',"Capisco...")
 	elseif cl == 482 then
-		cw('y',"That's relieving.")
+		cw('y',"È un sollievo.")
 	elseif cl == 483 then
-		cw('bl',"The tension is quickly lifted.")
+		cw('bl',"La tensione si dissolve rapidamente.")
 	elseif cl == 484 then
-		cw('bl',"We each resume our respective activities.")
+		cw('bl',"Riprendiamo entrambi le nostre rispettive attività.")
 	elseif cl == 485 then
-		cw('bl',"I watch Yuri's knife cut through the ribbon like it's nothing but air.")
+		cw('bl',"Guardo il coltello di Yuri tagliare il nastro come se fosse solo aria.")
 	elseif cl == 486 then
-		cw('bl',"Meanwhile, I continue to make progress on the paper.")
+		cw('bl',"Intanto, continuo a fare progressi con i fogli.")
 	
 	elseif cl == 487 then
 		event_initstart('wipe')
 	elseif cl == 488 then
-		cw('bl',"After we finish attaching the paper to the ribbons, we lay them all out side by side.")
+		cw('bl',"Dopo aver finito di attaccare i fogli ai nastri, li disponiamo tutti uno accanto all'altro.")
 	elseif cl == 489 then
-		cw('bl',"It looks better than I expected and will be very effective as a door curtain.")
+		cw('bl',"Sembra meglio di quanto mi aspettassi e sarà molto efficace come tenda per la porta.")
 	elseif cl == 490 then
-		cw('mc',"It looks great.")
+		cw('mc',"Sembra fantastico.")
 	elseif cl == 491 then
-		cw('mc',"Good thinking coming up with this, Yuri.")
+		cw('mc',"Ottima idea, aver pensato a questo, Yuri.")
 	elseif cl == 492 then
 		updateYuri('1b','q',80)
-		cw('y',"Ah, thanks...")
+		cw('y',"Ah, grazie...")
 	elseif cl == 493 then
-		cw('y',"It's just something I saw online, really.")
+		cw('y',"È solo qualcosa che ho visto online, davvero.")
 	elseif cl == 494 then
 		updateYuri('1b','a')
-		cw('y',"Are you ready to move onto the next task?")
+		cw('y',"Sei pronto a passare al compito successivo?")
 	elseif cl == 495 then
-		cw('mc', "Yeah, let's do it.")
+		cw('mc', "Sì, facciamolo.")
 	elseif cl == 496 then
-		cw('mc',"What do you have in mind?")
+		cw('mc',"Cosa hai in mente?")
 	elseif cl == 497 then
-		cw('y',"I'd like to create a banner.")
+		cw('y',"Vorrei creare uno striscione.")
 	elseif cl == 498 then
-		cw('y',"That's why I asked you to buy the paint tablets.")
+		cw('y',"È per questo che ti ho chiesto di comprare le pastiglie di vernice.")
 	elseif cl == 499 then
-		cw('mc',"Ah, that's right.")
+		cw('mc',"Ah, è vero.")
 	elseif cl == 500 then
-		cw('bl',"One of the items Yuri had asked me to buy was a kit of watercolor paint tablets.")
+		cw('bl',"Uno degli articoli che Yuri mi aveva chiesto di comprare era un kit di pastiglie di acquerello.")
 	elseif cl == 501 then
 		updateYuri('1b','f')
-		cw('y',"We'll need about six cups of water to put each of the tablets in.")
+		cw('y',"Ci serviranno circa sei bicchieri d'acqua in cui mettere ciascuna delle pastiglie.")
 	elseif cl == 502 then
-		cw('y',"Do you mind fetching those for us?")
+		cw('y',"Ti dispiace prenderli per noi?")
 	elseif cl == 503 then
-		cw('mc',"Of course not.")
+		cw('mc',"Certo che no.")
 	elseif cl == 504 then
-		cw('mc',"Six cups of water...")
+		cw('mc',"Sei bicchieri d'acqua...")
 	elseif cl == 505 then
-		cw('mc',"I'll be right back in a minute.")
+		cw('mc',"Tornerò tra un minuto.")
 	elseif cl == 506 then
 		updateYuri('1b','a')
-		cw('y',"Thank you very much.")
+		cw('y',"Grazie mille.")
 	elseif cl == 507 then
 		updateYuri('2b','f')
-		cw('y',"Oh, and just a little bit of water is okay.")
+		cw('y',"Oh, e va bene anche solo un po' d'acqua.")
 	elseif cl == 508 then
-		cw('y',"If you fill the cups too much, it will be too diluted.")
+		cw('y',"Se riempi troppo i bicchieri, sarà troppo diluita.")
 		
 	elseif cl == 509 then
 		event_initstart('wipe')
-		cw('bl',"Taking Yuri's advice, I decide to use small plastic bathroom cups rather than full-sized glasses.")
+		cw('bl',"Seguendo il consiglio di Yuri, decido di usare piccoli bicchieri di plastica da bagno invece di bicchieri di dimensioni normali.")
 	elseif cl == 510 then
-		cw('bl',"I put them on a plate to catch any paint that drips, then bring it back into my room.")
+		cw('bl',"Li metto su un piatto per raccogliere eventuali gocce di vernice, poi li porto in camera mia.")
 	elseif cl == 511 then
 		cw('mc',"Yuri?")
 	elseif cl == 512 then
 		updateYuri('1b','d',80)
-		cw('y',"Yes?")
+		cw('y',"Sì?")
 	elseif cl == 513 then
-		cw('bl',"I come in to see Yuri quickly unrolling her sleeve, pulling it back over her arm.")
+		cw('bl',"Entro e vedo Yuri srotolare rapidamente la manica, tirandola di nuovo sul braccio.")
 	elseif cl == 514 then
-		cw('mc',"Ah, nothing...")
+		cw('mc',"Ah, niente...")
 	elseif cl == 515 then
-		cw('mc',"Your face is a little red.")
+		cw('mc',"Il tuo viso è un po' rosso.")
 	elseif cl == 516 then
-		cw('mc',"Is it too hot in here, or anything?")
+		cw('mc',"Fa troppo caldo qui dentro, o qualcosa del genere?")
 	elseif cl == 517 then
 		updateYuri('3b','q')
 		cw('y',"Ah--")
 	elseif cl == 518 then
-		cw('y',"No, not at all!")
+		cw('y',"No, affatto!")
 	elseif cl == 519 then
-		cw('y',"There's nothing wrong, so...")
+		cw('y',"Non c'è niente che non va, quindi...")
 	elseif cl == 520 then
-		cw('y',"Let's mix the paint.")
+		cw('y',"Mescoliamo la vernice.")
 	elseif cl == 521 then
-		cw('bl',"Yuri hurriedly dismisses me and takes it upon herself to unwrap the tablets, dropping them into the cups.")
+		cw('bl',"Yuri mi congeda in fretta e si assume il compito di scartare le pastiglie, lasciandole cadere nei bicchieri.")
 	elseif cl == 522 then
 		updateYuri('1b','a')
-		cw('y',"So...")
+		cw('y',"Allora...")
 	elseif cl == 523 then
-		cw('y',"I thought we would do something simple that would look very nice.")
+		cw('y',"Ho pensato che avremmo fatto qualcosa di semplice che sembrerebbe molto bello.")
 	elseif cl == 524 then
-		cw('y',"I'd like to paint a gradient across the banner...")
+		cw('y',"Vorrei dipingere una sfumatura lungo tutto lo striscione...")
 	elseif cl == 525 then
-		cw('y',"Starting with the colors for a sunrise, then daytime, then sunset and nighttime.")
+		cw('y',"Iniziando con i colori di un'alba, poi il giorno, poi il tramonto e la notte.")
 	elseif cl == 526 then
-		cw('y', "Once it dries, I'll write an inspirational quote across the banner.")
+		cw('y', "Una volta asciutto, scriverò una citazione ispiratrice sullo striscione.")
 	elseif cl == 527 then
-		cw('y',"We can hang it on the wall behind the podium at the front of the classroom.")
+		cw('y',"Possiamo appenderlo alla parete dietro il podio, davanti all'aula.")
 	elseif cl == 528 then
-		cw('mc',"Ah, neat.")
+		cw('mc',"Ah, bello.")
 	elseif cl == 529 then
-		cw('mc',"What are you going to write?")
+		cw('mc',"Cosa scriverai?")
 	elseif cl == 530 then
 		updateYuri('2b','m')
-		cw('y',"Well...")
+		cw('y',"Beh...")
 	elseif cl == 531 then
-		cw('y',"...It will be more fun to surprise you.")
+		cw('y',"...Sarà più divertente farti una sorpresa.")
 	elseif cl == 532 then
-		cw('bl',"Yuri smiles at me.")
+		cw('bl',"Yuri mi sorride.")
 	elseif cl == 533 then
-		cw('mc',"If you say so...")
+		cw('mc',"Se lo dici tu...")
 	elseif cl == 534 then
 		hideYuri()
-		cw('bl',"After rolling out the banner, Yuri and I kneel on opposite sides so we don't get in the way of each other.")
+		cw('bl',"Dopo aver srotolato lo striscione, io e Yuri ci inginocchiamo ai lati opposti in modo da non intralciarci a vicenda.")
 	elseif cl == 535 then
-		cw('bl',"Yuri uses a brush and adds a few dots of different colors across the banner to serve as a color guide when we paint.")
+		cw('bl',"Yuri usa un pennello e aggiunge alcuni punti di colori diversi sullo striscione, come guida cromatica per quando dipingeremo.")
 	elseif cl == 536 then
-		cw('mc',"This kind of reminds me of elementary school...")
+		cw('mc',"Questo mi ricorda un po' la scuola elementare...")
 	elseif cl == 537 then
-		cw('bl',"Painting on a banner with watercolors feels a lot like the art class projects we had back then.")
+		cw('bl',"Dipingere su uno striscione con gli acquerelli ricorda molto i progetti di educazione artistica che facevamo allora.")
 	elseif cl == 538 then
-		cw('bl',"It's relaxing.")
+		cw('bl',"È rilassante.")
 	elseif cl == 539 then
 		updateYuri('2b','t',80)
 		cw('y',"Ah...")
 	elseif cl == 540 then
-		cw('y',"I'm sorry if this feels too childish...!")
+		cw('y',"Mi dispiace se sembra troppo infantile...!")
 	elseif cl == 541 then
-		cw('mc',"No, I didn't mean that at all.")
+		cw('mc',"No, non intendevo affatto questo.")
 	elseif cl == 542 then
-		cw('mc',"It's kind of fun, you know?")
+		cw('mc',"È piuttosto divertente, sai?")
 	elseif cl == 543 then
 		updateYuri('1b','s')
-		cw('y',"...Yeah.")
+		cw('y',"...Sì.")
 	elseif cl == 544 then
-		cw('y',"It is fun.")
+		cw('y',"È divertente.")
 	elseif cl == 545 then
-		cw('y',"I'm glad you feel that way, too.")
+		cw('y',"Sono contenta che anche tu la pensi così.")
 	elseif cl == 546 then
-		cw('bl',"Yuri stops painting for a moment, thinking to herself.")
+		cw('bl',"Yuri smette di dipingere per un momento, riflettendo tra sé.")
 	elseif cl == 547 then
 		updateYuri('2b','l')
-		cw('y',"For me...")
+		cw('y',"Per me...")
 	elseif cl == 548 then
-		cw('y',"I don't need to go out and do crazy things to have fun.")
+		cw('y',"Non ho bisogno di uscire e fare cose folli per divertirmi.")
 	elseif cl == 549 then
-		cw('y',"In fact, I usually don't even want to.")
+		cw('y',"In realtà, di solito non lo voglio nemmeno.")
 	elseif cl == 550 then
 		updateYuri('2b','f')
-		cw('y',"I just like when I can spend time with one other person...")
+		cw('y',"Mi piace solo quando posso passare del tempo con un'altra persona...")
 	elseif cl == 551 then
-		cw('y',"Even if it's something simple, like reading - it doesn't even matter if we don't talk much.")
+		cw('y',"Anche se è qualcosa di semplice, come leggere: non importa nemmeno se non parliamo molto.")
 	elseif cl == 552 then
 		updateYuri('2b','a')
-		cw('y',"Just having a friend next to me makes things feel a little bit nicer.")
+		cw('y',"Solo avere un amico accanto a me rende le cose un po' più belle.")
 	elseif cl == 553 then
-		cw('y',"I think that's all it takes for me to be happy.")
+		cw('y',"Penso che sia tutto ciò che mi serve per essere felice.")
 	elseif cl == 554 then
-		cw('mc',"Is that so...?")
+		cw('mc',"Davvero...?")
 	elseif cl == 555 then
-		cw('bl',"Even if Yuri and I are quite different, I can understand where she's coming from.")
+		cw('bl',"Anche se io e Yuri siamo piuttosto diversi, riesco a capire da dove viene questo suo modo di pensare.")
 	elseif cl == 556 then
-		cw('bl',"I feel that way about things like anime and games, where simply sharing the experience with someone can make me happy.")
+		cw('bl',"Provo la stessa cosa per cose come anime e giochi, dove semplicemente condividere l'esperienza con qualcuno può rendermi felice.")
 	elseif cl == 557 then
-		cw('mc',"I think I feel the same way.")
+		cw('mc',"Penso di provare la stessa cosa.")
 	elseif cl == 558 then
-		cw('bl',"Yuri smiles gently.")
+		cw('bl',"Yuri sorride dolcemente.")
 	elseif cl == 559 then
 		updateYuri('1b','m')
-		cw('y',"I knew you'd understand...")
+		cw('y',"Sapevo che avresti capito...")
 	elseif cl == 560 then
-		cw('bl',"Yuri leans over the banner to grab an unused paintbrush.")
+		cw('bl',"Yuri si sporge sopra lo striscione per prendere un pennello inutilizzato.")
 	elseif cl == 561 then
-		cw('bl',"But I move at the same time, causing my head to bump into hers.")
+		cw('bl',"Ma io mi muovo nello stesso momento, facendo sbattere la mia testa contro la sua.")
 	elseif cl == 562 then
 		updateYuri('3b','n')
 		y "Kya--!"
 	elseif cl == 563 then
-		mc "S-Sorry!"
+		mc "S-Scusa!"
 	elseif cl == 564 then
-		bl "Yuri reels back, and I quickly lift my hands in surprise."
+		bl "Yuri indietreggia di scatto, e io sollevo rapidamente le mani per la sorpresa."
 	elseif cl == 565 then
-		mc "Are you hurt?"
+		mc "Ti sei fatta male?"
 	elseif cl == 566 then
 		updateYuri('2b','v')
-		y "N-No, I'm not hurt."
+		y "N-No, non mi sono fatta male."
 	elseif cl == 567 then
-		y "It just startled me...that's all."
+		y "Mi ha solo spaventata... tutto qui."
 	elseif cl == 568 then
-		y "Sorry, I should have asked you to get it for me..."
+		y "Scusa, avrei dovuto chiederti di prenderlo per me..."
 	elseif cl == 569 then
-		mc "It's not your fault."
+		mc "Non è colpa tua."
 	elseif cl == 570 then
-		mc "Ah, your face..."
+		mc "Ah, la tua faccia..."
 	elseif cl == 571 then
-		bl "There are droplets of paint on Yuri's face and neck."
+		bl "Ci sono goccioline di vernice sul viso e sul collo di Yuri."
 	elseif cl == 572 then
 		updateYuri('2b','t')
-		y "Is there something on my face?"
+		y "C'è qualcosa sulla mia faccia?"
 	elseif cl == 573 then
-		mc "Yeah, I accidentally got paint on you..."
+		mc "Sì, ti ho accidentalmente messo della vernice addosso..."
 	elseif cl == 574 then
-		mc "Sorry, it's totally my fault!"
+		mc "Scusa, è totalmente colpa mia!"
 	elseif cl == 575 then
-		mc "I'll get a towel right away."
+		mc "Prendo subito un asciugamano."
 	elseif cl == 576 then
 		hideYuri()
-		bl "I rush out and fetch a small towel, then I dampen it with hot water."
+		bl "Corro fuori e prendo un piccolo asciugamano, poi lo inumidisco con acqua calda."
 	elseif cl == 577 then
-		bl "I return to my room and kneel back down in front of her."
+		bl "Torno in camera mia e mi inginocchio di nuovo davanti a lei."
 	elseif cl == 578 then
 		persistent.clear[6] = 1
 		if xaload == 0 then
 			savepersistent()
 		end
 		bgUpdate('cg/y_cg3_base')
-		mc "Here..."
+		mc "Ecco..."
 	elseif cl == 579 then
-		bl "I pat down Yuri's face and neck with the towel."
+		bl "Tampono il viso e il collo di Yuri con l'asciugamano."
 	elseif cl == 580 then
 		cgUpdate('y_cg3_exp1')
 		y "Ah--"
 	elseif cl == 581 then
-		mc "Is something wrong?"
+		mc "C'è qualcosa che non va?"
 	elseif cl == 582 then
-		y "It's hot...I just didn't expect it."
+		y "È caldo... solo non me lo aspettavo."
 	elseif cl == 583 then
-		mc "Sorry..."
+		mc "Scusa..."
 	elseif cl == 584 then
-		mc "I didn't want to use cold water."
+		mc "Non volevo usare acqua fredda."
 	elseif cl == 585 then
-		bl "Having finished, I start to retract my hand."
+		bl "Avendo finito, comincio a ritirare la mano."
 	elseif cl == 586 then
-		bl "But Yuri suddenly holds my wrist."
+		bl "Ma Yuri all'improvviso mi tiene il polso."
 	elseif cl == 587 then
 		cgHide()
-		y "Wait--"
+		y "Aspetta--"
 	elseif cl == 588 then
 		mc "Eh?"
 	elseif cl == 589 then
 		cgUpdate('y_cg3_exp1')
-		y "Just...for a little longer."
+		y "Solo... per un altro po'."
 	elseif cl == 590 then
-		y "It feels really nice..."
+		y "È una sensazione davvero piacevole..."
 	elseif cl == 591 then
 		mc "Ah..."
 	elseif cl == 592 then
-		bl "I keep my hand still against Yuri's neck."
+		bl "Tengo la mano ferma contro il collo di Yuri."
 	elseif cl == 593 then
 		cgHide()
-		bl "She looks into my eyes."
+		bl "Lei mi guarda negli occhi."
 	elseif cl == 594 then
-		bl "It's an intense expression that I recognize from when she reads her books..."
+		bl "È un'espressione intensa che riconosco da quando legge i suoi libri..."
 	elseif cl == 595 then
-		bl "Almost as if she's lost in a daze, enveloped by her own thoughts."
+		bl "Quasi come se fosse persa in uno stato di stordimento, avvolta dai suoi stessi pensieri."
 	elseif cl == 596 then
-		bl "She breathes gently, half through slightly-parted lips."
+		bl "Respira dolcemente, in parte attraverso le labbra leggermente socchiuse."
 	elseif cl == 597 then
-		bl "What is happening...?"
+		bl "Cosa sta succedendo...?"
 	elseif cl == 598 then
-		bl "Is it the aroma of the Jasmine oil giving me this dizzy feeling?"
+		bl "È l'aroma dell'olio di gelsomino a darmi questa sensazione di vertigine?"
 	elseif cl == 599 then
-		bl "Yuri's gentle fingers, wrapped around my wrist, send a tingling sensation through my arm."
+		bl "Le dita delicate di Yuri, avvolte intorno al mio polso, mi mandano una sensazione di formicolio lungo il braccio."
 	elseif cl == 600 then
-		bl "And suddenly, her face seems to be much closer to mine than it was just a moment ago..."
+		bl "E all'improvviso, il suo viso sembra essere molto più vicino al mio di quanto fosse solo un momento fa..."
 	elseif cl == 601 then
 		y "Ah..."
 	elseif cl == 602 then
-		bl "Yuri slowly pulls away."
+		bl "Yuri si allontana lentamente."
 	elseif cl == 603 then
-		y "Sorry..."
+		y "Scusa..."
 	elseif cl == 604 then
-		y "I've been feeling a little light-headed today."
+		y "Oggi mi sento un po' stordita."
 	elseif cl == 605 then
-		y "I didn't mean to space out..."
+		y "Non volevo distrarmi così..."
 	elseif cl == 606 then
-		mc "I-It's fine..."
+		mc "V-Va bene..."
 	elseif cl == 607 then
 		bgUpdate('bedroom')
-		bl "The moment is over as soon as it began."
+		bl "Il momento finisce non appena è iniziato."
 	elseif cl == 608 then
-		bl "Yuri picks up her brush again."
+		bl "Yuri riprende in mano il pennello."
 	elseif cl == 609 then
-		bl "But her movements seem clumsier, like she's unable to focus."
+		bl "Ma i suoi movimenti sembrano più goffi, come se non riuscisse a concentrarsi."
 	elseif cl == 610 then
-		bl "I remain silent, forced to ignore the event that just transpired."
+		bl "Resto in silenzio, costretto a ignorare l'evento che si è appena verificato."
 	elseif cl == 611 then
-		bl "I hesitantly retrieve my own brush and continue following Yuri's example."
+		bl "Riluttante, recupero il mio pennello e continuo a seguire l'esempio di Yuri."
 	
 	elseif cl == 612 then
 		event_initstart('wipe')
 	elseif cl == 613 then
-		mc "That should do it..."
+		mc "Dovrebbe bastare..."
 	elseif cl == 614 then
-	bl "I finish filling the night sky with white dots that look like stars."
+	bl "Finisco di riempire il cielo notturno di punti bianchi che sembrano stelle."
 	elseif cl == 615 then
-	bl "Looking at the banner as a whole, it's very pretty and natural-looking."
+	bl "Guardando lo striscione nel suo insieme, è molto bello e dall'aspetto naturale."
 	elseif cl == 616 then
 	updateYuri('1b','a',80)
-	y "I think it came out better than I expected."
+	y "Penso che sia venuto meglio di quanto mi aspettassi."
 	elseif cl == 617 then
-	y "I'm really happy with the results."
+	y "Sono davvero contenta del risultato."
 	elseif cl == 618 then
-	mc "Yeah, me too."
+	mc "Sì, anch'io."
 	elseif cl == 619 then
-	mc "Are you going to add the lettering now?"
+	mc "Aggiungerai le scritte adesso?"
 	elseif cl == 620 then
 	updateYuri('1b','f')
-	y "Ah, not yet..."
+	y "Ah, non ancora..."
 	elseif cl == 621 then
-	y "It needs to dry first."
+	y "Deve prima asciugarsi."
 	elseif cl == 622 then
-	mc "That's true, but won't that take a while?"
+	mc "È vero, ma non ci vorrà un po'?"
 	elseif cl == 623 then
 	updateYuri('2b','h')
-	y "Well..."
+	y "Beh..."
 	elseif cl == 624 then
-	y "Perhaps it would be best to leave it here, then have you bring it in the morning."
+	y "Forse sarebbe meglio lasciarlo qui, e poi farlo portare a te la mattina."
 	elseif cl == 625 then
 	updateYuri('2b','f')
-	y "I can do the lettering in the classroom before our event starts."
+	y "Posso fare le scritte in aula prima che inizi il nostro evento."
 	elseif cl == 626 then
-	y "Is that okay?"
+	y "Va bene?"
 	elseif cl == 627 then
-	mc "That's totally fine."
+	mc "Va benissimo."
 	elseif cl == 628 then
 	updateYuri('1b','a')
-	y "Wonderful."
+	y "Meraviglioso."
 	elseif cl == 629 then
-	y "In that case..."
+	y "In quel caso..."
 	elseif cl == 630 then
-	y "I don't think there's anything more for us to do here."
+	y "Non penso che ci sia altro da fare qui per noi."
 	elseif cl == 631 then
 	mc "Phew."
 	elseif cl == 632 then
 	updateYuri('1b','c')
 	y "Ahaha."
 	elseif cl == 633 then
-	y "You say that like you're glad it's over."
+	y "Lo dici come se fossi contento che sia finita."
 	elseif cl == 634 then
 	updateYuri('1b','a')
-	y "Was I wrong to assume that you were at least enjoying yourself a little bit?"
+	y "Ho sbagliato a presumere che ti stessi almeno divertendo un po'?"
 	elseif cl == 635 then
-	mc "Ah, no, it's not that."
+	mc "Ah, no, non è quello."
 	elseif cl == 636 then
-	mc "I'm just glad that we managed to get everything done."
+	mc "Sono solo contento che siamo riusciti a finire tutto."
 	elseif cl == 637 then
 	updateYuri('2b','a')
-	y "I see."
+	y "Capisco."
 	elseif cl == 638 then
-	y "I am, too."
+	y "Lo sono anch'io."
 	elseif cl == 639 then
-	y "I was a little concerned about time..."
+	y "Ero un po' preoccupata per il tempo..."
 	elseif cl == 640 then
-	y "I need to start making dinner soon."
+	y "Devo cominciare presto a preparare la cena."
 	elseif cl == 641 then
 	mc "Ah..."
 	elseif cl == 642 then
-	mc "So you don't have any time left?"
+	mc "Quindi non hai più tempo?"
 	elseif cl == 643 then
-	bl "I was secretly hoping we would have extra time after finishing the work..."
+	bl "Speravo segretamente che avremmo avuto tempo extra dopo aver finito il lavoro..."
 	elseif cl == 644 then
 	updateYuri('2b','l')
-	y "Well..."
+	y "Beh..."
 	elseif cl == 645 then
 	y "..."
 	elseif cl == 646 then
-	bl "Yuri thinks to herself."
+	bl "Yuri riflette tra sé."
 	elseif cl == 647 then
 	updateYuri('2b','v')
-	y "I-I think it would be too irresponsible of me to wait much longer..."
+	y "P-Penso che sarebbe troppo irresponsabile da parte mia aspettare molto di più..."
 	elseif cl == 648 then
-	y "I'm sorry!"
+	y "Mi dispiace!"
 	elseif cl == 649 then
-	y "I was hoping there would be more time as well..."
+	y "Speravo anch'io che ci sarebbe stato più tempo..."
 	elseif cl == 650 then
-	mc "It's probably my fault."
+	mc "Probabilmente è colpa mia."
 	elseif cl == 651 then
-	mc "Sorry for being such a slow worker."
+	mc "Scusa se sono un lavoratore così lento."
 	elseif cl == 652 then
 	updateYuri('1b','t')
-	y "No, it's not your fault at all."
+	y "No, non è affatto colpa tua."
 	elseif cl == 653 then
-	y "And...the important thing is that we got everything done, right?"
+	y "E... l'importante è che abbiamo finito tutto, giusto?"
 	elseif cl == 654 then
-	mc "Yeah..."
+	mc "Sì..."
 	elseif cl == 655 then
 	updateYuri('1b','u')
-	y "So..."
+	y "Quindi..."
 	elseif cl == 656 then
-	y "I shouldn't be disappointed...or anything."
+	y "Non dovrei essere delusa... o altro."
 	elseif cl == 657 then
-	bl "Gathering all her things, Yuri seems to look a little downcast."
+	bl "Raccogliendo tutte le sue cose, Yuri sembra un po' abbattuta."
 	elseif cl == 658 then
-	bl "I understand why."
+	bl "Capisco perché."
 	elseif cl == 659 then
-	bl "It sounded like she rarely gets the opportunity to spend time with friends in a relaxed environment."
+	bl "Sembrava che raramente abbia l'opportunità di passare del tempo con amici in un ambiente rilassato."
 	elseif cl == 660 then
-	bl "But that doesn't mean this is the last time it can happen..."
+	bl "Ma questo non significa che sia l'ultima volta che può succedere..."
 	
 	elseif cl == 661 then
 	event_initstart('wipe','house')
 	elseif cl == 662 then
-	bl "Once Yuri packs up, I walk her out the front door."
+	bl "Una volta che Yuri ha impacchettato tutto, la accompagno alla porta d'ingresso."
 	elseif cl == 663 then
 	updateYuri('1b','a',80)
-	y "Thank you very much for having me today."
+	y "Grazie mille per avermi ospitata oggi."
 	elseif cl == 664 then
-	mc "No problem, I'm glad I was able to help."
+	mc "Nessun problema, sono contento di aver potuto aiutare."
 	elseif cl == 665 then
 	scriptJump(667)
 	elseif cl == 667 then
-	mc "Just let me know if there's anything else you need me to bring tomorrow."
+	mc "Fammi solo sapere se c'è qualcos'altro che hai bisogno che porti domani."
 	elseif cl == 668 then
-	y "I will."
+	y "Lo farò."
 	elseif cl == 669 then
 	updateYuri('1b','u')
-	y "Well, then..."
+	y "Beh, allora..."
 	elseif cl == 670 then
-	bl "Yuri fidgets."
+	bl "Yuri si agita nervosamente."
 	elseif cl == 671 then
 	updateYuri('2b','u')
-	y "I guess...I'll see you tomorrow."
+	y "Immagino... ci vediamo domani."
 	elseif cl == 672 then
-	mc "Wait--"
+	mc "Aspetta--"
 	elseif cl == 673 then
 	updateYuri('2b','t')
-	bl "I kind of say that without thinking."
+	bl "Lo dico un po' senza pensarci."
 	elseif cl == 674 then
-	mc "About today..."
+	mc "Riguardo a oggi..."
 	elseif cl == 675 then
-	mc "It's fine that we didn't have as much time as we wanted."
+	mc "Va bene che non abbiamo avuto tutto il tempo che volevamo."
 	elseif cl == 676 then
-	mc "Because we can do this again."
+	mc "Perché possiamo farlo di nuovo."
 	elseif cl == 677 then
-	mc "Whenever you want, you can come over, or we can go out somewhere--"
+	mc "Quando vuoi, puoi venire qui, o possiamo uscire da qualche parte--"
 	elseif cl == 678 then
-	mc "Ah, I forgot you don't like going out much--"
+	mc "Ah, ho dimenticato che non ti piace molto uscire--"
 	elseif cl == 679 then
 	updateYuri('2b','s')
-	bl "As I stumble over my words, Yuri simply smiles bashfully."
+	bl "Mentre inciampo nelle mie parole, Yuri sorride semplicemente timida."
 	elseif cl == 680 then
-	mc "Anyway..."
+	mc "Comunque..."
 	elseif cl == 681 then
-	mc "You know what I'm trying to say, so..."
+	mc "Sai cosa sto cercando di dire, quindi..."
 	elseif cl == 682 then
 	updateYuri('1b','s')
-	cw('y',"You're very thoughtful, "..player..".")
+	cw('y',"Sei molto premuroso, "..player..".")
 	elseif cl == 683 then
-	bl "Yuri takes a step closer to me, then briefly squeezes my hand."
+	bl "Yuri fa un passo più vicino a me, poi mi stringe brevemente la mano."
 	elseif cl == 684 then
 	updateYuri('f_2bs')
 	audioUpdate('0')
-	y "I kind of like that about you..."
+	y "È una cosa che mi piace un po' di te..."
 	elseif cl == 685 then
-	mc "Well..."
+	mc "Beh..."
 	elseif cl == 686 then
-	bl "How am I supposed to respond to that?"
+	bl "Come dovrei rispondere a questo?"
 	elseif cl == 687 then
-	bl "But I don't even get a chance to, as Yuri suddenly pulls back."
+	bl "Ma non ne ho nemmeno la possibilità, perché Yuri all'improvviso si ritrae."
 	elseif cl == 688 then
 	updateYuri('3b','n')
 	y "S-Sayori--?"
@@ -2442,55 +2442,55 @@ function ch4_exclusive_yuri()
 	updateYuri('3b','n',150)
 	s "Ah..."
 	elseif cl == 691 then
-	cw('s',"H-Hi, "..player.."...")
+	cw('s',"C-Ciao, "..player.."...")
 	elseif cl == 692 then
 	mc "Sayori--!"
 	elseif cl == 693 then
-	mc "Just now, we weren't--"
+	mc "Proprio ora, noi non stavamo--"
 	elseif cl == 694 then
 	updateSayori('1b','q')
 	s "Ehehe~"
 	elseif cl == 695 then
-	cw('s',"It's okay, "..player..".")
+	cw('s',"Va bene, "..player..".")
 	elseif cl == 696 then
 	updateSayori('1b','a')
-	s "I just stopped by to say hi~"
+	s "Sono solo passata a salutare~"
 	elseif cl == 697 then
 	updateYuri('3b','q')
 	y "U-Um..."
 	elseif cl == 698 then
-	y "Well, it's nice to see you..."
+	y "Beh, è bello vederti..."
 	elseif cl == 699 then
 	updateYuri('3b','v')
-	y "I'm sorry, but I'm already on my way to leave!"
+	y "Mi dispiace, ma sto già andando via!"
 	elseif cl == 700 then
 	updateSayori('1b','h')
-	s "Aw, really?"
+	s "Aw, davvero?"
 	elseif cl == 701 then
-	s "That's too bad..."
+	s "Che peccato..."
 	elseif cl == 702 then
 	updateYuri('2b','t')
-	y "I'm sorry..."
+	y "Mi dispiace..."
 	elseif cl == 703 then
-	y "But we'll all be together at the festival tomorrow, so..."
+	y "Ma domani saremo tutti insieme al festival, quindi..."
 	elseif cl == 704 then
-	y "So that's fine, right?"
+	y "Quindi va bene, giusto?"
 	elseif cl == 705 then
 	updateSayori('4b','q')
-	s "Of course!"
+	s "Certo!"
 	elseif cl == 706 then
-	bl "Sayori beams."
+	bl "Sayori sorride raggiante."
 	elseif cl == 707 then
 	updateSayori('4b','a')
 	updateYuri('4b','c2')
-	y "Y-Yeah, so..."
+	y "S-Sì, quindi..."
 	elseif cl == 708 then
-	y "I'll see you tomorrow!"
+	y "Ci vediamo domani!"
 	elseif cl == 709 then
 	hideYuri()
-	bl "Clearly embarrassed, Yuri hurries off."
+	bl "Chiaramente imbarazzata, Yuri si allontana in fretta."
 	elseif cl == 710 then
-	bl "Sayori waves goodbye after her."
+	bl "Sayori la saluta con la mano mentre va via."
 	elseif cl >= 711 then
 	ch4_end()
 	end
@@ -2504,150 +2504,150 @@ function ch4_end()
 		updateSayori('1b','a',80)
 		cw('mc',"Sayori--")
 	elseif cl == 712 then
-		cw('mc',"I thought you didn't want to come over today!")
+		cw('mc',"Pensavo che non volessi venire qui oggi!")
 	elseif cl == 713 then
 		updateSayori('2b','l')
-		cw('s',"Ahaha, well...")
+		cw('s',"Ahaha, beh...")
 	elseif cl == 714 then
-		cw('s',"I tried staying in my room...")
+		cw('s',"Ho provato a restare in camera mia...")
 	elseif cl == 715 then
-		cw('s',"But my imagination was being really mean to me...")
+		cw('s',"Ma la mia immaginazione era davvero cattiva con me...")
 	elseif cl == 716 then
 		updateSayori('1b','y')
-		cw('s',"So I had to come here and see it for myself.")
+		cw('s',"Quindi dovevo venire qui e vederlo con i miei occhi.")
 	elseif cl == 717 then
-		cw('mc',"See what?")
+		cw('mc',"Vedere cosa?")
 	elseif cl == 718 then
-		cw('mc',"What are you talking about?")
+		cw('mc',"Di cosa stai parlando?")
 	elseif cl == 719 then
-		cw('s',"You know...")
+		cw('s',"Sai...")
 	elseif cl == 720 then
-		cw('s',"How much fun you were having with "..savename..".")
+		cw('s',"Quanto ti stavi divertendo con "..savename..".")
 	elseif cl == 721 then
-		cw('s',"And how close you got to her.")
+		cw('s',"E quanto ti sei avvicinato a lei.")
 	elseif cl == 722 then
 		updateSayori('1b','t')
-		cw('s',"It makes me...really happy...")
+		cw('s',"Mi rende... davvero felice...")
 	elseif cl == 723 then
-		cw('s',"That you've made such good friends.")
+		cw('s',"Che tu abbia fatto amicizie così belle.")
 	elseif cl == 724 then
-		cw('s',"That's all that matters to me.")
+		cw('s',"È tutto ciò che conta per me.")
 	elseif cl == 725 then
-		cw('bl',"Tears start to fall down Sayori's face.")
+		cw('bl',"Le lacrime cominciano a scendere sul viso di Sayori.")
 	elseif cl == 726 then
 		updateSayori('4b','v')
-		cw('s',"That's all that matters to me--!")
+		cw('s',"È tutto ciò che conta per me--!")
 	elseif cl == 727 then
-		cw('s',"Why am I feeling this way, "..player.."?")
+		cw('s',"Perché mi sento così, "..player.."?")
 	elseif cl == 728 then
-		cw('s',"I'm supposed to be happy for you.")	
+		cw('s',"Dovrei essere felice per te.")	
 	elseif cl == 729 then
 		updateSayori('4b','w')
-		cw('s',"Why does it feel like my heart is splitting in half?")
+		cw('s',"Perché sembra che il mio cuore si stia spaccando in due?")
 	elseif cl == 730 then
-		cw('s',"It hurts so much...")
+		cw('s',"Fa così male...")
 	elseif cl == 731 then
-		cw('s',"Everything hurts so much...")
+		cw('s',"Tutto fa così male...")
 	elseif cl == 732 then
-		cw('s',"This would be so much better if I could just disappear!")
+		cw('s',"Sarebbe così tanto meglio se potessi semplicemente sparire!")
 	elseif cl == 733 then
-		cw('mc',"Sayori, don't say that!")
+		cw('mc',"Sayori, non dirlo!")
 	elseif cl == 734 then
 		updateSayori('1b','w')
-		cw('s',"It's true, "..player.."!")
+		cw('s',"È vero, "..player.."!")
 	elseif cl == 735 then
-		cw('s',"If I wasn't here, then you wouldn't have to waste your sympathy on me!")
+		cw('s',"Se non fossi qui, non dovresti sprecare la tua compassione per me!")
 	elseif cl == 736 then
-		cw('s',"You wouldn't have to put up with me being selfish!")
+		cw('s',"Non dovresti sopportare il mio essere egoista!")
 	elseif cl == 737 then
 		updateSayori('1b','v')
-		cw('s',"Monika was right...")
+		cw('s',"Monika aveva ragione...")
 	elseif cl == 738 then
-		cw('s',"I should just...")
+		cw('s',"Dovrei semplicemente...")
 	elseif cl == 739 then
 		cw('mc',"Monika...?")
 	elseif cl == 740 then
-		cw('mc',"Monika was right about what?")
+		cw('mc',"Monika aveva ragione su cosa?")
 	elseif cl == 741 then
 		cw('s',"...")
 	elseif cl == 742 then
 		cw('mc',"Sayori...")
 	elseif cl == 743 then
-		cw('mc',"What I said before is true.")
+		cw('mc',"Quello che ho detto prima è vero.")
 	elseif cl == 744 then
-		cw('mc',"I'm not going to let this continue.")
+		cw('mc',"Non lascerò che questo continui.")
 	elseif cl == 745 then
-		cw('mc',"Caring about you like this isn't the burden your mind is making it out to be.")
+		cw('mc',"Tenere a te in questo modo non è il peso che la tua mente ti fa credere che sia.")
 	elseif cl == 746 then
-		cw('mc',"It's something that makes me happy.")
+		cw('mc',"È qualcosa che mi rende felice.")
 	elseif cl == 747 then
-		cw('mc',"It's something that I wouldn't trade for anything else.")
+		cw('mc',"È qualcosa che non scambierei con nient'altro.")
 	elseif cl == 748 then
-		cw('mc',"So, even if it takes an entire lifetime...")
+		cw('mc',"Quindi, anche se ci vorrà un'intera vita...")
 	elseif cl == 749 then
-		cw('mc',"I'm going to be by your side until you don't feel any more pain.")
+		cw('mc',"Starò al tuo fianco finché non sentirai più dolore.")
 	elseif cl == 750 then
 		updateSayori('1b','k')
-		cw('s',"B-But...")
+		cw('s',"M-Ma...")
 	elseif cl == 751 then
-		cw('bl',"Sayori looks away.")
+		cw('bl',"Sayori distoglie lo sguardo.")
 	elseif cl == 752 then
-		cw('bl',"I put a hand on her shoulder to reassure her.")
+		cw('bl',"Le metto una mano sulla spalla per rassicurarla.")
 	elseif cl == 753 then
-		cw('s',"I'm scared, "..player.."...")
+		cw('s',"Ho paura, "..player.."...")
 	elseif cl == 754 then
-		cw('s',"I'm really scared...")
+		cw('s',"Ho davvero paura...")
 	elseif cl == 755 then
-		cw('mc',"What are you scared of, Sayori?")
+		cw('mc',"Di cosa hai paura, Sayori?")
 	elseif cl == 756 then
-		cw('s',"I'm scared that...")
+		cw('s',"Ho paura che...")
 	elseif cl == 757 then
-		cw('s',"That I might like you more than you like me...")
+		cw('s',"Che io possa amarti più di quanto tu ami me...")
 	elseif cl == 758 then
 		cw('mc',"Sayori...?")
 	elseif cl == 759 then
 		updateSayori('1b','u')
-		cw('s',"It's true, isn't it?")
+		cw('s',"È vero, non è così?")
 	elseif cl == 760 then
-		cw('s',"I was weak and started to like you too much...")
+		cw('s',"Sono stata debole e ho cominciato ad amarti troppo...")
 	elseif cl == 761 then
-		cw('s',"I did this to myself.")
+		cw('s',"Me lo sono fatto da sola.")
 	elseif cl == 762 then
 		cw('s',player.."...")
 	elseif cl == 763 then
 		updateSayori('4b','w')
-		cw('s',"I like you so much that I want to die!")
+		cw('s',"Ti amo così tanto che voglio morire!")
 	elseif cl == 764 then
-		cw('s',"That's how I feel!")
+		cw('s',"Ecco come mi sento!")
 	elseif cl == 765 then
 		updateSayori('2b','v')
-		cw('s',"And...and...")
+		cw('s',"E... e...")
 	elseif cl == 766 then
-		cw('mc',"That's enough, Sayori...")
+		cw('mc',"Basta così, Sayori...")
 	elseif cl == 767 then
-		cw('mc',"I don't want you to hurt anymore.")
+		cw('mc',"Non voglio che tu soffra più.")
 	elseif cl == 768 then
-		cw('bl',"I slide my hand down Sayori's arm and squeeze her hand in my own.")
+		cw('bl',"Faccio scivolare la mano lungo il braccio di Sayori e le stringo la mano nella mia.")
 	elseif cl == 769 then
-		cw('mc',"Do you remember how I said I always know what's best for you?")
+		cw('mc',"Ricordi quando ho detto che so sempre cosa è meglio per te?")
 	elseif cl == 770 then
-		cw('mc',"Do you still believe me?")
+		cw('mc',"Mi credi ancora?")
 	elseif cl == 771 then
-		cw('bl',"Wordlessly, Sayori nods.")
+		cw('bl',"Senza dire una parola, Sayori annuisce.")
 	elseif cl == 772 then
-		cw('mc',"Even if you don't understand all of your own feelings...")
+		cw('mc',"Anche se non capisci tutti i tuoi sentimenti...")
 	elseif cl == 773 then
-		cw('mc',"I know what you need the most right now.")
+		cw('mc',"So di cosa hai più bisogno in questo momento.")
 	elseif cl == 774 then
-		cw('mc',"And that's what I'm going to give to you.")
+		cw('mc',"Ed è quello che ti darò.")
 	elseif cl == 775 then
 		hideAll()
 		bgUpdate('black')
 		menutext = 'Sayori...'
-		choices = {"I love you.","You'll always be my dearest friend."}
+		choices = {"Ti amo.","Sarai sempre la mia amica più cara."}
 		choice_enable()
 	elseif cl >= 776 then
-		if choicepick == "I love you." or choicepick == 's_yes' then
+		if choicepick == "Ti amo." or choicepick == 's_yes' then
 			choicepick = 's_yes'
 			ch4_end_yes()
 		else
@@ -2662,32 +2662,32 @@ function ch4_end_yes()
 	if cl == 776 then
 	bgUpdate('house')
 	updateSayori('2b','v',80)
-	mc "I love you."
+	mc "Ti amo."
 	elseif cl == 777 then
 	updateSayori('1b','v')
 	s "Eh--?"
 	elseif cl == 778 then
-	mc "Those are my true feelings."
+	mc "Questi sono i miei veri sentimenti."
 	elseif cl == 779 then
-	mc "So...there's no way you could like me more than I like you."
+	mc "Quindi... non c'è modo che tu possa amarmi più di quanto io ami te."
 	elseif cl == 780 then
-	mc "I should have realized it sooner."
+	mc "Avrei dovuto capirlo prima."
 	elseif cl == 781 then
-	mc "But spending time with everyone at the club..."
+	mc "Ma passare del tempo con tutti nel club..."
 	elseif cl == 782 then
-	mc "Making new friends..."
+	mc "Fare nuove amicizie..."
 	elseif cl == 783 then
-	mc "And having fun with you every day..."
+	mc "E divertirmi con te ogni giorno..."
 	elseif cl == 784 then
-	mc "It helped me realize that you are truly the most important person to me."
+	mc "Mi ha aiutato a capire che sei davvero la persona più importante per me."
 	elseif cl == 785 then
-	mc "That's why I'll accept any of your burdens."
+	mc "È per questo che accetterò qualsiasi tuo peso."
 	elseif cl == 786 then
-	mc "As long as we continue like this every day..."
+	mc "Finché continueremo così ogni giorno..."
 	elseif cl == 787 then
-	mc "With you by my side..."
+	mc "Con te al mio fianco..."
 	elseif cl == 788 then
-	mc "Then I know we'll both be happy."
+	mc "Allora so che saremo entrambi felici."
 	elseif cl == 789 then
 	cw('s',player.."...")
 	elseif cl == 790 then
@@ -2697,140 +2697,140 @@ function ch4_end_yes()
 		end
 		hideAll()
 		bgUpdate('cg/s_cg3')
-		bl "Suddenly, Sayori wraps her arms tightly around me."
+		bl "All'improvviso, Sayori mi avvolge stretta tra le braccia."
 	elseif cl == 791 then
 	cw('s',player.."...")
 	elseif cl == 792 then
-	s "Is this...really okay?"
+	s "Questo... va davvero bene?"
 	elseif cl == 793 then
-	mc "Yeah."
+	mc "Sì."
 	elseif cl == 794 then
-	bl "I hold Sayori in my arms and pull her closer."
+	bl "Tengo Sayori tra le braccia e la tiro più vicino."
 	elseif cl == 795 then
-	mc "You'll never have to let go of me again."
+	mc "Non dovrai mai più lasciarmi andare."
 	elseif cl == 796 then
-	cw('s',"I love you, "..player.."...")
+	cw('s',"Ti amo, "..player.."...")
 	elseif cl == 797 then
-	s "I want to be with you forever."
+	s "Voglio stare con te per sempre."
 	elseif cl == 798 then
-	mc "Me too."
+	mc "Anch'io."
 	elseif cl == 799 then
 	s "..."
 	elseif cl == 800 then
-	bl "I feel Sayori's grip around me weaken a little bit."
+	bl "Sento la presa di Sayori intorno a me indebolirsi un po'."
 	elseif cl == 801 then
-	s "What is this...?"
+	s "Cos'è questo...?"
 	elseif cl == 802 then
 	mc "Sayori...?"
 	elseif cl == 803 then
-	s "I'm supposed to be happy right now..."
+	s "Dovrei essere felice in questo momento..."
 	elseif cl == 804 then
-	s "I always thought this would be the happiest moment for me."
+	s "Ho sempre pensato che questo sarebbe stato il momento più felice per me."
 	elseif cl == 805 then
-	s "But why...?"
+	s "Ma perché...?"
 	elseif cl == 806 then
-	s "Even now..."
+	s "Anche adesso..."
 	elseif cl == 807 then
-	s "Why won't the rainclouds go away?"
+	s "Perché le nuvole di pioggia non vanno via?"
 	elseif cl == 808 then
-	cw('s',"They're not going away at all, "..player.."...")
+	cw('s',"Non vanno via affatto, "..player.."...")
 	elseif cl == 809 then
-	mc "It's okay, Sayori..."
+	mc "Va bene, Sayori..."
 	elseif cl == 810 then
-	mc "It might take some time for things to get better again."
+	mc "Potrebbe volerci un po' di tempo perché le cose migliorino di nuovo."
 	elseif cl == 811 then
-	mc "But no matter how long it takes, I'll be there every step of the way."
+	mc "Ma non importa quanto ci vorrà, sarò lì a ogni passo del cammino."
 	elseif cl == 812 then
-	mc "That's all that matters right now."
+	mc "È tutto ciò che conta in questo momento."
 	elseif cl == 813 then
 	s "O-Okay..."
 	elseif cl == 814 then
-	s "I...trust you..."
+	s "Io... mi fido di te..."
 	elseif cl == 815 then
 	bgUpdate('house')
 	updateSayori('1b','v',80)
-	bl "Sayori and I slowly release each other."
+	bl "Io e Sayori ci lasciamo andare lentamente."
 	elseif cl == 816 then
-	mc "So..."
+	mc "Quindi..."
 	elseif cl == 817 then
-	mc "I guess that makes the festival tomorrow...our first date, huh?"
+	mc "Immagino che questo renda il festival di domani... il nostro primo appuntamento, eh?"
 	elseif cl == 818 then
 	updateSayori('1b','y')
 	s "Ehehe..."
 	elseif cl == 819 then
-	s "What are you saying?"
+	s "Cosa stai dicendo?"
 	elseif cl == 820 then
-	s "I don't want to think about those things, you know?"
+	s "Non voglio pensare a quelle cose, sai?"
 	elseif cl == 821 then
-	s "I want everything to be the same as it always has been."
+	s "Voglio che tutto sia come è sempre stato."
 	elseif cl == 822 then
-	s "Even if we really are...a couple."
+	s "Anche se siamo davvero... una coppia."
 	elseif cl == 823 then
 	updateSayori('1b','k')
-	s "I don't know if I could handle anything more right now..."
+	s "Non so se riuscirei a gestire qualcosa di più in questo momento..."
 	elseif cl == 824 then
-	s "It's really new and scary to me."
+	s "È davvero nuovo e spaventoso per me."
 	elseif cl == 825 then
-	mc "I understand."
+	mc "Capisco."
 	elseif cl == 826 then
-	mc "We'll go at whatever pace suits you best."
+	mc "Andremo al ritmo che ti si addice di più."
 	elseif cl == 827 then
 	updateSayori('1b','d')
-	cw('s',"Hey, "..player.."...")
+	cw('s',"Ehi, "..player.."...")
 	elseif cl == 828 then
-	bl "Sayori gazes at me once again, smiling sadly."
+	bl "Sayori mi guarda di nuovo, sorridendo tristemente."
 	elseif cl == 829 then
 	updateSayori('4b','d')
-	s "Even if I get really, really sad..."
+	s "Anche se divento davvero, davvero triste..."
 	elseif cl == 830 then
-	s "This is the best thing for me...right?"
+	s "Questa è la cosa migliore per me... giusto?"
 	elseif cl == 831 then
 	mc "Eh...?"
 	elseif cl == 832 then
-	bl "I don't really understand what Sayori means by that."
+	bl "Non capisco davvero cosa intenda Sayori con questo."
 	elseif cl == 833 then
-	mc "Are you saying that this is making you feel sad, Sayori?"
+	mc "Stai dicendo che questo ti sta facendo sentire triste, Sayori?"
 	elseif cl == 834 then
 	updateSayori('4b','k')
-	s "I-I don't know..."
+	s "I-Io non lo so..."
 	elseif cl == 835 then
-	s "I don't understand what I'm feeling."
+	s "Non capisco cosa sto provando."
 	elseif cl == 836 then
-	s "It felt like a bunch of thorns when you told me you love me..."
+	s "Sembrava un mucchio di spine quando mi hai detto che mi ami..."
 	elseif cl == 837 then
 	updateSayori('4b','d')
-	s "But that's why I want to trust you."
+	s "Ma è per questo che voglio fidarmi di te."
 	elseif cl == 838 then
-	s "You know what's best for me..."
+	s "Tu sai cosa è meglio per me..."
 	elseif cl == 839 then
-	mc "...Yeah."
+	mc "...Sì."
 	elseif cl == 840 then
-	mc "I do."
+	mc "Lo so."
 	elseif cl == 841 then
-	mc "That's my promise."
+	mc "È la mia promessa."
 	elseif cl == 842 then
 	hideSayori()
-	bl "I say that, but in reality, I've never felt more uncertain when it comes to Sayori."
+	bl "Lo dico, ma in realtà non mi sono mai sentito più incerto quando si tratta di Sayori."
 	elseif cl == 843 then
-	bl "I know that I love her, and she loves me."
+	bl "So che la amo, e lei ama me."
 	elseif cl == 844 then
-	bl "But I'm having as much trouble understanding Sayori's feelings as she is."
+	bl "Ma sto avendo tanta difficoltà a capire i sentimenti di Sayori quanta ne ha lei."
 	elseif cl == 845 then
-	bl "Even though I can comfort her..."
+	bl "Anche se posso confortarla..."
 	elseif cl == 846 then
-	bl "I keep wondering if I should be doing something more, or something different."
+	bl "Continuo a chiedermi se dovrei fare qualcosa di più, o qualcosa di diverso."
 	elseif cl == 847 then
-	bl "I know these thoughts will continue to plague me until things are back to the way they were."
+	bl "So che questi pensieri continueranno a tormentarmi finché le cose non torneranno com'erano."
 	elseif cl == 848 then
-	bl "Is that what Sayori meant by not wanting anything to change?"
+	bl "È questo che intendeva Sayori quando diceva di non volere che nulla cambi?"
 	elseif cl == 849 then
-	bl "I don't know."
+	bl "Non lo so."
 	elseif cl == 850 then
-	bl "But I know that I'll give it everything I've got."
+	bl "Ma so che darò tutto quello che ho."
 	elseif cl == 851 then
-	bl "Sayori is the most important person to me."
+	bl "Sayori è la persona più importante per me."
 	elseif cl == 852 then
-	bl "And I'll do whatever it takes to have a happy future with her."
+	bl "E farò qualunque cosa serva per avere un futuro felice con lei."
 	elseif cl == 853 then
 	fadeOut(3)
 	elseif cl >= 854 then
@@ -2842,114 +2842,114 @@ function ch4_end_no()
 	if cl == 776 then
 	bgUpdate('house')
 	updateSayori('2b','v',80)
-	mc "You'll always be my dearest friend."
+	mc "Sarai sempre la mia amica più cara."
 	elseif cl == 777 then
-	mc "What you need most is for things to be like they've always been."
+	mc "Ciò di cui hai più bisogno è che le cose siano come sono sempre state."
 	elseif cl == 778 then
-	mc "Monika told me the truth..."
+	mc "Monika mi ha detto la verità..."
 	elseif cl == 779 then
-	mc "She told me how much happier you seemed after I joined the club."
+	mc "Mi ha detto quanto sembravi più felice dopo che sono entrato nel club."
 	elseif cl == 780 then
-	mc "I know you're struggling with some really difficult feelings right now."
+	mc "So che stai lottando con sentimenti davvero difficili in questo momento."
 	elseif cl == 781 then
-	mc "But..."
+	mc "Ma..."
 	elseif cl == 782 then
-	mc "Please trust me that I know what's best...and what will make you happy in the end."
+	mc "Per favore, fidati di me: so cosa è meglio... e cosa ti renderà felice alla fine."
 	elseif cl == 783 then
-	mc "I promise I'll help get things back to the way they were."
+	mc "Ti prometto che aiuterò a far tornare le cose com'erano."
 	elseif cl == 784 then
 	updateSayori('1b','t')
-	s "I..."
+	s "Io..."
 	elseif cl == 785 then
-	s "I...see..."
+	s "Io... capisco..."
 	elseif cl == 786 then
-	bl "Sayori forces a smile through an incredibly pained expression."
+	bl "Sayori forza un sorriso attraverso un'espressione incredibilmente addolorata."
 	elseif cl == 787 then
 	s "Ahaha..."
 	elseif cl == 788 then
-	s "Is this what it feels like...to get stabbed in the chest?"
+	s "È così che ci si sente... a essere pugnalati al petto?"
 	elseif cl == 789 then
-	s "I should write a poem about this..."
+	s "Dovrei scrivere una poesia su questo..."
 	elseif cl == 790 then
 	mc "Sayori--"
 	elseif cl == 791 then
-	s "It's okay."
+	s "Va bene."
 	elseif cl == 792 then
-	s "This is just my punishment...remember?"
+	s "Questa è solo la mia punizione... ricordi?"
 	elseif cl == 793 then
-	s "For being so selfish..."
+	s "Per essere così egoista..."
 	elseif cl == 794 then
-	s "So please..."
+	s "Quindi per favore..."
 	elseif cl == 795 then
-	s "Please don't worry about these stupid feelings."
+	s "Per favore, non preoccuparti per questi stupidi sentimenti."
 	elseif cl == 796 then
-	s "I know you're right."
+	s "So che hai ragione."
 	elseif cl == 797 then
-	s "I knew this whole time that there's no happiness down that path."
+	s "Sapevo per tutto questo tempo che non c'è felicità lungo quella strada."
 	elseif cl == 798 then
-	s "That's why I came here..."
+	s "È per questo che sono venuta qui..."
 	elseif cl == 799 then
-	s "Just so I could get the answer I needed to hear."
+	s "Solo per poter ricevere la risposta che avevo bisogno di sentire."
 	elseif cl == 800 then
-	s "And the other thing..."
+	s "E l'altra cosa..."
 	elseif cl == 801 then
-	s "You're also right that I just want it to go back to the way it was."
+	s "Hai ragione anche sul fatto che voglio solo che torni tutto com'era."
 	elseif cl == 802 then
-	s "I realize that now."
+	s "Ora me ne rendo conto."
 	elseif cl == 803 then
-	cw('s',"You really do know me better than anyone, "..player..".")
+	cw('s',"Tu mi conosci davvero meglio di chiunque altro, "..player..".")
 	elseif cl == 804 then
 	updateSayori('4b','v')
-	s "I'll trust you with anything..."
+	s "Mi fiderò di te per qualsiasi cosa..."
 	elseif cl == 805 then
-	s "Anything at all..."
+	s "Qualsiasi cosa..."
 	elseif cl == 806 then
-	s "So..."
+	s "Quindi..."
 	elseif cl == 807 then
 	scriptJump(808)
 	elseif cl == 808 then
 	hideAll()
-	bl "Sayori's smile finally breaks."
+	bl "Il sorriso di Sayori finalmente si spezza."
 	elseif cl == 809 then
-	bl "All of a sudden, she turns around and drops to her knees."
+	bl "Tutt'a un tratto, si gira e cade in ginocchio."
 	elseif cl == 810 then
 	s "AAAAAaaaaAAAAAAAAHH!!!!"
 	elseif cl == 811 then
-	bl "Clutching her head with both hands, she screams as loudly as she can."
+	bl "Stringendosi la testa con entrambe le mani, urla più forte che può."
 	elseif cl == 812 then
-	bl "I'm so shocked that I don't know how to react."
+	bl "Sono così scioccato che non so come reagire."
 	elseif cl == 813 then
 	updateSayori('4b','t',80)
 	s "..."
 	elseif cl == 814 then
 	hideSayori()
-	bl "Sayori looks over her shoulder and flashes me one more weak smile before turning around and running off."
+	bl "Sayori guarda sopra la spalla e mi rivolge un altro debole sorriso prima di girarsi e correre via."
 	elseif cl == 815 then
 	mc "Sayori!"
 	elseif cl == 816 then
 	bl "..."
 	elseif cl == 817 then
-	bl "I'm left helplessly standing in the front of my house."
+	bl "Resto impotente in piedi davanti a casa mia."
 	elseif cl == 818 then
-	bl "Why am I feeling so horrible about this?"
+	bl "Perché mi sento così orribile per questo?"
 	elseif cl == 819 then
-	bl "There's nothing more that I could have done."
+	bl "Non c'è nient'altro che avrei potuto fare."
 	elseif cl == 820 then
-	bl "The most I can do is support Sayori through her feelings and help her on the path that's right."
+	bl "Il massimo che posso fare è sostenere Sayori attraverso i suoi sentimenti e aiutarla sul percorso giusto."
 	elseif cl == 821 then
-	bl "But I'm having as much trouble understanding Sayori's feelings as she is."
+	bl "Ma sto avendo tanta difficoltà a capire i sentimenti di Sayori quanta ne ha lei."
 	elseif cl == 822 then
-	bl "Even though I can comfort her..."
+	bl "Anche se posso confortarla..."
 	elseif cl == 823 then
-	bl "I keep wondering if I should be doing something more, or something different."
+	bl "Continuo a chiedermi se dovrei fare qualcosa di più, o qualcosa di diverso."
 	elseif cl == 824 then
-	bl "I know these thoughts will continue to plague me until things are back to the way they were."
+	bl "So che questi pensieri continueranno a tormentarmi finché le cose non torneranno com'erano."
 	elseif cl == 825 then
-	bl "I'm going to give it everything I've got."
+	bl "Darò tutto quello che ho."
 	elseif cl == 826 then
-	bl "Sayori will always be my dearest friend."
+	bl "Sayori sarà sempre la mia amica più cara."
 	elseif cl == 827 then
-	bl "And I'll do whatever it takes to put a smile on her face every day."
+	bl "E farò qualunque cosa serva per metterle un sorriso sul viso ogni giorno."
 	elseif cl == 828 then
 	fadeOut(3)
 	elseif cl >= 829 then
