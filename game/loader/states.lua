@@ -19,7 +19,15 @@ function changeState(cstate,x)
 		alpha = 0
 		audioUpdate('1')
 	elseif cstate == 'title' then
-		alpha = 0		
+		alpha = 0
+		--PSP Go: libera splash e sfondo lingua prima di caricare il menu
+		if g_system == 'PSP' then
+			if type(splash) == 'number' then Graphics.freeImage(splash) end
+			splash = nil
+			if type(menu_bg_m) == 'number' then Graphics.freeImage(menu_bg_m) end
+			menu_bg_m = nil
+			collectgarbage('collect')
+		end
 		--sayori
 		if (persistent.ptr == 1 or persistent.ptr == 2) and not menu_art_s_break then
 			menu_art_s_break = lgnewImage("assets/images/gui/menu_art_s_break.png")
