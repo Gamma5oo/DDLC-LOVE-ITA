@@ -52,7 +52,7 @@ tr.splash = {
     "Questo gioco non è adatto ai bambini",
     "  o a chi si impressiona facilmente.",
     "Ora tutti possono essere felici.",
-    "Unofficial port by LukeeGD\n     Traduzione ITA\n    By Gamma & ChatGPT4o"--.."\nTraduzioni di: ..." --puoi aggiungere altri crediti qui
+    "Unofficial port by LukeeGD\n     Traduzione ITA\n    By Gamma & Frizz"--.."\nTraduzioni di: ..." --puoi aggiungere altri crediti qui
 }
 tr.menuitem = {'Sì', 'No', 'Elimina ', 'Ripristina tutto'}
 tr.menuhelp = {

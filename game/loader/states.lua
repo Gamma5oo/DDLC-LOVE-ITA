@@ -49,6 +49,10 @@ function changeState(cstate,x)
 		--natsuki and yuri image
 		if not menu_art_n then menu_art_n = lgnewImage("assets/images/gui/menu_art_n.png") end
 		if not menu_art_y then menu_art_y = lgnewImage("assets/images/gui/menu_art_y.png") end
+		--Ricarica le immagini del menu se erano state liberate per la partita
+		if not menu_bg then menu_bg = lgnewImage(g_system == 'PSP' and 'assets/images/gui/menu_bg.png' or 'assets/images/gui/menu_bg.jpg') end
+		if gui and not gui.sidebar then gui.sidebar = lgnewImage('assets/images/gui/overlay/sidebar.png') end
+		if gui and not gui.mainbuttons then gui.mainbuttons = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/mainbuttons.png") end
 		--other stuff
 		poem_enabled = false
 		audioUpdate('1')
