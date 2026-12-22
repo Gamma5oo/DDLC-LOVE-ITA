@@ -44,6 +44,17 @@ function loaderAssets(l_timer)
 		
 	elseif l_timer == 101 then
 		gui.mainbuttons = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/mainbuttons.png")
+		if g_system == 'PSP' then
+			--PSP: carica solo i pulsanti del menu principale; gli altri
+			--schermi GUI appesantiscono la memoria prima del titolo.
+			gui.gamebuttons = gui.mainbuttons
+			gui.history = gui.mainbuttons
+			gui.load = gui.mainbuttons
+			gui.save = gui.mainbuttons
+			gui.settings = gui.mainbuttons
+			gui.setbuttons = gui.mainbuttons
+			return
+		end
 		gui.gamebuttons = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/gamebuttons.png")
 		gui.history = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/history.png")
 		gui.load = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/load.png")

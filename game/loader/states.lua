@@ -30,9 +30,9 @@ function changeState(cstate,x)
 		end
 		--sayori
 		if (persistent.ptr == 1 or persistent.ptr == 2) and not menu_art_s_break then
-			menu_art_s_break = lgnewImage("assets/images/gui/menu_art_s_break.png")
+			menu_art_s_break = lgnewImage(g_system == 'PSP' and "assets/images/cg/blank.png" or "assets/images/gui/menu_art_s_break.png")
 		elseif not menu_art_s then
-			menu_art_s = lgnewImage("assets/images/gui/menu_art_s.png")
+			menu_art_s = lgnewImage(g_system == 'PSP' and "assets/images/cg/blank.png" or "assets/images/gui/menu_art_s.png")
 		end
 		--new game gui image
 		if persistent.ptr == 1 and not gui.newgame1 then
@@ -44,11 +44,11 @@ function changeState(cstate,x)
 		if persistent.ptr == 4 and not menu_art_m then
 			menu_art_m = lgnewImage("assets/images/cg/blank.png")
 		elseif not menu_art_m then
-			menu_art_m = lgnewImage("assets/images/gui/menu_art_m.png")
+			menu_art_m = lgnewImage(g_system == 'PSP' and "assets/images/cg/blank.png" or "assets/images/gui/menu_art_m.png")
 		end		
 		--natsuki and yuri image
-		if not menu_art_n then menu_art_n = lgnewImage("assets/images/gui/menu_art_n.png") end
-		if not menu_art_y then menu_art_y = lgnewImage("assets/images/gui/menu_art_y.png") end
+		if not menu_art_n then menu_art_n = lgnewImage(g_system == 'PSP' and "assets/images/cg/blank.png" or "assets/images/gui/menu_art_n.png") end
+		if not menu_art_y then menu_art_y = lgnewImage(g_system == 'PSP' and "assets/images/cg/blank.png" or "assets/images/gui/menu_art_y.png") end
 		--other stuff
 		poem_enabled = false
 		audioUpdate('1')
