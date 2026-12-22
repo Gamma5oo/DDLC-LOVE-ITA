@@ -14,6 +14,9 @@ INSTALLAZIONE SU PSP
 2. Estrai la cartella del gioco (quella con EBOOT.PBP) nella Memory
    Stick, in:  ms0:/PSP/GAME/
    Devi ottenere:  ms0:/PSP/GAME/DDLC-LOVE/EBOOT.PBP
+   ATTENZIONE PSP Go: usa la scheda di memoria (Memory Stick M2,
+   ms0:). La memoria interna (ef0:) NON e' supportata dal gioco
+   e puo' farlo crashare al menu principale.
 3. Da questo pacchetto, copia la cartella DDLC-LOVE sopra quella del
    gioco in ms0:/PSP/GAME/, unendo le cartelle e sovrascrivendo
    quando richiesto. Vengono aggiunti/sostituiti solo:
