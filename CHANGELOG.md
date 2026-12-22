@@ -69,6 +69,7 @@ Oltre alla traduzione, sono stati trovati e corretti bug già presenti nei file 
 
 - 11 righe con virgolette mancanti o in eccesso nei capitoli 0, 2, 20 e 22, che impedivano la lettura corretta dei file Lua.
 - Scelte mostrate in italiano ma confrontate internamente con il testo inglese nei capitoli 1, 2, 20 e 22: le scelte non venivano riconosciute. Ora testo a schermo e confronto interno coincidono.
+- Crash all'avvio selezionando l'italiano: il gioco cercava immagini e audio nelle cartelle asset per lingua `ita`, inesistenti nel gioco originale (esistono solo `eng` e `spa`), e si chiudeva prima della schermata iniziale, anche ai riavvii perché la lingua restava salvata. Corretti `game/loader/assets_load.lua`, `game/loader/states.lua`, `game/loader/events.lua`, `game/loader/audio.lua` e `game/states/poem_special.lua` per usare immagini e audio inglesi con la lingua italiana; i pulsanti grafici dei menu restano in inglese.
 - Un `end` mancante nel capitolo 23.
 - Un `end` mancante nelle scene esclusive di Natsuki dell'atto 2, con una battuta del protagonista andata persa, ripristinata e tradotta.
 - 161 codici posa scritti come numeri invece che come stringhe nei capitoli 3 e 23, alcuni dei quali sintatticamente invalidi (per esempio `5a`), ripristinati.

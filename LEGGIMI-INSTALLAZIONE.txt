@@ -1,10 +1,10 @@
 DDLC-LOVE-ITA - Patch di traduzione italiana (solo traduzione)
 ================================================================
 
-Questo pacchetto contiene SOLO la traduzione italiana.
-NON contiene il gioco, gli asset, l'EBOOT.PBP ne' LOVE-WrapLua:
-quelli li scarichi dalla repo originale, cosi' qui non c'e' materiale
-di altri da ridistribuire.
+Questo pacchetto contiene SOLO la traduzione e le piccole correzioni
+di codice necessarie a farla partire. NON contiene il gioco, gli
+asset, l'EBOOT.PBP ne' LOVE-WrapLua: quelli li scarichi dalla repo
+originale, cosi' qui non c'e' materiale di altri da ridistribuire.
 
 INSTALLAZIONE SU PSP
 --------------------
@@ -16,16 +16,32 @@ INSTALLAZIONE SU PSP
    Devi ottenere:  ms0:/PSP/GAME/DDLC-LOVE/EBOOT.PBP
 3. Da questo pacchetto, copia la cartella DDLC-LOVE sopra quella del
    gioco in ms0:/PSP/GAME/, unendo le cartelle e sovrascrivendo
-   quando richiesto. Vengono aggiunti solo:
+   quando richiesto. Vengono aggiunti/sostituiti solo:
      DDLC-LOVE/game/scripts/ita/        (24 file tradotti)
      DDLC-LOVE/game/states/language.lua (aggiunge Italiano al menu)
-   Nessun altro file del gioco viene toccato.
+     DDLC-LOVE/game/states/poem_special.lua
+     DDLC-LOVE/game/loader/             (4 file corretti, vedi sotto)
+   Nessun asset del gioco viene toccato.
 4. Avvia DDLC-LOVE dalla XMB e scegli "Italiano (By Gamma)" nel menu
    delle lingue.
 
-Se avevi gia' un salvataggio in inglese/spagnolo, la lingua si cambia
-dalle impostazioni; se qualcosa si comporta in modo strano, cancella
-la cartella savedata dentro DDLC-LOVE e riparti pulito.
+CORREZIONE CRASH ALL'AVVIO
+--------------------------
+Il gioco originale carica alcune immagini e audio da cartelle per
+lingua (assets/images/gui/<lingua>/, assets/images/poem_special/
+<lingua>/, assets/audio/bgm/<lingua>/), che esistono solo per
+inglese e spagnolo. Selezionando l'italiano cercava la cartella
+"ita", non la trovava e andava in crash prima della schermata
+iniziale, anche ai riavvii successivi perche' la lingua restava
+salvata. I file in game/loader/ e poem_special.lua inclusi in
+questo pacchetto fanno usare al gioco le immagini e gli audio
+inglesi quando la lingua e' l'italiano: i pulsanti grafici dei menu
+restano quindi in inglese, tutto il testo del gioco e' in italiano.
+
+Se il gioco crashava gia' all'avvio con la vecchia patch, copia
+sopra questo pacchetto aggiornato: non serve cancellare i
+salvataggi. Per tornare all'inglese invece cancella la cartella
+savedata dentro DDLC-LOVE.
 
 CONTENUTO DELLA TRADUZIONE
 --------------------------

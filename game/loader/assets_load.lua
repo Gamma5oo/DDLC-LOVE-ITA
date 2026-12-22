@@ -43,12 +43,12 @@ function loaderAssets(l_timer)
 		n1 = lg.newFont('assets/fonts/n1.ttf',24) --natsuki poem font
 		
 	elseif l_timer == 101 then
-		gui.mainbuttons = lgnewImage("assets/images/gui/"..settings.lang.."/mainbuttons.png")
-		gui.gamebuttons = lgnewImage("assets/images/gui/"..settings.lang.."/gamebuttons.png")
-		gui.history = lgnewImage("assets/images/gui/"..settings.lang.."/history.png")
-		gui.load = lgnewImage("assets/images/gui/"..settings.lang.."/load.png")
-		gui.save = lgnewImage("assets/images/gui/"..settings.lang.."/save.png")
-		gui.settings = lgnewImage("assets/images/gui/"..settings.lang.."/settings.png")
-		gui.setbuttons = lgnewImage("assets/images/gui/"..settings.lang.."/setbuttons.png")
+		gui.mainbuttons = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/mainbuttons.png")
+		gui.gamebuttons = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/gamebuttons.png")
+		gui.history = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/history.png")
+		gui.load = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/load.png")
+		gui.save = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/save.png")
+		gui.settings = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/settings.png")
+		gui.setbuttons = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/setbuttons.png")
 	end
 end

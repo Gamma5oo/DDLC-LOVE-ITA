@@ -49,9 +49,9 @@ function event_init(etype,arg1,arg2)
 			loadNoise()
 		elseif etype == 'endscreen' then
 			if arg1 == 'flipped' then
-				bgch = lgnewImage('assets/images/gui/'..settings.lang..'/endflipped.png')
+				bgch = lgnewImage('assets/images/gui/'..(settings.lang == 'ita' and 'eng' or settings.lang)..'/endflipped.png')
 			else
-				bgch = lgnewImage('assets/images/gui/'..settings.lang..'/end.png')
+				bgch = lgnewImage('assets/images/gui/'..(settings.lang == 'ita' and 'eng' or settings.lang)..'/end.png')
 			end
 		elseif etype == 's_glitch' then
 			s_glitch1 = lgnewImage('assets/images/sayori/glitch1.png')

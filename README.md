@@ -18,6 +18,11 @@ Scarica lo ZIP dalla [release più recente](../../releases/latest): contiene
    sovrascrivendo quando richiesto. Vengono aggiunti/sostituiti solo:
    - `DDLC-LOVE/game/scripts/ita/` — i 24 file tradotti
    - `DDLC-LOVE/game/states/language.lua` — aggiunge Italiano al menu lingue
+   - `DDLC-LOVE/game/loader/` e `DDLC-LOVE/game/states/poem_special.lua` —
+     correzione che fa usare immagini e audio inglesi con la lingua italiana
+     (le cartelle asset `ita` non esistono nel gioco originale e senza
+     questa correzione il gioco crasha all'avvio; i pulsanti grafici dei
+     menu restano in inglese, tutto il testo è in italiano)
 4. Avvia DDLC-LOVE dalla XMB e scegli **Italiano (By Gamma)**.
 
 Sulle altre piattaforme il principio è lo stesso: i file tradotti vanno ai

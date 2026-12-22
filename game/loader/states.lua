@@ -28,9 +28,9 @@ function changeState(cstate,x)
 		end
 		--new game gui image
 		if persistent.ptr == 1 and not gui.newgame1 then
-			gui.newgame1 = lgnewImage("assets/images/gui/"..settings.lang.."/newgame1.png")
+			gui.newgame1 = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/newgame1.png")
 		elseif not gui.newgame1 then
-			gui.newgame = lgnewImage("assets/images/gui/"..settings.lang.."/newgame.png")
+			gui.newgame = lgnewImage("assets/images/gui/"..(settings.lang == 'ita' and 'eng' or settings.lang).."/newgame.png")
 		end
 		--monika
 		if persistent.ptr == 4 and not menu_art_m then
@@ -134,7 +134,7 @@ function changeState(cstate,x)
 		require('scripts/event')
 		loadNoise()
 		lg.setBackgroundColor(0,0,0)
-		endbg = lgnewImage('assets/images/gui/'..settings.lang..'/end.png')
+		endbg = lgnewImage('assets/images/gui/'..(settings.lang == 'ita' and 'eng' or settings.lang)..'/end.png')
 		s_killearly = lgnewImage('assets/images/cg/s_kill/s_kill_early.png')
 		audioUpdate('s_kill_early')
 		y_timer = 0

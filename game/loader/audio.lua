@@ -14,7 +14,7 @@ function audioUpdate(audiox, forceload) --audio changes
 		
 		if audiox ~= '' and audiox ~= '0' then
 			if audiox == 'credits' or audiox == 'end-voice' then
-				audio_bgm = love.audio.newSource('assets/audio/bgm/'..settings.lang..'/'..audiox..audio_ext, 'stream')
+				audio_bgm = love.audio.newSource('assets/audio/bgm/'..(settings.lang == 'ita' and 'eng' or settings.lang)..'/'..audiox..audio_ext, 'stream')
 			else
 				audio_bgm = love.audio.newSource('assets/audio/bgm/'..audiox..audio_ext, 'stream')
 			end
